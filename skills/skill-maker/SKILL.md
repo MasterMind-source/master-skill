@@ -1,15 +1,21 @@
 ---
 name: skill-maker
-description: Create a standalone Agent Skill, even with no samples or just one. Use when the user asks to "create a new Skill" or "turn this workflow into a reusable Skill". Write rules for observed problems, add small scripts as needed, and compare outputs from real tasks. Use skill-evolver to refine an existing Skill or derive rules from multiple reference samples. Handle one-off coding or writing tasks directly.
+description: Create a standalone Agent Skill, even with no samples or just one. Use when the user asks to "create a new Skill" or "turn this workflow into a reusable Skill". Write rules for observed problems, add small scripts as needed, and compare outputs from real tasks. Use skill-evolver to refine an existing Skill or derive rules from multiple reference samples. Use skill-review to record a completed run. Handle one-off coding or writing tasks directly.
 ---
 
 # skill-maker
+
+## User Confirmation
+
+- **Default.** Decide the task type, problems to address, and whether to add a script. Continue on your own until the final output comparison.
+- **Optional checkpoints.** If the user says "check with me at key points" at the start or during the run, pause after documenting baseline problems and before drafting `SKILL.md` to confirm the list. Also pause before adding a small script to confirm the need for it and its scope.
+- If the user says "continue through to verification", return to the default. Always pause at the final output comparison for user confirmation.
 
 ## Workflow
 
 ### 1. Identify the Task Type and Specific Problems
 
-Use the real input if available. If the request is broad, ask for 1 real input and the expected output. Use Entry B if no sample is available yet. Identify the main task type and any secondary traits without asking the user to confirm each one.
+Use the available real input and expected output. If no sample is available yet, use Entry B and request a real input and expected output at verification. Identify the main task type and any secondary traits.
 
 - For a **fixed workflow**, specify the core steps, required domain rules, and delivery checks. Use at most 1 small script for recurring data cleaning, reconciliation, or format validation.
 - For **style and conventions**, minimize fixed steps. Explain the intended style and trade-offs, and give 1–2 pairs of good and bad examples. Skip scripts by default.
@@ -35,7 +41,7 @@ Follow the `agentskills` format at `<skill-name>/SKILL.md`. Match `name` to the 
 ### 3. Compare Outputs and Ask for User Confirmation
 
 1. Load V1 in a separate session and run the task again. Use the **same input, model, tool permissions, and initial workspace state** for both runs. For Entry B, run the matching baseline now. For Entry C, also test the held-out sample.
-2. Compare output A (baseline) and output B (with V1). Show the observed problems, draft `SKILL.md`, both outputs, and any script smoke-test results. Skip numeric scores. This is the only point where you must wait for the user to confirm both of the following.
+2. Compare output A (baseline) and output B (with V1). Show the observed problems, draft `SKILL.md`, both outputs, and any script smoke-test results. Skip numeric scores. Always wait for the user to confirm both of the following.
    - Were the specific problems correctly identified and resolved?
    - Is B clearly better than A, with other aspects of quality preserved?
 3. After confirmation, deliver the Skill. Save the real sample, baseline output, and approved V1 output for future revisions or tests after a model upgrade.

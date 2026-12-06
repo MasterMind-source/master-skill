@@ -3,9 +3,12 @@
 [简体中文](../zh-CN/02-design.md) · [Previous · Philosophy](01-philosophy.md) · [Back to README](../../README.md)
 
 - Use **`skill-maker` (Workflow 01)** to create a standalone Agent Skill.
-- Use **`skill-evolver` (Workflow 02)** to refine or shorten an existing Skill, review it after a model upgrade, or derive rules from multiple reference samples.
+- Use **`skill-evolver` (Workflow 02)** to refine or shorten an existing Skill, reassess it after a model upgrade, or derive rules from multiple reference samples.
+- Use **`skill-review`** to document a completed Skill creation, revision, or test.
 
-Both follow the `agentskills` format and start with `SKILL.md`. Add `references/`, `scripts/`, or `assets/` only when the Skill needs files in those directories.
+All three follow the `agentskills` format and start with `SKILL.md`. Add `references/`, `scripts/`, or `assets/` only when the Skill needs files in those directories.
+
+Creation and refinement proceed independently until final verification, which always requires user confirmation. Say "check with me at key points" at the start or during the run to pause before drafting from baseline findings or adding a small script in `skill-maker`, or before applying the selected changes in `skill-evolver`. Say "continue through to verification" to return to the default.
 
 ---
 
@@ -38,14 +41,22 @@ Both follow the `agentskills` format and start with `SKILL.md`. Add `references/
    - With **multiple reference samples**, review them one at a time. Hold back 1 unseen sample when enough are available.
    - For **a single issue or an existing diff**, make one round of revisions for clear long-term requirements. Watch for other issues to recur.
    - To **shorten a Skill or review it after a model upgrade**, first compare the current version with the baseline to see what the Skill contributes. Then check that the shortened version keeps the important results.
-   - If **feedback is vague**, collect 1 output the user was unhappy with or run 1 common task. Agree on what should change before editing.
+   - If **feedback is vague**, use 1 available output the user was unhappy with or run 1 common task. Identify the specific difference to address.
 2. **Identify differences that matter**
-   - Generate an output with the current Skill in an isolated session before viewing the actual sample output. Check what information was available before generation and record only 1–2 differences that matter for future tasks.
-   - Leave out one-off details such as temporary event banners or case-specific names. If useful, save them in working notes outside the Skill.
+   - With multiple samples, generate an output with the current Skill in an isolated session before viewing the actual sample output. Check what information was available before generation and record only 1–2 differences that matter for future tasks.
+   - Leave out one-off details such as temporary event requirements or case-specific names. If useful, save them in working notes outside the Skill body, templates, and checklists.
 3. **Revise in order**
    - Start with the principles, adding a brief pair of examples if helpful. Look for overlapping or outdated rules to merge or remove before adding text. Adjust steps next. Add 1 script limited to checking data or format only if an objective error keeps recurring across two consecutive rounds of written rules.
 4. **Verify and roll back failed changes**
-   - Under the same conditions, rerun the current sample and at least 1 older sample most likely to be affected. Check whether the targeted difference improved, the older sample retained its quality, and any validation scripts passed. Mark checks that do not apply. If any applicable check fails, undo the round immediately.
+   - Under the same conditions, rerun the current sample and at least 1 older sample most likely to be affected. Check whether the targeted difference improved, the older sample retained its quality, and any validation scripts passed. Mark checks that do not apply. If any applicable check fails, undo the round immediately. At final verification, show the diff and results, then wait for user confirmation before merging.
+
+---
+
+## 3. Post-run Review (`skill-review`)
+
+1. **Collect technical details.** Inspect available records and files for the run environment, Skill size and format checks, time and token usage, samples, validation results, and manual rework. Ask once for missing details and unanswered feedback together. Mark remaining gaps as `N/A`.
+2. **Record user feedback.** Use fixed questions about the creation or refinement process and the resulting work. Reuse feedback already given and record the user's qualitative comparison with the baseline or previous version.
+3. **Write the run record.** Save a standalone Markdown file with run information, technical details and user feedback for both stages, an output comparison, and suggested improvements. Keep observed results and user feedback in separate sections and omit numeric scores. Treat the target and meta Skill files as read-only.
 
 ---
 
@@ -53,3 +64,4 @@ Skills for agents
 
 - [skills/skill-maker/SKILL.md](../../skills/skill-maker/SKILL.md)
 - [skills/skill-evolver/SKILL.md](../../skills/skill-evolver/SKILL.md)
+- [skills/skill-review/SKILL.md](../../skills/skill-review/SKILL.md)
