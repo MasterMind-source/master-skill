@@ -31,6 +31,7 @@ Overly rigid scripts can lower output quality, and loose prompts can lead to inc
 | :--- | :--- | :--- |
 | **Philosophy** | [docs/en/01-philosophy.md](docs/en/01-philosophy.md) | [docs/zh-CN/01-philosophy.md](docs/zh-CN/01-philosophy.md) |
 | **Design** | [docs/en/02-design.md](docs/en/02-design.md) | [docs/zh-CN/02-design.md](docs/zh-CN/02-design.md) |
+| **Testing Guide** | [docs/en/03-testing-guide.md](docs/en/03-testing-guide.md) | [docs/zh-CN/03-testing-guide.md](docs/zh-CN/03-testing-guide.md) |
 
 ## Installation and Use
 

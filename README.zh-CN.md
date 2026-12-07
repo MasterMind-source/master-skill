@@ -31,6 +31,7 @@
 | :--- | :--- | :--- |
 | **设计理念** | [docs/zh-CN/01-philosophy.md](docs/zh-CN/01-philosophy.md) | [docs/en/01-philosophy.md](docs/en/01-philosophy.md) |
 | **具体设计** | [docs/zh-CN/02-design.md](docs/zh-CN/02-design.md) | [docs/en/02-design.md](docs/en/02-design.md) |
+| **实测流程** | [docs/zh-CN/03-testing-guide.md](docs/zh-CN/03-testing-guide.md) | [docs/en/03-testing-guide.md](docs/en/03-testing-guide.md) |
 
 ## 安装与使用
 

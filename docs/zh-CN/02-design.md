@@ -65,3 +65,7 @@ Agent 可直接使用的 Skill
 - [skills/skill-maker/SKILL.zh-CN.md](../../skills/skill-maker/SKILL.zh-CN.md)
 - [skills/skill-evolver/SKILL.zh-CN.md](../../skills/skill-evolver/SKILL.zh-CN.md)
 - [skills/skill-review/SKILL.zh-CN.md](../../skills/skill-review/SKILL.zh-CN.md)
+
+---
+
+[下一篇 · 实测流程](03-testing-guide.md)
