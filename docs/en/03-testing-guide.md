@@ -59,9 +59,18 @@ Use a fresh, independent session for each run and start from the same initial wo
 
 ---
 
-## 3. Other Tasks to Test
+## 3. Principles for Planning Test Topics
 
-Choose real tasks as needed to cover fixed workflows and objective checks, style and conventions, added capabilities, refinement across multiple samples with noise, or shortening an oversized Skill.
+### Three Independent Dimensions
+
+- **5 business domains.** Office, Development, Design, Communication/Distribution, and Writing determine the range of topics.
+- **3 Skill types.** Fixed workflow, Style guideline, and Capability enhancement determine how the rules are structured and what to check.
+- **2 test processes.** Creation (`skill-maker`) and refinement (`skill-evolver`) correspond to the two stages of work.
+
+### Two Principles for Organizing Tests
+
+- **Pair creation and refinement on the same task.** Use `skill-maker` to create the first version from scratch. Compare a run with the first version loaded against a baseline run without the target Skill. Use `skill-evolver` to refine that version with new samples, one-off noise, vague feedback, or a request to simplify it. Compare results before and after refinement and rerun older samples.
+- **Use an orthogonal matrix for minimum coverage.** Select tasks from the 15 combinations of 5 domains × 3 Skill types and add tasks as needed. Cover all 5 domains and test each Skill type in at least 2 different domains. Reuse the selected tasks for creation and refinement to avoid running all 30 combinations.
 
 ---
 
