@@ -69,8 +69,32 @@ Use a fresh, independent session for each run and start from the same initial wo
 
 ### Two Principles for Organizing Tests
 
-- **Pair creation and refinement on the same task.** Use `skill-maker` to create the first version from scratch. Compare a run with the first version loaded against a baseline run without the target Skill. Use `skill-evolver` to refine that version with new samples, one-off noise, vague feedback, or a request to simplify it. Compare results before and after refinement and rerun older samples.
+- **Pair creation and refinement on the same task as needed.** Use `skill-maker` to create the first version from scratch. Compare a run with the first version loaded against a baseline run without the target Skill. If refinement is needed, use `skill-evolver` to refine that version with new samples, one-off noise, vague feedback, or a request to simplify it. Compare results before and after refinement and rerun older samples.
 - **Use an orthogonal matrix for minimum coverage.** Select tasks from the 15 combinations of 5 domains × 3 Skill types and add tasks as needed. Cover all 5 domains and test each Skill type in at least 2 different domains. Reuse the selected tasks for creation and refinement to avoid running all 30 combinations.
+
+### Reference Test Slots
+
+The table lists 15 reference slots across 5 domains × 3 Skill types to choose from as needed; follow the principles above for orthogonal minimum coverage and paired creation and refinement, and prioritize real data, repositories, or business materials over simulated toy data.
+**Important:** These are reference directions only; each slot may later use a replacement topic or include additional real test content, without being limited to its current topic.
+
+| Domain | Fixed workflow | Capability enhancement | Style guideline |
+| --- | --- | --- | --- |
+| 1. Office | O1 Cleaning and reconciling real data from multiple sources | O2 Processing complex office files (`.xlsx` / `.docx` / `.pdf`) | O3 Team reporting style for real meeting notes / weekly reports |
+| 2. Development | D1 Standard development / release / troubleshooting workflows in real repositories | D2 Filling gaps in support for new SDK versions / niche frameworks / private toolchains | D3 Coding conventions drawn from real open-source projects |
+| 3. Design | G1 Data-driven single-page HTML briefs (prevent scripts from exceeding permissions) | G2 Stronger frontend design and continuity with an established style (move beyond default AI templates) | G3 Image design guidelines / consistent style across frontend pages |
+| 4. Communication / Media | M1 Distributing one source draft across media platforms and preparing publication packages | M2 Filling gaps in support for specific media production toolchains / proprietary formats | M3 Visual media assets (vertical infographics / cover cards / posters with text and images) and removal of distracting phrasing |
+| 5. Writing | W1 Fixed workflow: real source materials → outline → draft → proofreading | W2 Professional writing conventions / methods for explaining complex technical topics in depth | W3 Removing generic AI phrasing and matching personal style in long-form writing on technical or nontechnical topics |
+
+### First-Batch Test Order
+
+Leave the refinement plan open until the results are in. Use real public data or real project materials for each test and follow the four steps in a separate directory outside the repository. Start with `skill-maker` to create the first version and run the comparison. Use the results to decide whether to refine it with `skill-evolver`, then use `skill-review` to produce the run record.
+
+1. **O1 (Office × Fixed workflow)** Clean and reconcile real data from multiple sources using public datasets or de-identified business tables.
+2. **W3 (Writing × Style guideline)** Rewrite a long piece on a nontechnical topic, such as business commentary, a book review, or an accessible science article. Remove generic AI phrasing, match the target writing style, and test the "check with me at key points" mode.
+3. **D2 (Development × Capability enhancement)** Fill gaps in how to use a new SDK version, a niche framework, or a private toolchain.
+4. **M3 (Communication × Style guideline)** Produce visual media assets such as a vertical infographic for social media, an educational card, or a video cover mockup. Render the assets with HTML/SVG.
+5. **G2 (Design × Capability enhancement)** Improve frontend design and carry an established style forward. Use a real page as a reference and verify that new pages consistently match its visual language and level of polish.
+6. **D1 (Development × Fixed workflow)** or **G1 (Design × Fixed workflow)** Test a fixed workflow in a second domain to complete minimum orthogonal coverage.
 
 ---
 
