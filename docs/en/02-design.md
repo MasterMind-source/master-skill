@@ -55,8 +55,8 @@ Creation and refinement proceed independently until final verification, which al
 ## 3. Post-run Review (`skill-review`)
 
 1. **Collect technical details.** Inspect available records and files for the run environment, Skill size and format checks, time and token usage, samples, validation results, and manual rework. Ask once for missing details and unanswered feedback together. Mark remaining gaps as `N/A`.
-2. **Record user feedback.** Use fixed questions about the creation or refinement process and the resulting work. Reuse feedback already given and record the user's qualitative comparison with the baseline or previous version.
-3. **Write the run record.** Save a standalone Markdown file with run information, technical details and user feedback for both stages, an output comparison, and suggested improvements. Keep observed results and user feedback in separate sections and omit numeric scores. Treat the target and meta Skill files as read-only.
+2. **Record user feedback.** Use fixed questions about the creation or refinement process and the resulting work. Reuse feedback already given and record the user's five-level qualitative rating: Excellent, Good, Pass, Poor, or Error.
+3. **Write the run record.** Save a standalone Markdown file with run information, technical details and user feedback for both stages, an output comparison, and suggested improvements. Keep observed results and user feedback in separate sections. Record the five-level rating and specific reasons without weighted item scores. This qualitative rating does not require a static fine-grained scoring table. Treat the target and meta Skill files as read-only.
 
 ---
 

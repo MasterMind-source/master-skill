@@ -15,18 +15,27 @@ Inspect the available conversation, run logs, outputs, and Skill files from the 
 
 ## 2. Record the User's Impressions
 
-Use the questions below to organize feedback. Ask only about items the user has yet to address.
+Use the questions below to organize feedback. Ask only about items the user has yet to address. Use the same five-level qualitative rating for Stage 1 experience and the final overall result. Do not assign weighted numeric scores to individual items.
+
+| Rating | Reference |
+| --- | --- |
+| **Excellent** | Clearly solves the target problem, is substantially better overall than the comparison, and remains robust on new samples. |
+| **Good** | Reliably resolves the target problem, is substantially better overall than the comparison, and has no notable side effects. |
+| **Pass** | Meets basic requirements and is on par with or slightly better than the comparison. |
+| **Poor** | Runs but does not solve the main problem, is worse than the comparison, or has notable side effects or regressions. |
+| **Error** | Contains an objective error or does not complete the task. |
 
 ### Stage 1 · Creation or Refinement
 
 1. Was the interaction easy to manage? Were the questions on target, and were there any unnecessary interruptions or skipped steps?
 2. Did the identified problems or revision choices address what mattered?
 3. Is the resulting `SKILL.md` clear and easy to maintain by hand?
+4. Stage 1 qualitative rating (**Excellent / Good / Pass / Poor / Error**) and specific reasons.
 
 ### Stage 2 · Task Execution
 
 1. Did the Skill resolve the specific problem it was meant to address?
-2. Compared with the baseline or previous version, was the overall output **clearly better / about the same / worse**?
+2. What is the overall qualitative rating (**Excellent / Good / Pass / Poor / Error**) compared with the baseline or previous version?
 3. Did overly specific rules introduce side effects or regressions on new or older samples?
 4. What worked especially well or caused the most trouble? What would you improve next?
 
@@ -34,7 +43,7 @@ Use the questions below to organize feedback. Ask only about items the user has 
 
 Write a standalone Markdown file at the user's requested path. Otherwise, use `skill-review-<skill-name>-<YYYY-MM-DD>.md` in the current working directory. Use the review date in the filename.
 
-Use the sections below in order. Keep observed results and user impressions in their respective sections. Use the user's qualitative assessment without assigning numeric scores. Treat the target and meta Skill files as read-only.
+Use the sections below in order. Present objective technical parameters and human review separately. Record only the five-level qualitative ratings and specific reasons, with no weighted item scores. Treat the target and meta Skill files as read-only.
 
 ```markdown
 # Skill Run Record
@@ -56,6 +65,7 @@ Use the sections below in order. Keep observed results and user impressions in t
 ### User Impressions
 
 - Interaction, identified problems or revision choices, and maintainability
+- Stage 1 qualitative rating (Excellent / Good / Pass / Poor / Error) and specific reasons
 
 ## Stage 2 · Task Execution
 
@@ -71,7 +81,8 @@ Use the sections below in order. Keep observed results and user impressions in t
 
 ### User Impressions
 
-- Problem resolution, overall assessment, side effects or regressions, standout result or issue, and next improvement
+- Problem resolution, side effects or regressions, standout result or issue, and next improvement
+- Overall qualitative rating (Excellent / Good / Pass / Poor / Error) and specific reasons
 
 ## Summary and Follow-up
 
