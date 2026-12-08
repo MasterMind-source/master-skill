@@ -1,6 +1,6 @@
 # Testing Guide
 
-[简体中文](../zh-CN/03-testing-guide.md) · [Previous · Design](02-design.md) · [Back to README](../../README.md)
+[简体中文](../zh-CN/03-testing-guide.md) · [Previous · Design](02-design.md) · [Next · Evaluation Results](04-evaluation-results.md) · [Back to README](../../README.md)
 
 Use real tasks to test how well `skill-maker` and `skill-evolver` work, then use `skill-review` to review and document the results.
 This workflow is for manual comparison and self-testing by the open-source community. It requires no heavy automation framework. Trigger accuracy and behavior with multiple Skills loaded are outside the current scope.

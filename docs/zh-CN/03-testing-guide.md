@@ -1,6 +1,6 @@
 # 实测流程
 
-[English](../en/03-testing-guide.md) · [上一篇 · 具体设计](02-design.md) · [返回中文首页](../../README.zh-CN.md)
+[English](../en/03-testing-guide.md) · [上一篇 · 具体设计](02-design.md) · [下一篇 · 实测结果](04-evaluation-results.md) · [返回中文首页](../../README.zh-CN.md)
 
 用真实任务检验 `skill-maker` 和 `skill-evolver` 的实际效果，测试完成后用 `skill-review` 复盘并记录结果。
 这套流程面向人工对照与开源社区自测，无需重型自动化框架。现阶段暂不测试触发精度或多个 Skill 共存时的表现。
