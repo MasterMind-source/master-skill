@@ -103,3 +103,7 @@ Skills for agents
 - [skills/skill-maker/SKILL.md](../../skills/skill-maker/SKILL.md)
 - [skills/skill-evolver/SKILL.md](../../skills/skill-evolver/SKILL.md)
 - [skills/skill-review/SKILL.md](../../skills/skill-review/SKILL.md)
+
+---
+
+[Next · Evaluation Results](04-evaluation-results.md)

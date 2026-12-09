@@ -25,7 +25,7 @@ Creation, refinement, and target-task runs used isolated directories outside the
 
 The table compares a baseline run without the target Skill against a run with v1 loaded. Elapsed time and output tokens were recorded separately for the original and held-out samples.
 
-![Paired elapsed time and output token comparison across six skill-maker stations](../assets/eval-results/en/chart_01_maker_latency_tokens.png)
+![Paired elapsed time and output token comparison across six skill-maker stations](../../assets/eval-results/en/chart_01_maker_latency_tokens.png)
 
 | Station | Original sample | Held-out sample | Main difference between baseline and v1 |
 | --- | --- | --- | --- |
@@ -42,9 +42,9 @@ The table compares a baseline run without the target Skill against a run with v1
 
 The table shows each station's `SKILL.md` line-count trajectory and the v4 results on a new sample and the original sample. Counts are listed as v1 → v2 → v3 → v4.
 
-![Line-count changes from v1 to v4 across six stations](../assets/eval-results/en/chart_04_v1_to_v4_lines.png)
+![Line-count changes from v1 to v4 across six stations](../../assets/eval-results/en/chart_04_v1_to_v4_lines.png)
 
-![Net line changes and multi-round verification pass rates across six stations](../assets/eval-results/en/chart_05_v4_full_matrix.png)
+![Net line changes and multi-round verification pass rates across six stations](../../assets/eval-results/en/chart_05_v4_full_matrix.png)
 
 | Station | Target Skill | Line-count trajectory | Net change | v4 new sample | Original-sample regression run |
 | --- | --- | --- | ---: | --- | --- |
@@ -71,13 +71,13 @@ The comparison boards show the v0 baseline, v1, v2, and v4 outputs. The effects 
 
 M3 evolved from a baseline where layouts and charts differed between two monthly cards to a consistent editorial visual series. Later versions generalized the category count to Top 3–5 and filtered one-off promotional badges.
 
-![M3 data card output comparison from v0 to v4](../assets/eval-results/en/showcase_m3_v1_to_v4.png)
+![M3 data card output comparison from v0 to v4](../../assets/eval-results/en/showcase_m3_v1_to_v4.png)
 
 ### G2 · Frontend Style Continuity
 
 G2 began by carrying the reference-page style forward, then added three-line tables, aligned numerals, and restrained monospaced code blocks. Both new and original samples were checked on desktop and at a 390px viewport.
 
-![G2 frontend page output comparison from v0 to v4](../assets/eval-results/en/showcase_g2_v1_to_v4.png)
+![G2 frontend page output comparison from v0 to v4](../../assets/eval-results/en/showcase_g2_v1_to_v4.png)
 
 ---
 
@@ -89,3 +89,7 @@ G2 began by carrying the reference-page style forward, then added three-line tab
 - **D1 · Development fixed workflow**: A fixed report structure and test-scope record reduced formatting drift. Refinement added targeted and scope-test recording gates, and the validation script covered both positive and negative cases.
 - **Model fallback records**: During upstream interruptions, the dispatcher could fall back from `gpt-6.2-sol` to `gpt-6.1-sol`. Each group's actual model should be recorded when comparing results.
 - **Concurrency and rendering environment**: Batches dispatching five or more tasks in parallel encountered first-token timeouts. Headless Chromium used for M3 and G2 occasionally required extra investigation of process cleanup or parameters. Record this time as execution-environment behavior and review it separately from Skill performance.
+
+---
+
+[Previous · Testing Guide](03-testing-guide.md) · [Back to README](../../README.md)

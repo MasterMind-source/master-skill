@@ -1,5 +1,7 @@
 # 02 | Skill Evolution Playbook
 
+[简体中文](../zh-CN/02-skill-evolution-playbook.md) · [Previous · Creation Playbook](01-skill-creation-playbook.md) · [Back to README](../../README.md)
+
 > Use this workflow to refine or shorten an existing Agent Skill, review it after a model upgrade, or derive rules from multiple reference samples. For direct installation, see [skills/skill-evolver/SKILL.md](../../skills/skill-evolver/SKILL.md).
 >
 > For a new Skill with no samples or just one, start with the [01 Skill Creation Playbook](01-skill-creation-playbook.md).

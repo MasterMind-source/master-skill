@@ -1,5 +1,7 @@
 # 01 | Skill Creation Playbook
 
+[简体中文](../zh-CN/01-skill-creation-playbook.md) · [Next · Evolution Playbook](02-skill-evolution-playbook.md) · [Back to README](../../README.md)
+
 > Use this workflow to create a standalone Agent Skill with no samples, one sample, or 2–3 samples for tasks likely to recur often. For direct installation, see [skills/skill-maker/SKILL.md](../../skills/skill-maker/SKILL.md).
 >
 > To refine or shorten an existing Skill, or derive rules from multiple reference samples, see the [02 Skill Evolution Playbook](02-skill-evolution-playbook.md).

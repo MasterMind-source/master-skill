@@ -1,5 +1,7 @@
 # 02｜Skill 迭代流程参考手册
 
+[English](../en/02-skill-evolution-playbook.md) · [上一篇 · 制作流程参考手册](01-skill-creation-playbook.md) · [返回中文首页](../../README.zh-CN.md)
+
 > 用于迭代或精简已有 Agent Skill、在底层模型升级后复查，或基于多份参考样本逐步提炼规则。如需直接安装，使用 [skills/skill-evolver/SKILL.zh-CN.md](../../skills/skill-evolver/SKILL.zh-CN.md)。
 >
 > 无样本或只有一份样本的新建任务，请先参阅 [01 制作流程参考手册](01-skill-creation-playbook.md)。

@@ -1,5 +1,7 @@
 # 01｜Skill 制作流程参考手册
 
+[English](../en/01-skill-creation-playbook.md) · [下一篇 · 迭代流程参考手册](02-skill-evolution-playbook.md) · [返回中文首页](../../README.zh-CN.md)
+
 > 用于新建可独立复用的 Agent Skill。无样本或只有一份样本时也可开始，复用要求高时可用 2–3 份样本。如需直接安装，使用 [skills/skill-maker/SKILL.zh-CN.md](../../skills/skill-maker/SKILL.zh-CN.md)。
 >
 > 迭代或精简已有 Skill，或基于多份参考样本提炼规则，请参阅 [02 迭代流程参考手册](02-skill-evolution-playbook.md)。

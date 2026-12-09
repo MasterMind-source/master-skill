@@ -25,7 +25,7 @@
 
 下表比较不加载目标 Skill 的基线与加载 v1 后的结果。耗时和输出 Token 按原样本、留出样本分别记录。
 
-![skill-maker 六站耗时与输出 Token 配对对照](../assets/eval-results/zh-CN/chart_01_maker_latency_tokens.png)
+![skill-maker 六站耗时与输出 Token 配对对照](../../assets/eval-results/zh-CN/chart_01_maker_latency_tokens.png)
 
 | 站点 | 原样本 | 留出样本 | 基线与 v1 的主要差异 |
 | --- | --- | --- | --- |
@@ -42,9 +42,9 @@
 
 下表列出各站 `SKILL.md` 行数轨迹和 v4 新样本、最初样本回归结果。行数按 v1 → v2 → v3 → v4 排列。
 
-![六站 v1 至 v4 篇幅变化](../assets/eval-results/zh-CN/chart_04_v1_to_v4_lines.png)
+![六站 v1 至 v4 篇幅变化](../../assets/eval-results/zh-CN/chart_04_v1_to_v4_lines.png)
 
-![六站三轮净行数变化与验证通过率](../assets/eval-results/zh-CN/chart_05_v4_full_matrix.png)
+![六站三轮净行数变化与验证通过率](../../assets/eval-results/zh-CN/chart_05_v4_full_matrix.png)
 
 | 站点 | 目标 Skill | 行数轨迹 | 净变化 | v4 新样本 | 最初样本回归 |
 | --- | --- | --- | ---: | --- | --- |
@@ -71,13 +71,13 @@
 
 M3 从两期数据卡版式与图表不一致的基线，演进为一致的编辑部视觉系列。后续版本将品类数量泛化为 Top 3–5，并过滤一次性促销角标。
 
-![M3 数据卡片 v0 至 v4 实测成品对照](../assets/eval-results/zh-CN/showcase_m3_v1_to_v4.png)
+![M3 数据卡片 v0 至 v4 实测成品对照](../../assets/eval-results/zh-CN/showcase_m3_v1_to_v4.png)
 
 ### G2 · 前端风格延续
 
 G2 从参考页样式延续开始，逐步补充三线表、数字对齐和克制的等宽代码块。新旧样本均覆盖桌面与 390px 窄屏检查。
 
-![G2 前端页面 v0 至 v4 实测成品对照](../assets/eval-results/zh-CN/showcase_g2_v1_to_v4.png)
+![G2 前端页面 v0 至 v4 实测成品对照](../../assets/eval-results/zh-CN/showcase_g2_v1_to_v4.png)
 
 ---
 
@@ -89,3 +89,7 @@ G2 从参考页样式延续开始，逐步补充三线表、数字对齐和克�
 - **D1 · 开发固定流程**：固定报告结构和测试范围记录减少跨任务格式漂移。演进补齐定向与范围测试记录门禁，校验脚本覆盖正反例。
 - **模型回退记录**：调度遇到上游瞬时断流时可能从 `gpt-6.2-sol` 回退到 `gpt-6.1-sol`。比较运行结果时应按实际模型注明各组环境。
 - **并发与渲染环境**：单批并发派发五路及以上任务时曾遇到代理首字超时；M3、G2 的无头 Chromium 偶尔需要额外排查进程清理或参数。相关耗时属于执行环境记录，应与 Skill 本身效果分别审阅。
+
+---
+
+[上一篇 · 实测流程](03-testing-guide.md) · [返回中文首页](../../README.zh-CN.md)
