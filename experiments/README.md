@@ -26,5 +26,6 @@
 | [数据卡第二轮演进](program/records/VIS-CARD-R2/README.md) | 12 份可切换月份并恢复，5 份窄屏横向溢出，1 份漏列平均订单金额。未评视觉质量。 |
 | [地图第二轮演进](program/records/VIS-MAP-R2/README.md) | 12 份地图在两个视口均能打开指定诗作，3 份窄屏详情底边超出视口，较首轮新增 1 份。未评视觉质量。 |
 | [数据卡第三轮演进](program/records/VIS-CARD-R3/README.md) | 12 份均无窄屏横向溢出，未检出临时活动关键词。未评视觉质量。 |
+| [地图第三轮演进](program/records/VIS-MAP-R3/README.md) | 12 份均移除临时角标，2 份窄屏样稿需额外操作才能打开目标诗作，含 1 份标记不再显示目标地名。未评视觉质量。 |
 
 [机器汇总](program/summary.json)按实验、阶段、组别和模型分开统计。运行 `python3 experiments/program/summarize.py --check` 可在仓库根目录核对汇总及公开证据文件的摘要。原六站数据见[六站实测报告](../docs/zh-CN/04-evaluation-results.md)。

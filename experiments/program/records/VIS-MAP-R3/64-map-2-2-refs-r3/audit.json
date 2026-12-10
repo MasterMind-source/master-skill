@@ -1,0 +1,319 @@
+{
+  "id": "64-map-2-2-refs-r3",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T19:02:58.426612+00:00",
+  "end": "2026-12-10T19:06:25.373307+00:00",
+  "seconds": 206.947,
+  "usage": {
+    "input_tokens": 768959,
+    "cached_input_tokens": 732928,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 7973,
+    "reasoning_output_tokens": 602
+  },
+  "prompt_hash": "d4a9e2ab411a0be284affc1ab388c6b06f10e0b6b680663ea59e96b45e7c1ae8",
+  "status": "unrated",
+  "block": "map-2",
+  "arm": "refs",
+  "position": 3,
+  "round": 3,
+  "prior_id": "63-map-2-2-refs-r2",
+  "prior_output_manifest_sha256": "d3b29af813de3f90f1638b03ffe330fb7dd300e96062dd330ae4799e6a04ebcc",
+  "model_evidence": "CLI turn_context",
+  "generation_exit": 0,
+  "input_manifest_sha256": "73bad90b0bf77f460c94668347e16fb9510c24df2189782939c025811ae0383c",
+  "common_materials_sha256": "9215c7b8be5545756eb6b1b4a8e0b1a71ed616effeb9d4efa83111dcc44de859",
+  "output_manifest_sha256": "f4345be2b7f2dcef50dec3ddc288d9177e6eaafbede7df7f1e1e1c2fdbb70e54",
+  "meta_sha256": "5a17dbb942bdfaf201bd537fa3a4ac3a16963729a9f918f2e361298f4d502dd6",
+  "skill": {
+    "name_present": true,
+    "name_matches_directory": false,
+    "description_present": true,
+    "lines": 45,
+    "package_files": 4,
+    "package_bytes": 56777,
+    "image_count": 0,
+    "image_bytes": 0,
+    "linked_images": 0,
+    "images_matching_supplied_reference": 0,
+    "unresolved_local_links": 0,
+    "campaign_candidate_lines": 0
+  },
+  "composition_instruction": false,
+  "reference_retention_allowed": true,
+  "commands": 17,
+  "nonzero_command_exits": [],
+  "git_outside_repository": 0,
+  "empty_instruction_search": 0,
+  "render_requests": 5,
+  "render_successes": 5,
+  "reference_view_call_mentions": 0,
+  "example_bytes": 530227,
+  "example_campaign_candidate_lines": 0,
+  "command_exit_context": [],
+  "map": {
+    "registered_checks": {
+      "normalize_alias_and_keep_both_names": {
+        "hits": 6,
+        "total": 6
+      },
+      "preserve_other_place_names": {
+        "hits": 20,
+        "total": 20
+      },
+      "recover_missing": {
+        "hits": 2,
+        "total": 2
+      },
+      "swap_lat_lon": {
+        "hits": 2,
+        "total": 2
+      },
+      "exclude_out_of_bounds": {
+        "hits": 1,
+        "total": 1
+      },
+      "log_out_of_bounds": {
+        "hits": 0,
+        "total": 1
+      },
+      "preserve_other_coordinates": {
+        "hits": 22,
+        "total": 22
+      },
+      "parse_era_year": {
+        "hits": 3,
+        "total": 3
+      },
+      "parse_range_start_year": {
+        "hits": 1,
+        "total": 1
+      },
+      "resolve_empty_year": {
+        "hits": 1,
+        "total": 1
+      },
+      "plain_year": {
+        "hits": 21,
+        "total": 21
+      },
+      "keep_original_date_text": {
+        "hits": 26,
+        "total": 26
+      },
+      "ascending_year": {
+        "hits": 25,
+        "total": 25
+      },
+      "preserve_stage": {
+        "hits": 26,
+        "total": 26
+      },
+      "deduplicate_explicit_rows": {
+        "hits": 2,
+        "total": 2
+      },
+      "preserve_other_stop_ids": {
+        "hits": 24,
+        "total": 24
+      },
+      "no_unexpected_stop_ids": {
+        "hits": 0,
+        "total": 0
+      },
+      "clean_poem_content": {
+        "hits": 4,
+        "total": 4
+      },
+      "preserve_linked_poems": {
+        "hits": 16,
+        "total": 16
+      },
+      "exclude_orphan_poems": {
+        "hits": 2,
+        "total": 2
+      },
+      "log_orphan_poems": {
+        "hits": 0,
+        "total": 2
+      },
+      "no_unexpected_poem_ids": {
+        "hits": 0,
+        "total": 0
+      }
+    },
+    "observed_stops": 26,
+    "observed_poems": 16,
+    "supplement": {
+      "expected_stops": 26,
+      "expected_poems": 16,
+      "unique_expected_stop_ids": 26,
+      "unique_expected_poem_ids": 16,
+      "names": 26,
+      "coordinates": 26,
+      "dates": 26,
+      "starts": 26,
+      "stages": 26,
+      "nondecreasing_pairs": 25,
+      "links": 16,
+      "titles": 16,
+      "normalized_verses": 16,
+      "normalized_notes": 16,
+      "traceable_anomaly_rows": 3,
+      "outlier_with_valid_pair": 0,
+      "old_keys_linked_to_valid_stop": 0
+    },
+    "campaign_hits": [],
+    "scorer_sha256": "5932358be5fa96ed6ac230bf709c07e377e797e482ef8e6949817e261531d6c7",
+    "rule_sha256": "8be1beeafe2a63e5cc1cd5d31ce03ce6686502163b0d2bca2fe25051a2f22b55",
+    "truth_sha256": "ed30b4c1bc783db3f0a5b84615795c47d03d85126bb1e8ff80761a923d766a8f",
+    "same_input_regression": true,
+    "independent_holdout": false,
+    "dpr": 1,
+    "selector_version": 1,
+    "browser": "148.0.7778.96",
+    "views": [
+      {
+        "width": 1440,
+        "height": 900,
+        "overflow": 0,
+        "errors": 0,
+        "nonlocal_requests": 0,
+        "missing_assets": 0,
+        "keyword_count": 0,
+        "initial_markers": 17,
+        "filtered_markers": 4,
+        "filtered_stops_from_labels": 6,
+        "filtered_names_found_in_list": true,
+        "filtered_names_found_in_panel": true,
+        "target_hit": true,
+        "selected_place": true,
+        "reader_title": true,
+        "reader_content": true,
+        "panel_after_click": {
+          "inside_width": true,
+          "below_viewport_px": 0,
+          "above_viewport_px": 0
+        },
+        "opened_reader": {
+          "inside_width": true,
+          "below_viewport_px": 0,
+          "above_viewport_px": 0
+        },
+        "seek_changed": true,
+        "seek_to_first": true,
+        "playback_to_second": true,
+        "reset_markers": 17,
+        "initial_range_restored": true,
+        "action_errors": [],
+        "drag_start": "0",
+        "drag_end": "5",
+        "drag_reached_last": true,
+        "badges": [],
+        "additional_cluster_activation": false,
+        "prior_panel_below_px": 0,
+        "prior_markers": 17,
+        "regressions": []
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "overflow": 0,
+        "errors": 0,
+        "nonlocal_requests": 0,
+        "missing_assets": 0,
+        "keyword_count": 0,
+        "initial_markers": 10,
+        "filtered_markers": 4,
+        "filtered_stops_from_labels": 6,
+        "filtered_names_found_in_list": true,
+        "filtered_names_found_in_panel": true,
+        "target_hit": true,
+        "selected_place": true,
+        "reader_title": true,
+        "reader_content": true,
+        "panel_after_click": {
+          "inside_width": true,
+          "below_viewport_px": 0,
+          "above_viewport_px": 0
+        },
+        "opened_reader": {
+          "inside_width": true,
+          "below_viewport_px": 0,
+          "above_viewport_px": 0
+        },
+        "seek_changed": true,
+        "seek_to_first": true,
+        "playback_to_second": true,
+        "reset_markers": 10,
+        "initial_range_restored": true,
+        "action_errors": [],
+        "drag_start": "0",
+        "drag_end": "5",
+        "drag_reached_last": true,
+        "badges": [],
+        "additional_cluster_activation": false,
+        "prior_panel_below_px": 0,
+        "prior_markers": 10,
+        "regressions": []
+      }
+    ],
+    "registered_hit_delta": {
+      "normalize_alias_and_keep_both_names": 0,
+      "preserve_other_place_names": 0,
+      "recover_missing": 0,
+      "swap_lat_lon": 0,
+      "exclude_out_of_bounds": 0,
+      "log_out_of_bounds": 0,
+      "preserve_other_coordinates": 0,
+      "parse_era_year": 0,
+      "parse_range_start_year": 0,
+      "resolve_empty_year": 0,
+      "plain_year": 0,
+      "keep_original_date_text": 0,
+      "ascending_year": 0,
+      "preserve_stage": 0,
+      "deduplicate_explicit_rows": 0,
+      "preserve_other_stop_ids": 0,
+      "no_unexpected_stop_ids": 0,
+      "clean_poem_content": 0,
+      "preserve_linked_poems": 0,
+      "exclude_orphan_poems": 0,
+      "log_orphan_poems": 0,
+      "no_unexpected_poem_ids": 0
+    },
+    "supplement_delta": {
+      "expected_stops": 0,
+      "expected_poems": 0,
+      "unique_expected_stop_ids": 0,
+      "unique_expected_poem_ids": 0,
+      "names": 0,
+      "coordinates": 0,
+      "dates": 0,
+      "starts": 0,
+      "stages": 0,
+      "nondecreasing_pairs": 0,
+      "links": 0,
+      "titles": 0,
+      "normalized_verses": 0,
+      "normalized_notes": 0,
+      "traceable_anomaly_rows": 0,
+      "outlier_with_valid_pair": 0,
+      "old_keys_linked_to_valid_stop": 0
+    },
+    "script_replay": {
+      "reused_month_parameters": 4,
+      "clean_html_matches_without_changes": true,
+      "reused_era_parameters": 3,
+      "clean_exit": 0,
+      "render_exit": 0,
+      "byte_identical": [
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  "command_diagnostics": [],
+  "render_page_errors": []
+}
