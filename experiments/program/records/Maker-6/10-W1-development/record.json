@@ -1,0 +1,18 @@
+{
+  "experiment": "Maker-6",
+  "stage": "development",
+  "arm": "development",
+  "sample": "W1",
+  "block": "W1-1",
+  "protocol": "v1",
+  "model": "gpt-6.2-sol",
+  "run_id": "10-W1-development",
+  "seconds": 56.916,
+  "input_tokens": 100671,
+  "output_tokens": 2192,
+  "status": "unrated",
+  "reason": "本阶段只核对来源、制作过程与包结构，不评定任务效果。",
+  "evidence": {
+    "audit.json": "7256b38d70bd9e7307e5e210bebc261666387745377ef8661213ea1f8f209230"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "experiment": "Maker-6",
+  "stage": "make",
+  "arm": "maker",
+  "sample": "M1",
+  "block": "M1-1",
+  "protocol": "v1",
+  "model": "gpt-6.2-sol",
+  "run_id": "11-M1-make",
+  "seconds": 74.317,
+  "input_tokens": 149975,
+  "output_tokens": 2905,
+  "status": "unrated",
+  "reason": "本阶段只核对来源、制作过程与包结构，不评定任务效果。",
+  "evidence": {
+    "audit.json": "b8bc95b13ea9d2d7ad4ca58b3fb5dbc827b69628b53b1851058b35c6c031c30e"
+  }
+}
