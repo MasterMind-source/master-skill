@@ -2272,6 +2272,262 @@
     }
   },
   {
+    "experiment": "VIS-MAP-TRANSFER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "map-transfer-new",
+    "arm": "D",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 1030.987,
+      "median": 345.541
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 1827467,
+      "median": 547881
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 45864,
+      "median": 15055
+    }
+  },
+  {
+    "experiment": "VIS-MAP-TRANSFER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "map-transfer-new",
+    "arm": "both",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 889.8910000000001,
+      "median": 295.781
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 1537385,
+      "median": 498587
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 39073,
+      "median": 13007
+    }
+  },
+  {
+    "experiment": "VIS-MAP-TRANSFER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "map-transfer-new",
+    "arm": "layout",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 971.718,
+      "median": 314.013
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 1818310,
+      "median": 634703
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 38891,
+      "median": 13182
+    }
+  },
+  {
+    "experiment": "VIS-MAP-TRANSFER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "map-transfer-new",
+    "arm": "refs",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 772.004,
+      "median": 306.934
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 1714921,
+      "median": 621749
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 33566,
+      "median": 13603
+    }
+  },
+  {
+    "experiment": "VIS-MAP-TRANSFER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "map-transfer-old",
+    "arm": "D",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 1017.213,
+      "median": 347.554
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 1825494,
+      "median": 582208
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 45704,
+      "median": 15791
+    }
+  },
+  {
+    "experiment": "VIS-MAP-TRANSFER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "map-transfer-old",
+    "arm": "both",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 1138.097,
+      "median": 386.367
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 2048028,
+      "median": 627546
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 50820,
+      "median": 17217
+    }
+  },
+  {
+    "experiment": "VIS-MAP-TRANSFER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "map-transfer-old",
+    "arm": "layout",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 1154.833,
+      "median": 378.35
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 2433250,
+      "median": 755086
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 50719,
+      "median": 17136
+    }
+  },
+  {
+    "experiment": "VIS-MAP-TRANSFER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "map-transfer-old",
+    "arm": "refs",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 869.889,
+      "median": 369.12
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 2160086,
+      "median": 776614
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 37762,
+      "median": 15974
+    }
+  },
+  {
     "experiment": "W1",
     "protocol": "v1",
     "model": "gpt-6.2-sol",

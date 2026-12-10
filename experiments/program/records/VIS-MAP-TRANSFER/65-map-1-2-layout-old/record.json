@@ -1,0 +1,18 @@
+{
+  "experiment": "VIS-MAP-TRANSFER",
+  "run_id": "65-map-1-2-layout-old",
+  "stage": "map-transfer-old",
+  "sample": "old",
+  "block": "map-1",
+  "arm": "layout",
+  "protocol": "v1",
+  "model": "gpt-6.2-sol",
+  "seconds": 458.737,
+  "input_tokens": 1069802,
+  "output_tokens": 19786,
+  "status": "unrated",
+  "reason": "已复核数据、交互和视口，未作人工视觉评级。",
+  "evidence": {
+    "audit.json": "cd48f8eb1127bf13ae521d43de186a397efdb04b90e61733ab7841128cc1a50c"
+  }
+}

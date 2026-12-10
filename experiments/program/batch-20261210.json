@@ -1,0 +1,1901 @@
+{
+  "queue_entries": 298,
+  "formal": {
+    "runs": 291,
+    "seconds": 44535.634,
+    "status": {
+      "passed": 73,
+      "unrated": 218
+    },
+    "usage": {
+      "input_tokens": 96371578,
+      "cached_input_tokens": 88724864,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1772443,
+      "reasoning_output_tokens": 79001
+    }
+  },
+  "by_model": {
+    "gpt-6.1-sol": {
+      "runs": 18,
+      "seconds": 1431.945,
+      "status": {
+        "passed": 18
+      },
+      "usage": {
+        "input_tokens": 1380407,
+        "cached_input_tokens": 1219584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 55162,
+        "reasoning_output_tokens": 3580
+      }
+    },
+    "gpt-6.2-sol": {
+      "runs": 273,
+      "seconds": 43103.689,
+      "status": {
+        "passed": 55,
+        "unrated": 218
+      },
+      "usage": {
+        "input_tokens": 94991171,
+        "cached_input_tokens": 87505280,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1717281,
+        "reasoning_output_tokens": 75421
+      }
+    }
+  },
+  "formal_start_utc": "2026-12-10T09:54:20.900671+00:00",
+  "formal_end_utc": "2026-12-10T22:22:30.076244+00:00",
+  "model_evidence": "CLI turn_context",
+  "formal_model_mismatches": 0,
+  "completed_turns": 291,
+  "overlapping_formal_runs": 0,
+  "excluded": [
+    {
+      "run_id": "01-o2-1-B-orig",
+      "replacement": "01-o2-1-B-orig-attempt2",
+      "seconds": 62.485,
+      "usage": null,
+      "reason": "missing_openpyxl"
+    }
+  ],
+  "probes": [
+    {
+      "id": "00-env",
+      "seconds": 16.307,
+      "outcome": "error",
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "usage": {
+        "input_tokens": 49177,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 231,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "id": "00-env-render-card-v1",
+      "seconds": 28.709,
+      "outcome": "generated",
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "usage": {
+        "input_tokens": 103209,
+        "cached_input_tokens": 97280,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 716,
+        "reasoning_output_tokens": 36
+      }
+    },
+    {
+      "id": "00-env-render-map-v1",
+      "seconds": 48.142,
+      "outcome": "generated",
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "usage": {
+        "input_tokens": 141211,
+        "cached_input_tokens": 132864,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1500,
+        "reasoning_output_tokens": 58
+      }
+    },
+    {
+      "id": "00-env-v2",
+      "seconds": 15.753,
+      "outcome": "generated",
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "usage": {
+        "input_tokens": 32795,
+        "cached_input_tokens": 27392,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 232,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "id": "00-env-v3",
+      "seconds": 0.009,
+      "outcome": "error",
+      "models": null,
+      "usage": null
+    },
+    {
+      "id": "00-env-v4",
+      "seconds": 19.218,
+      "outcome": "generated",
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "usage": {
+        "input_tokens": 32993,
+        "cached_input_tokens": 27392,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 310,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "separate_checks": [
+    "ENV-001",
+    "SCORE-001",
+    "C-EVAL-001"
+  ],
+  "formal_records": [
+    {
+      "run_id": "01-o2-1-B-orig-attempt2",
+      "experiment": "O2",
+      "cached_input_tokens": 320768,
+      "reasoning_output_tokens": 84
+    },
+    {
+      "run_id": "01-o2-2-A-orig",
+      "experiment": "O2",
+      "cached_input_tokens": 324864,
+      "reasoning_output_tokens": 109
+    },
+    {
+      "run_id": "01-o2-3-A-holdout",
+      "experiment": "O2",
+      "cached_input_tokens": 338176,
+      "reasoning_output_tokens": 234
+    },
+    {
+      "run_id": "01-o2-4-B-holdout",
+      "experiment": "O2",
+      "cached_input_tokens": 205824,
+      "reasoning_output_tokens": 206
+    },
+    {
+      "run_id": "10-G3-development",
+      "experiment": "Maker-6",
+      "cached_input_tokens": 243456,
+      "reasoning_output_tokens": 199
+    },
+    {
+      "run_id": "10-M1-development",
+      "experiment": "Maker-6",
+      "cached_input_tokens": 81280,
+      "reasoning_output_tokens": 20
+    },
+    {
+      "run_id": "10-M2-development",
+      "experiment": "Maker-6",
+      "cached_input_tokens": 119424,
+      "reasoning_output_tokens": 16
+    },
+    {
+      "run_id": "10-O3-development",
+      "experiment": "Maker-6",
+      "cached_input_tokens": 65536,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "run_id": "10-W1-development",
+      "experiment": "Maker-6",
+      "cached_input_tokens": 89472,
+      "reasoning_output_tokens": 12
+    },
+    {
+      "run_id": "10-W2-development",
+      "experiment": "Maker-6",
+      "cached_input_tokens": 80512,
+      "reasoning_output_tokens": 15
+    },
+    {
+      "run_id": "11-G3-make",
+      "experiment": "Maker-6",
+      "cached_input_tokens": 266624,
+      "reasoning_output_tokens": 112
+    },
+    {
+      "run_id": "11-M1-make",
+      "experiment": "Maker-6",
+      "cached_input_tokens": 120832,
+      "reasoning_output_tokens": 33
+    },
+    {
+      "run_id": "11-M2-make",
+      "experiment": "Maker-6",
+      "cached_input_tokens": 184832,
+      "reasoning_output_tokens": 226
+    },
+    {
+      "run_id": "11-O3-make",
+      "experiment": "Maker-6",
+      "cached_input_tokens": 97408,
+      "reasoning_output_tokens": 29
+    },
+    {
+      "run_id": "11-W1-make",
+      "experiment": "Maker-6",
+      "cached_input_tokens": 135168,
+      "reasoning_output_tokens": 18
+    },
+    {
+      "run_id": "11-W2-make",
+      "experiment": "Maker-6",
+      "cached_input_tokens": 120320,
+      "reasoning_output_tokens": 34
+    },
+    {
+      "run_id": "20-00-G3-A-0-1",
+      "experiment": "G3",
+      "cached_input_tokens": 135168,
+      "reasoning_output_tokens": 61
+    },
+    {
+      "run_id": "20-00-M1-A-1-3",
+      "experiment": "M1",
+      "cached_input_tokens": 82304,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "run_id": "20-00-M2-B-1-2",
+      "experiment": "M2",
+      "cached_input_tokens": 101888,
+      "reasoning_output_tokens": 16
+    },
+    {
+      "run_id": "20-00-O3-A-0-2",
+      "experiment": "O3",
+      "cached_input_tokens": 62976,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "run_id": "20-00-W1-B-0-2",
+      "experiment": "W1",
+      "cached_input_tokens": 65792,
+      "reasoning_output_tokens": 28
+    },
+    {
+      "run_id": "20-00-W2-B-1-3",
+      "experiment": "W2",
+      "cached_input_tokens": 104448,
+      "reasoning_output_tokens": 12
+    },
+    {
+      "run_id": "20-01-G3-B-0-1",
+      "experiment": "G3",
+      "cached_input_tokens": 258560,
+      "reasoning_output_tokens": 142
+    },
+    {
+      "run_id": "20-01-M1-B-1-2",
+      "experiment": "M1",
+      "cached_input_tokens": 109824,
+      "reasoning_output_tokens": 7
+    },
+    {
+      "run_id": "20-01-M2-B-1-3",
+      "experiment": "M2",
+      "cached_input_tokens": 127104,
+      "reasoning_output_tokens": 10
+    },
+    {
+      "run_id": "20-01-O3-B-0-2",
+      "experiment": "O3",
+      "cached_input_tokens": 66816,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "run_id": "20-01-W1-B-0-1",
+      "experiment": "W1",
+      "cached_input_tokens": 95360,
+      "reasoning_output_tokens": 22
+    },
+    {
+      "run_id": "20-01-W2-A-1-2",
+      "experiment": "W2",
+      "cached_input_tokens": 85376,
+      "reasoning_output_tokens": 11
+    },
+    {
+      "run_id": "20-02-G3-B-1-2",
+      "experiment": "G3",
+      "cached_input_tokens": 382080,
+      "reasoning_output_tokens": 237
+    },
+    {
+      "run_id": "20-02-M1-B-1-3",
+      "experiment": "M1",
+      "cached_input_tokens": 83840,
+      "reasoning_output_tokens": 21
+    },
+    {
+      "run_id": "20-02-M2-A-0-2",
+      "experiment": "M2",
+      "cached_input_tokens": 130560,
+      "reasoning_output_tokens": 44
+    },
+    {
+      "run_id": "20-02-O3-A-0-1",
+      "experiment": "O3",
+      "cached_input_tokens": 64768,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "run_id": "20-02-W1-B-1-2",
+      "experiment": "W1",
+      "cached_input_tokens": 65280,
+      "reasoning_output_tokens": 8
+    },
+    {
+      "run_id": "20-02-W2-B-0-3",
+      "experiment": "W2",
+      "cached_input_tokens": 81024,
+      "reasoning_output_tokens": 11
+    },
+    {
+      "run_id": "20-03-G3-B-1-1",
+      "experiment": "G3",
+      "cached_input_tokens": 444416,
+      "reasoning_output_tokens": 288
+    },
+    {
+      "run_id": "20-03-M1-B-0-2",
+      "experiment": "M1",
+      "cached_input_tokens": 84096,
+      "reasoning_output_tokens": 10
+    },
+    {
+      "run_id": "20-03-M2-A-0-3",
+      "experiment": "M2",
+      "cached_input_tokens": 87936,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "run_id": "20-03-O3-A-0-3",
+      "experiment": "O3",
+      "cached_input_tokens": 67584,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "run_id": "20-03-W1-A-0-3",
+      "experiment": "W1",
+      "cached_input_tokens": 84352,
+      "reasoning_output_tokens": 9
+    },
+    {
+      "run_id": "20-03-W2-B-0-1",
+      "experiment": "W2",
+      "cached_input_tokens": 69888,
+      "reasoning_output_tokens": 6
+    },
+    {
+      "run_id": "20-04-G3-A-1-3",
+      "experiment": "G3",
+      "cached_input_tokens": 272000,
+      "reasoning_output_tokens": 292
+    },
+    {
+      "run_id": "20-04-M1-A-0-2",
+      "experiment": "M1",
+      "cached_input_tokens": 84352,
+      "reasoning_output_tokens": 39
+    },
+    {
+      "run_id": "20-04-M2-B-0-2",
+      "experiment": "M2",
+      "cached_input_tokens": 133888,
+      "reasoning_output_tokens": 7
+    },
+    {
+      "run_id": "20-04-O3-A-1-3",
+      "experiment": "O3",
+      "cached_input_tokens": 65024,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "run_id": "20-04-W1-B-1-3",
+      "experiment": "W1",
+      "cached_input_tokens": 65280,
+      "reasoning_output_tokens": 8
+    },
+    {
+      "run_id": "20-04-W2-A-0-3",
+      "experiment": "W2",
+      "cached_input_tokens": 78720,
+      "reasoning_output_tokens": 15
+    },
+    {
+      "run_id": "20-05-G3-B-1-3",
+      "experiment": "G3",
+      "cached_input_tokens": 392576,
+      "reasoning_output_tokens": 204
+    },
+    {
+      "run_id": "20-05-M1-A-1-1",
+      "experiment": "M1",
+      "cached_input_tokens": 83328,
+      "reasoning_output_tokens": 26
+    },
+    {
+      "run_id": "20-05-M2-A-1-2",
+      "experiment": "M2",
+      "cached_input_tokens": 113536,
+      "reasoning_output_tokens": 18
+    },
+    {
+      "run_id": "20-05-O3-A-1-2",
+      "experiment": "O3",
+      "cached_input_tokens": 64512,
+      "reasoning_output_tokens": 6
+    },
+    {
+      "run_id": "20-05-W1-B-0-3",
+      "experiment": "W1",
+      "cached_input_tokens": 115968,
+      "reasoning_output_tokens": 33
+    },
+    {
+      "run_id": "20-05-W2-A-1-3",
+      "experiment": "W2",
+      "cached_input_tokens": 67584,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "run_id": "20-06-G3-B-0-2",
+      "experiment": "G3",
+      "cached_input_tokens": 262656,
+      "reasoning_output_tokens": 192
+    },
+    {
+      "run_id": "20-06-M1-B-0-3",
+      "experiment": "M1",
+      "cached_input_tokens": 92544,
+      "reasoning_output_tokens": 16
+    },
+    {
+      "run_id": "20-06-M2-A-1-1",
+      "experiment": "M2",
+      "cached_input_tokens": 137984,
+      "reasoning_output_tokens": 34
+    },
+    {
+      "run_id": "20-06-O3-B-0-3",
+      "experiment": "O3",
+      "cached_input_tokens": 68352,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "run_id": "20-06-W1-A-0-2",
+      "experiment": "W1",
+      "cached_input_tokens": 66560,
+      "reasoning_output_tokens": 9
+    },
+    {
+      "run_id": "20-06-W2-A-1-1",
+      "experiment": "W2",
+      "cached_input_tokens": 91264,
+      "reasoning_output_tokens": 16
+    },
+    {
+      "run_id": "20-07-G3-A-1-1",
+      "experiment": "G3",
+      "cached_input_tokens": 138240,
+      "reasoning_output_tokens": 52
+    },
+    {
+      "run_id": "20-07-M1-A-0-3",
+      "experiment": "M1",
+      "cached_input_tokens": 85888,
+      "reasoning_output_tokens": 21
+    },
+    {
+      "run_id": "20-07-M2-A-0-1",
+      "experiment": "M2",
+      "cached_input_tokens": 125312,
+      "reasoning_output_tokens": 37
+    },
+    {
+      "run_id": "20-07-O3-B-1-3",
+      "experiment": "O3",
+      "cached_input_tokens": 81024,
+      "reasoning_output_tokens": 19
+    },
+    {
+      "run_id": "20-07-W1-A-1-2",
+      "experiment": "W1",
+      "cached_input_tokens": 61952,
+      "reasoning_output_tokens": 14
+    },
+    {
+      "run_id": "20-07-W2-B-1-1",
+      "experiment": "W2",
+      "cached_input_tokens": 89472,
+      "reasoning_output_tokens": 6
+    },
+    {
+      "run_id": "20-08-G3-A-0-3",
+      "experiment": "G3",
+      "cached_input_tokens": 214144,
+      "reasoning_output_tokens": 224
+    },
+    {
+      "run_id": "20-08-M1-A-1-2",
+      "experiment": "M1",
+      "cached_input_tokens": 79232,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "run_id": "20-08-M2-B-0-1",
+      "experiment": "M2",
+      "cached_input_tokens": 105216,
+      "reasoning_output_tokens": 10
+    },
+    {
+      "run_id": "20-08-O3-B-1-1",
+      "experiment": "O3",
+      "cached_input_tokens": 62976,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "run_id": "20-08-W1-A-1-1",
+      "experiment": "W1",
+      "cached_input_tokens": 101632,
+      "reasoning_output_tokens": 59
+    },
+    {
+      "run_id": "20-08-W2-A-0-2",
+      "experiment": "W2",
+      "cached_input_tokens": 67072,
+      "reasoning_output_tokens": 44
+    },
+    {
+      "run_id": "20-09-G3-A-0-2",
+      "experiment": "G3",
+      "cached_input_tokens": 197376,
+      "reasoning_output_tokens": 111
+    },
+    {
+      "run_id": "20-09-M1-B-1-1",
+      "experiment": "M1",
+      "cached_input_tokens": 88448,
+      "reasoning_output_tokens": 29
+    },
+    {
+      "run_id": "20-09-M2-B-1-1",
+      "experiment": "M2",
+      "cached_input_tokens": 118912,
+      "reasoning_output_tokens": 12
+    },
+    {
+      "run_id": "20-09-O3-B-0-1",
+      "experiment": "O3",
+      "cached_input_tokens": 67072,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "run_id": "20-09-W1-A-1-3",
+      "experiment": "W1",
+      "cached_input_tokens": 85376,
+      "reasoning_output_tokens": 9
+    },
+    {
+      "run_id": "20-09-W2-A-0-1",
+      "experiment": "W2",
+      "cached_input_tokens": 63232,
+      "reasoning_output_tokens": 12
+    },
+    {
+      "run_id": "20-10-G3-A-1-2",
+      "experiment": "G3",
+      "cached_input_tokens": 100224,
+      "reasoning_output_tokens": 172
+    },
+    {
+      "run_id": "20-10-M1-A-0-1",
+      "experiment": "M1",
+      "cached_input_tokens": 87168,
+      "reasoning_output_tokens": 14
+    },
+    {
+      "run_id": "20-10-M2-B-0-3",
+      "experiment": "M2",
+      "cached_input_tokens": 110720,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "run_id": "20-10-O3-A-1-1",
+      "experiment": "O3",
+      "cached_input_tokens": 85376,
+      "reasoning_output_tokens": 26
+    },
+    {
+      "run_id": "20-10-W1-A-0-1",
+      "experiment": "W1",
+      "cached_input_tokens": 140160,
+      "reasoning_output_tokens": 42
+    },
+    {
+      "run_id": "20-10-W2-B-1-2",
+      "experiment": "W2",
+      "cached_input_tokens": 116992,
+      "reasoning_output_tokens": 8
+    },
+    {
+      "run_id": "20-11-G3-B-0-3",
+      "experiment": "G3",
+      "cached_input_tokens": 303488,
+      "reasoning_output_tokens": 95
+    },
+    {
+      "run_id": "20-11-M1-B-0-1",
+      "experiment": "M1",
+      "cached_input_tokens": 77952,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "run_id": "20-11-M2-A-1-3",
+      "experiment": "M2",
+      "cached_input_tokens": 74880,
+      "reasoning_output_tokens": 20
+    },
+    {
+      "run_id": "20-11-O3-B-1-2",
+      "experiment": "O3",
+      "cached_input_tokens": 58368,
+      "reasoning_output_tokens": 20
+    },
+    {
+      "run_id": "20-11-W1-B-1-1",
+      "experiment": "W1",
+      "cached_input_tokens": 114304,
+      "reasoning_output_tokens": 12
+    },
+    {
+      "run_id": "20-11-W2-B-0-2",
+      "experiment": "W2",
+      "cached_input_tokens": 80768,
+      "reasoning_output_tokens": 6
+    },
+    {
+      "run_id": "30-d3-evolve",
+      "experiment": "D3",
+      "cached_input_tokens": 81792,
+      "reasoning_output_tokens": 62
+    },
+    {
+      "run_id": "30-g1-evolve",
+      "experiment": "G1",
+      "cached_input_tokens": 83328,
+      "reasoning_output_tokens": 28
+    },
+    {
+      "run_id": "31-d3-00-B-orig",
+      "experiment": "D3",
+      "cached_input_tokens": 535168,
+      "reasoning_output_tokens": 430
+    },
+    {
+      "run_id": "31-d3-01-B-holdout",
+      "experiment": "D3",
+      "cached_input_tokens": 487040,
+      "reasoning_output_tokens": 225
+    },
+    {
+      "run_id": "31-d3-02-A-holdout",
+      "experiment": "D3",
+      "cached_input_tokens": 719104,
+      "reasoning_output_tokens": 385
+    },
+    {
+      "run_id": "31-d3-03-V-holdout",
+      "experiment": "D3",
+      "cached_input_tokens": 720512,
+      "reasoning_output_tokens": 392
+    },
+    {
+      "run_id": "31-d3-04-A-orig",
+      "experiment": "D3",
+      "cached_input_tokens": 656768,
+      "reasoning_output_tokens": 562
+    },
+    {
+      "run_id": "31-d3-05-B-new",
+      "experiment": "D3",
+      "cached_input_tokens": 597248,
+      "reasoning_output_tokens": 428
+    },
+    {
+      "run_id": "31-d3-06-V-new",
+      "experiment": "D3",
+      "cached_input_tokens": 478208,
+      "reasoning_output_tokens": 384
+    },
+    {
+      "run_id": "31-d3-07-A-new",
+      "experiment": "D3",
+      "cached_input_tokens": 579200,
+      "reasoning_output_tokens": 222
+    },
+    {
+      "run_id": "31-d3-08-V-orig",
+      "experiment": "D3",
+      "cached_input_tokens": 700800,
+      "reasoning_output_tokens": 312
+    },
+    {
+      "run_id": "31-g1-00-V-holdout",
+      "experiment": "G1",
+      "cached_input_tokens": 127744,
+      "reasoning_output_tokens": 217
+    },
+    {
+      "run_id": "31-g1-01-A-orig",
+      "experiment": "G1",
+      "cached_input_tokens": 465152,
+      "reasoning_output_tokens": 280
+    },
+    {
+      "run_id": "31-g1-02-B-orig",
+      "experiment": "G1",
+      "cached_input_tokens": 155264,
+      "reasoning_output_tokens": 113
+    },
+    {
+      "run_id": "31-g1-03-A-holdout",
+      "experiment": "G1",
+      "cached_input_tokens": 259456,
+      "reasoning_output_tokens": 249
+    },
+    {
+      "run_id": "31-g1-04-V-orig",
+      "experiment": "G1",
+      "cached_input_tokens": 123392,
+      "reasoning_output_tokens": 154
+    },
+    {
+      "run_id": "31-g1-05-B-holdout",
+      "experiment": "G1",
+      "cached_input_tokens": 358144,
+      "reasoning_output_tokens": 541
+    },
+    {
+      "run_id": "50-upgrade-1-00-m62-B-new",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 84352,
+      "reasoning_output_tokens": 126
+    },
+    {
+      "run_id": "50-upgrade-1-01-m61-T-new",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 95104,
+      "reasoning_output_tokens": 279
+    },
+    {
+      "run_id": "50-upgrade-1-02-m61-B-new",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 36864,
+      "reasoning_output_tokens": 74
+    },
+    {
+      "run_id": "50-upgrade-1-03-m61-A-new",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 71168,
+      "reasoning_output_tokens": 202
+    },
+    {
+      "run_id": "50-upgrade-1-04-m62-B-old",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 85120,
+      "reasoning_output_tokens": 202
+    },
+    {
+      "run_id": "50-upgrade-1-05-m62-A-old",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 101376,
+      "reasoning_output_tokens": 415
+    },
+    {
+      "run_id": "50-upgrade-1-06-m61-T-old",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 78336,
+      "reasoning_output_tokens": 205
+    },
+    {
+      "run_id": "50-upgrade-1-07-m61-A-old",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 82304,
+      "reasoning_output_tokens": 375
+    },
+    {
+      "run_id": "50-upgrade-1-08-m62-A-new",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 77952,
+      "reasoning_output_tokens": 227
+    },
+    {
+      "run_id": "50-upgrade-1-09-m61-B-old",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 65280,
+      "reasoning_output_tokens": 148
+    },
+    {
+      "run_id": "50-upgrade-1-10-m62-T-new",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 67328,
+      "reasoning_output_tokens": 105
+    },
+    {
+      "run_id": "50-upgrade-1-11-m62-T-old",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 85632,
+      "reasoning_output_tokens": 222
+    },
+    {
+      "run_id": "50-upgrade-2-00-m62-B-old",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 102912,
+      "reasoning_output_tokens": 286
+    },
+    {
+      "run_id": "50-upgrade-2-01-m62-B-new",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 106496,
+      "reasoning_output_tokens": 108
+    },
+    {
+      "run_id": "50-upgrade-2-02-m61-A-new",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 52224,
+      "reasoning_output_tokens": 223
+    },
+    {
+      "run_id": "50-upgrade-2-03-m62-T-new",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 85632,
+      "reasoning_output_tokens": 270
+    },
+    {
+      "run_id": "50-upgrade-2-04-m61-B-old",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 44032,
+      "reasoning_output_tokens": 110
+    },
+    {
+      "run_id": "50-upgrade-2-05-m61-B-new",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 53504,
+      "reasoning_output_tokens": 101
+    },
+    {
+      "run_id": "50-upgrade-2-06-m61-T-old",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 76544,
+      "reasoning_output_tokens": 302
+    },
+    {
+      "run_id": "50-upgrade-2-07-m62-T-old",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 106496,
+      "reasoning_output_tokens": 316
+    },
+    {
+      "run_id": "50-upgrade-2-08-m61-A-old",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 94848,
+      "reasoning_output_tokens": 274
+    },
+    {
+      "run_id": "50-upgrade-2-09-m62-A-new",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 62208,
+      "reasoning_output_tokens": 54
+    },
+    {
+      "run_id": "50-upgrade-2-10-m62-A-old",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 94976,
+      "reasoning_output_tokens": 413
+    },
+    {
+      "run_id": "50-upgrade-2-11-m61-T-new",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 57984,
+      "reasoning_output_tokens": 171
+    },
+    {
+      "run_id": "50-upgrade-3-00-m62-A-new",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 60160,
+      "reasoning_output_tokens": 139
+    },
+    {
+      "run_id": "50-upgrade-3-01-m61-B-old",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 65664,
+      "reasoning_output_tokens": 102
+    },
+    {
+      "run_id": "50-upgrade-3-02-m62-B-old",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 84608,
+      "reasoning_output_tokens": 233
+    },
+    {
+      "run_id": "50-upgrade-3-03-m61-A-new",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 62080,
+      "reasoning_output_tokens": 275
+    },
+    {
+      "run_id": "50-upgrade-3-04-m61-T-old",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 85504,
+      "reasoning_output_tokens": 228
+    },
+    {
+      "run_id": "50-upgrade-3-05-m61-B-new",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 47872,
+      "reasoning_output_tokens": 92
+    },
+    {
+      "run_id": "50-upgrade-3-06-m62-T-old",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 83328,
+      "reasoning_output_tokens": 254
+    },
+    {
+      "run_id": "50-upgrade-3-07-m62-T-new",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 67584,
+      "reasoning_output_tokens": 277
+    },
+    {
+      "run_id": "50-upgrade-3-08-m61-A-old",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 88576,
+      "reasoning_output_tokens": 158
+    },
+    {
+      "run_id": "50-upgrade-3-09-m62-A-old",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 147712,
+      "reasoning_output_tokens": 505
+    },
+    {
+      "run_id": "50-upgrade-3-10-m62-B-new",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 79232,
+      "reasoning_output_tokens": 103
+    },
+    {
+      "run_id": "50-upgrade-3-11-m61-T-new",
+      "experiment": "UPGRADE",
+      "cached_input_tokens": 61696,
+      "reasoning_output_tokens": 261
+    },
+    {
+      "run_id": "60-card-1-baseline",
+      "experiment": "VIS-BASE",
+      "cached_input_tokens": 244992,
+      "reasoning_output_tokens": 133
+    },
+    {
+      "run_id": "60-card-2-baseline",
+      "experiment": "VIS-BASE",
+      "cached_input_tokens": 176896,
+      "reasoning_output_tokens": 127
+    },
+    {
+      "run_id": "60-card-3-baseline",
+      "experiment": "VIS-BASE",
+      "cached_input_tokens": 170368,
+      "reasoning_output_tokens": 81
+    },
+    {
+      "run_id": "60-map-1-baseline",
+      "experiment": "VIS-BASE",
+      "cached_input_tokens": 413312,
+      "reasoning_output_tokens": 245
+    },
+    {
+      "run_id": "60-map-2-baseline",
+      "experiment": "VIS-BASE",
+      "cached_input_tokens": 460544,
+      "reasoning_output_tokens": 996
+    },
+    {
+      "run_id": "60-map-3-baseline",
+      "experiment": "VIS-BASE",
+      "cached_input_tokens": 325120,
+      "reasoning_output_tokens": 526
+    },
+    {
+      "run_id": "61-card-1-0-layout-maker",
+      "experiment": "VIS-MAKER",
+      "cached_input_tokens": 545920,
+      "reasoning_output_tokens": 340
+    },
+    {
+      "run_id": "61-card-1-1-refs-maker",
+      "experiment": "VIS-MAKER",
+      "cached_input_tokens": 522496,
+      "reasoning_output_tokens": 379
+    },
+    {
+      "run_id": "61-card-1-2-D-maker",
+      "experiment": "VIS-MAKER",
+      "cached_input_tokens": 237056,
+      "reasoning_output_tokens": 239
+    },
+    {
+      "run_id": "61-card-1-3-both-maker",
+      "experiment": "VIS-MAKER",
+      "cached_input_tokens": 715392,
+      "reasoning_output_tokens": 450
+    },
+    {
+      "run_id": "61-card-2-0-D-maker",
+      "experiment": "VIS-MAKER",
+      "cached_input_tokens": 592256,
+      "reasoning_output_tokens": 279
+    },
+    {
+      "run_id": "61-card-2-1-both-maker",
+      "experiment": "VIS-MAKER",
+      "cached_input_tokens": 303872,
+      "reasoning_output_tokens": 359
+    },
+    {
+      "run_id": "61-card-2-2-layout-maker",
+      "experiment": "VIS-MAKER",
+      "cached_input_tokens": 486784,
+      "reasoning_output_tokens": 367
+    },
+    {
+      "run_id": "61-card-2-3-refs-maker",
+      "experiment": "VIS-MAKER",
+      "cached_input_tokens": 671872,
+      "reasoning_output_tokens": 324
+    },
+    {
+      "run_id": "61-card-3-0-D-maker",
+      "experiment": "VIS-MAKER",
+      "cached_input_tokens": 180608,
+      "reasoning_output_tokens": 104
+    },
+    {
+      "run_id": "61-card-3-1-both-maker",
+      "experiment": "VIS-MAKER",
+      "cached_input_tokens": 560384,
+      "reasoning_output_tokens": 736
+    },
+    {
+      "run_id": "61-card-3-2-layout-maker",
+      "experiment": "VIS-MAKER",
+      "cached_input_tokens": 720384,
+      "reasoning_output_tokens": 609
+    },
+    {
+      "run_id": "61-card-3-3-refs-maker",
+      "experiment": "VIS-MAKER",
+      "cached_input_tokens": 611840,
+      "reasoning_output_tokens": 559
+    },
+    {
+      "run_id": "61-map-1-0-both-maker",
+      "experiment": "VIS-MAP-MAKER",
+      "cached_input_tokens": 340480,
+      "reasoning_output_tokens": 139
+    },
+    {
+      "run_id": "61-map-1-1-refs-maker",
+      "experiment": "VIS-MAP-MAKER",
+      "cached_input_tokens": 368256,
+      "reasoning_output_tokens": 440
+    },
+    {
+      "run_id": "61-map-1-2-layout-maker",
+      "experiment": "VIS-MAP-MAKER",
+      "cached_input_tokens": 179968,
+      "reasoning_output_tokens": 122
+    },
+    {
+      "run_id": "61-map-1-3-D-maker",
+      "experiment": "VIS-MAP-MAKER",
+      "cached_input_tokens": 173184,
+      "reasoning_output_tokens": 78
+    },
+    {
+      "run_id": "61-map-2-0-layout-maker",
+      "experiment": "VIS-MAP-MAKER",
+      "cached_input_tokens": 174080,
+      "reasoning_output_tokens": 137
+    },
+    {
+      "run_id": "61-map-2-1-both-maker",
+      "experiment": "VIS-MAP-MAKER",
+      "cached_input_tokens": 751104,
+      "reasoning_output_tokens": 337
+    },
+    {
+      "run_id": "61-map-2-2-refs-maker",
+      "experiment": "VIS-MAP-MAKER",
+      "cached_input_tokens": 317056,
+      "reasoning_output_tokens": 364
+    },
+    {
+      "run_id": "61-map-2-3-D-maker",
+      "experiment": "VIS-MAP-MAKER",
+      "cached_input_tokens": 363392,
+      "reasoning_output_tokens": 249
+    },
+    {
+      "run_id": "61-map-3-0-layout-maker",
+      "experiment": "VIS-MAP-MAKER",
+      "cached_input_tokens": 245504,
+      "reasoning_output_tokens": 115
+    },
+    {
+      "run_id": "61-map-3-1-D-maker",
+      "experiment": "VIS-MAP-MAKER",
+      "cached_input_tokens": 190720,
+      "reasoning_output_tokens": 185
+    },
+    {
+      "run_id": "61-map-3-2-both-maker",
+      "experiment": "VIS-MAP-MAKER",
+      "cached_input_tokens": 564992,
+      "reasoning_output_tokens": 394
+    },
+    {
+      "run_id": "61-map-3-3-refs-maker",
+      "experiment": "VIS-MAP-MAKER",
+      "cached_input_tokens": 332288,
+      "reasoning_output_tokens": 227
+    },
+    {
+      "run_id": "62-card-1-0-layout-r1",
+      "experiment": "VIS-CARD-R1",
+      "cached_input_tokens": 360832,
+      "reasoning_output_tokens": 220
+    },
+    {
+      "run_id": "62-card-1-1-refs-r1",
+      "experiment": "VIS-CARD-R1",
+      "cached_input_tokens": 149760,
+      "reasoning_output_tokens": 108
+    },
+    {
+      "run_id": "62-card-1-2-D-r1",
+      "experiment": "VIS-CARD-R1",
+      "cached_input_tokens": 136704,
+      "reasoning_output_tokens": 44
+    },
+    {
+      "run_id": "62-card-1-3-both-r1",
+      "experiment": "VIS-CARD-R1",
+      "cached_input_tokens": 210304,
+      "reasoning_output_tokens": 297
+    },
+    {
+      "run_id": "62-card-2-0-D-r1",
+      "experiment": "VIS-CARD-R1",
+      "cached_input_tokens": 185472,
+      "reasoning_output_tokens": 88
+    },
+    {
+      "run_id": "62-card-2-1-both-r1",
+      "experiment": "VIS-CARD-R1",
+      "cached_input_tokens": 314624,
+      "reasoning_output_tokens": 86
+    },
+    {
+      "run_id": "62-card-2-2-layout-r1",
+      "experiment": "VIS-CARD-R1",
+      "cached_input_tokens": 184960,
+      "reasoning_output_tokens": 51
+    },
+    {
+      "run_id": "62-card-2-3-refs-r1",
+      "experiment": "VIS-CARD-R1",
+      "cached_input_tokens": 210432,
+      "reasoning_output_tokens": 118
+    },
+    {
+      "run_id": "62-card-3-0-D-r1",
+      "experiment": "VIS-CARD-R1",
+      "cached_input_tokens": 290048,
+      "reasoning_output_tokens": 89
+    },
+    {
+      "run_id": "62-card-3-1-both-r1",
+      "experiment": "VIS-CARD-R1",
+      "cached_input_tokens": 108032,
+      "reasoning_output_tokens": 44
+    },
+    {
+      "run_id": "62-card-3-2-layout-r1",
+      "experiment": "VIS-CARD-R1",
+      "cached_input_tokens": 231040,
+      "reasoning_output_tokens": 479
+    },
+    {
+      "run_id": "62-card-3-3-refs-r1",
+      "experiment": "VIS-CARD-R1",
+      "cached_input_tokens": 181248,
+      "reasoning_output_tokens": 82
+    },
+    {
+      "run_id": "62-map-1-0-both-r1",
+      "experiment": "VIS-MAP-R1",
+      "cached_input_tokens": 652288,
+      "reasoning_output_tokens": 854
+    },
+    {
+      "run_id": "62-map-1-1-refs-r1",
+      "experiment": "VIS-MAP-R1",
+      "cached_input_tokens": 517760,
+      "reasoning_output_tokens": 553
+    },
+    {
+      "run_id": "62-map-1-2-layout-r1",
+      "experiment": "VIS-MAP-R1",
+      "cached_input_tokens": 697472,
+      "reasoning_output_tokens": 621
+    },
+    {
+      "run_id": "62-map-1-3-D-r1",
+      "experiment": "VIS-MAP-R1",
+      "cached_input_tokens": 435072,
+      "reasoning_output_tokens": 814
+    },
+    {
+      "run_id": "62-map-2-0-layout-r1",
+      "experiment": "VIS-MAP-R1",
+      "cached_input_tokens": 465024,
+      "reasoning_output_tokens": 485
+    },
+    {
+      "run_id": "62-map-2-1-both-r1",
+      "experiment": "VIS-MAP-R1",
+      "cached_input_tokens": 610176,
+      "reasoning_output_tokens": 706
+    },
+    {
+      "run_id": "62-map-2-2-refs-r1",
+      "experiment": "VIS-MAP-R1",
+      "cached_input_tokens": 561792,
+      "reasoning_output_tokens": 718
+    },
+    {
+      "run_id": "62-map-2-3-D-r1",
+      "experiment": "VIS-MAP-R1",
+      "cached_input_tokens": 514816,
+      "reasoning_output_tokens": 555
+    },
+    {
+      "run_id": "62-map-3-0-layout-r1",
+      "experiment": "VIS-MAP-R1",
+      "cached_input_tokens": 720384,
+      "reasoning_output_tokens": 786
+    },
+    {
+      "run_id": "62-map-3-1-D-r1",
+      "experiment": "VIS-MAP-R1",
+      "cached_input_tokens": 658816,
+      "reasoning_output_tokens": 440
+    },
+    {
+      "run_id": "62-map-3-2-both-r1",
+      "experiment": "VIS-MAP-R1",
+      "cached_input_tokens": 628608,
+      "reasoning_output_tokens": 812
+    },
+    {
+      "run_id": "62-map-3-3-refs-r1",
+      "experiment": "VIS-MAP-R1",
+      "cached_input_tokens": 480256,
+      "reasoning_output_tokens": 324
+    },
+    {
+      "run_id": "63-card-1-0-layout-r2",
+      "experiment": "VIS-CARD-R2",
+      "cached_input_tokens": 201088,
+      "reasoning_output_tokens": 143
+    },
+    {
+      "run_id": "63-card-1-1-refs-r2",
+      "experiment": "VIS-CARD-R2",
+      "cached_input_tokens": 302976,
+      "reasoning_output_tokens": 276
+    },
+    {
+      "run_id": "63-card-1-2-D-r2",
+      "experiment": "VIS-CARD-R2",
+      "cached_input_tokens": 253312,
+      "reasoning_output_tokens": 112
+    },
+    {
+      "run_id": "63-card-1-3-both-r2",
+      "experiment": "VIS-CARD-R2",
+      "cached_input_tokens": 447744,
+      "reasoning_output_tokens": 284
+    },
+    {
+      "run_id": "63-card-2-0-D-r2",
+      "experiment": "VIS-CARD-R2",
+      "cached_input_tokens": 210560,
+      "reasoning_output_tokens": 277
+    },
+    {
+      "run_id": "63-card-2-1-both-r2",
+      "experiment": "VIS-CARD-R2",
+      "cached_input_tokens": 442880,
+      "reasoning_output_tokens": 385
+    },
+    {
+      "run_id": "63-card-2-2-layout-r2",
+      "experiment": "VIS-CARD-R2",
+      "cached_input_tokens": 201600,
+      "reasoning_output_tokens": 155
+    },
+    {
+      "run_id": "63-card-2-3-refs-r2",
+      "experiment": "VIS-CARD-R2",
+      "cached_input_tokens": 274944,
+      "reasoning_output_tokens": 266
+    },
+    {
+      "run_id": "63-card-3-0-D-r2",
+      "experiment": "VIS-CARD-R2",
+      "cached_input_tokens": 270976,
+      "reasoning_output_tokens": 138
+    },
+    {
+      "run_id": "63-card-3-1-both-r2",
+      "experiment": "VIS-CARD-R2",
+      "cached_input_tokens": 269184,
+      "reasoning_output_tokens": 262
+    },
+    {
+      "run_id": "63-card-3-2-layout-r2",
+      "experiment": "VIS-CARD-R2",
+      "cached_input_tokens": 296448,
+      "reasoning_output_tokens": 247
+    },
+    {
+      "run_id": "63-card-3-3-refs-r2",
+      "experiment": "VIS-CARD-R2",
+      "cached_input_tokens": 406656,
+      "reasoning_output_tokens": 242
+    },
+    {
+      "run_id": "63-map-1-0-both-r2",
+      "experiment": "VIS-MAP-R2",
+      "cached_input_tokens": 1246592,
+      "reasoning_output_tokens": 992
+    },
+    {
+      "run_id": "63-map-1-1-refs-r2",
+      "experiment": "VIS-MAP-R2",
+      "cached_input_tokens": 635776,
+      "reasoning_output_tokens": 683
+    },
+    {
+      "run_id": "63-map-1-2-layout-r2",
+      "experiment": "VIS-MAP-R2",
+      "cached_input_tokens": 577408,
+      "reasoning_output_tokens": 483
+    },
+    {
+      "run_id": "63-map-1-3-D-r2",
+      "experiment": "VIS-MAP-R2",
+      "cached_input_tokens": 762624,
+      "reasoning_output_tokens": 584
+    },
+    {
+      "run_id": "63-map-2-0-layout-r2",
+      "experiment": "VIS-MAP-R2",
+      "cached_input_tokens": 764160,
+      "reasoning_output_tokens": 748
+    },
+    {
+      "run_id": "63-map-2-1-both-r2",
+      "experiment": "VIS-MAP-R2",
+      "cached_input_tokens": 809216,
+      "reasoning_output_tokens": 849
+    },
+    {
+      "run_id": "63-map-2-2-refs-r2",
+      "experiment": "VIS-MAP-R2",
+      "cached_input_tokens": 625792,
+      "reasoning_output_tokens": 707
+    },
+    {
+      "run_id": "63-map-2-3-D-r2",
+      "experiment": "VIS-MAP-R2",
+      "cached_input_tokens": 571776,
+      "reasoning_output_tokens": 162
+    },
+    {
+      "run_id": "63-map-3-0-layout-r2",
+      "experiment": "VIS-MAP-R2",
+      "cached_input_tokens": 667648,
+      "reasoning_output_tokens": 364
+    },
+    {
+      "run_id": "63-map-3-1-D-r2",
+      "experiment": "VIS-MAP-R2",
+      "cached_input_tokens": 559616,
+      "reasoning_output_tokens": 582
+    },
+    {
+      "run_id": "63-map-3-2-both-r2",
+      "experiment": "VIS-MAP-R2",
+      "cached_input_tokens": 778752,
+      "reasoning_output_tokens": 819
+    },
+    {
+      "run_id": "63-map-3-3-refs-r2",
+      "experiment": "VIS-MAP-R2",
+      "cached_input_tokens": 784000,
+      "reasoning_output_tokens": 868
+    },
+    {
+      "run_id": "64-card-1-0-layout-r3",
+      "experiment": "VIS-CARD-R3",
+      "cached_input_tokens": 345984,
+      "reasoning_output_tokens": 651
+    },
+    {
+      "run_id": "64-card-1-1-refs-r3",
+      "experiment": "VIS-CARD-R3",
+      "cached_input_tokens": 434432,
+      "reasoning_output_tokens": 366
+    },
+    {
+      "run_id": "64-card-1-2-D-r3",
+      "experiment": "VIS-CARD-R3",
+      "cached_input_tokens": 487936,
+      "reasoning_output_tokens": 524
+    },
+    {
+      "run_id": "64-card-1-3-both-r3",
+      "experiment": "VIS-CARD-R3",
+      "cached_input_tokens": 366336,
+      "reasoning_output_tokens": 331
+    },
+    {
+      "run_id": "64-card-2-0-D-r3",
+      "experiment": "VIS-CARD-R3",
+      "cached_input_tokens": 214400,
+      "reasoning_output_tokens": 107
+    },
+    {
+      "run_id": "64-card-2-1-both-r3",
+      "experiment": "VIS-CARD-R3",
+      "cached_input_tokens": 191744,
+      "reasoning_output_tokens": 55
+    },
+    {
+      "run_id": "64-card-2-2-layout-r3",
+      "experiment": "VIS-CARD-R3",
+      "cached_input_tokens": 455168,
+      "reasoning_output_tokens": 230
+    },
+    {
+      "run_id": "64-card-2-3-refs-r3",
+      "experiment": "VIS-CARD-R3",
+      "cached_input_tokens": 306432,
+      "reasoning_output_tokens": 174
+    },
+    {
+      "run_id": "64-card-3-0-D-r3",
+      "experiment": "VIS-CARD-R3",
+      "cached_input_tokens": 588672,
+      "reasoning_output_tokens": 536
+    },
+    {
+      "run_id": "64-card-3-1-both-r3",
+      "experiment": "VIS-CARD-R3",
+      "cached_input_tokens": 516608,
+      "reasoning_output_tokens": 448
+    },
+    {
+      "run_id": "64-card-3-2-layout-r3",
+      "experiment": "VIS-CARD-R3",
+      "cached_input_tokens": 255488,
+      "reasoning_output_tokens": 14
+    },
+    {
+      "run_id": "64-card-3-3-refs-r3",
+      "experiment": "VIS-CARD-R3",
+      "cached_input_tokens": 434176,
+      "reasoning_output_tokens": 437
+    },
+    {
+      "run_id": "64-map-1-0-both-r3",
+      "experiment": "VIS-MAP-R3",
+      "cached_input_tokens": 829440,
+      "reasoning_output_tokens": 494
+    },
+    {
+      "run_id": "64-map-1-1-refs-r3",
+      "experiment": "VIS-MAP-R3",
+      "cached_input_tokens": 959104,
+      "reasoning_output_tokens": 848
+    },
+    {
+      "run_id": "64-map-1-2-layout-r3",
+      "experiment": "VIS-MAP-R3",
+      "cached_input_tokens": 574720,
+      "reasoning_output_tokens": 838
+    },
+    {
+      "run_id": "64-map-1-3-D-r3",
+      "experiment": "VIS-MAP-R3",
+      "cached_input_tokens": 823424,
+      "reasoning_output_tokens": 439
+    },
+    {
+      "run_id": "64-map-2-0-layout-r3",
+      "experiment": "VIS-MAP-R3",
+      "cached_input_tokens": 767616,
+      "reasoning_output_tokens": 574
+    },
+    {
+      "run_id": "64-map-2-1-both-r3",
+      "experiment": "VIS-MAP-R3",
+      "cached_input_tokens": 691584,
+      "reasoning_output_tokens": 489
+    },
+    {
+      "run_id": "64-map-2-2-refs-r3",
+      "experiment": "VIS-MAP-R3",
+      "cached_input_tokens": 732928,
+      "reasoning_output_tokens": 602
+    },
+    {
+      "run_id": "64-map-2-3-D-r3",
+      "experiment": "VIS-MAP-R3",
+      "cached_input_tokens": 754944,
+      "reasoning_output_tokens": 564
+    },
+    {
+      "run_id": "64-map-3-0-layout-r3",
+      "experiment": "VIS-MAP-R3",
+      "cached_input_tokens": 379520,
+      "reasoning_output_tokens": 706
+    },
+    {
+      "run_id": "64-map-3-1-D-r3",
+      "experiment": "VIS-MAP-R3",
+      "cached_input_tokens": 573696,
+      "reasoning_output_tokens": 749
+    },
+    {
+      "run_id": "64-map-3-2-both-r3",
+      "experiment": "VIS-MAP-R3",
+      "cached_input_tokens": 511232,
+      "reasoning_output_tokens": 387
+    },
+    {
+      "run_id": "64-map-3-3-refs-r3",
+      "experiment": "VIS-MAP-R3",
+      "cached_input_tokens": 703360,
+      "reasoning_output_tokens": 402
+    },
+    {
+      "run_id": "65-card-1-0-layout-new",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 205824,
+      "reasoning_output_tokens": 97
+    },
+    {
+      "run_id": "65-card-1-0-layout-old",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 331776,
+      "reasoning_output_tokens": 127
+    },
+    {
+      "run_id": "65-card-1-1-refs-new",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 290432,
+      "reasoning_output_tokens": 224
+    },
+    {
+      "run_id": "65-card-1-1-refs-old",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 225280,
+      "reasoning_output_tokens": 183
+    },
+    {
+      "run_id": "65-card-1-2-D-new",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 294656,
+      "reasoning_output_tokens": 113
+    },
+    {
+      "run_id": "65-card-1-2-D-old",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 216448,
+      "reasoning_output_tokens": 268
+    },
+    {
+      "run_id": "65-card-1-3-both-new",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 309760,
+      "reasoning_output_tokens": 177
+    },
+    {
+      "run_id": "65-card-1-3-both-old",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 208768,
+      "reasoning_output_tokens": 225
+    },
+    {
+      "run_id": "65-card-2-0-D-new",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 306432,
+      "reasoning_output_tokens": 234
+    },
+    {
+      "run_id": "65-card-2-0-D-old",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 335744,
+      "reasoning_output_tokens": 272
+    },
+    {
+      "run_id": "65-card-2-1-both-new",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 233344,
+      "reasoning_output_tokens": 234
+    },
+    {
+      "run_id": "65-card-2-1-both-old",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 192896,
+      "reasoning_output_tokens": 124
+    },
+    {
+      "run_id": "65-card-2-2-layout-new",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 297728,
+      "reasoning_output_tokens": 174
+    },
+    {
+      "run_id": "65-card-2-2-layout-old",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 311424,
+      "reasoning_output_tokens": 127
+    },
+    {
+      "run_id": "65-card-2-3-refs-new",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 259584,
+      "reasoning_output_tokens": 124
+    },
+    {
+      "run_id": "65-card-2-3-refs-old",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 255744,
+      "reasoning_output_tokens": 165
+    },
+    {
+      "run_id": "65-card-3-0-D-new",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 352000,
+      "reasoning_output_tokens": 230
+    },
+    {
+      "run_id": "65-card-3-0-D-old",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 340480,
+      "reasoning_output_tokens": 405
+    },
+    {
+      "run_id": "65-card-3-1-both-new",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 209152,
+      "reasoning_output_tokens": 75
+    },
+    {
+      "run_id": "65-card-3-1-both-old",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 204544,
+      "reasoning_output_tokens": 80
+    },
+    {
+      "run_id": "65-card-3-2-layout-new",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 248320,
+      "reasoning_output_tokens": 121
+    },
+    {
+      "run_id": "65-card-3-2-layout-old",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 190208,
+      "reasoning_output_tokens": 142
+    },
+    {
+      "run_id": "65-card-3-3-refs-new",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 423424,
+      "reasoning_output_tokens": 359
+    },
+    {
+      "run_id": "65-card-3-3-refs-old",
+      "experiment": "VIS-CARD-TRANSFER",
+      "cached_input_tokens": 253952,
+      "reasoning_output_tokens": 380
+    },
+    {
+      "run_id": "65-map-1-0-both-new",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 411264,
+      "reasoning_output_tokens": 478
+    },
+    {
+      "run_id": "65-map-1-0-both-old",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 532352,
+      "reasoning_output_tokens": 723
+    },
+    {
+      "run_id": "65-map-1-1-refs-new",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 584064,
+      "reasoning_output_tokens": 545
+    },
+    {
+      "run_id": "65-map-1-1-refs-old",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 898176,
+      "reasoning_output_tokens": 1310
+    },
+    {
+      "run_id": "65-map-1-2-layout-new",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 676224,
+      "reasoning_output_tokens": 421
+    },
+    {
+      "run_id": "65-map-1-2-layout-old",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 1000960,
+      "reasoning_output_tokens": 1095
+    },
+    {
+      "run_id": "65-map-1-3-D-new",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 528128,
+      "reasoning_output_tokens": 712
+    },
+    {
+      "run_id": "65-map-1-3-D-old",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 552448,
+      "reasoning_output_tokens": 594
+    },
+    {
+      "run_id": "65-map-2-0-layout-new",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 419200,
+      "reasoning_output_tokens": 599
+    },
+    {
+      "run_id": "65-map-2-0-layout-old",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 566144,
+      "reasoning_output_tokens": 580
+    },
+    {
+      "run_id": "65-map-2-1-both-new",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 565888,
+      "reasoning_output_tokens": 720
+    },
+    {
+      "run_id": "65-map-2-1-both-old",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 593536,
+      "reasoning_output_tokens": 1049
+    },
+    {
+      "run_id": "65-map-2-2-refs-new",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 377344,
+      "reasoning_output_tokens": 274
+    },
+    {
+      "run_id": "65-map-2-2-refs-old",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 382592,
+      "reasoning_output_tokens": 386
+    },
+    {
+      "run_id": "65-map-2-3-D-new",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 748032,
+      "reasoning_output_tokens": 710
+    },
+    {
+      "run_id": "65-map-2-3-D-old",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 675072,
+      "reasoning_output_tokens": 636
+    },
+    {
+      "run_id": "65-map-3-0-layout-new",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 588288,
+      "reasoning_output_tokens": 487
+    },
+    {
+      "run_id": "65-map-3-0-layout-old",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 688768,
+      "reasoning_output_tokens": 445
+    },
+    {
+      "run_id": "65-map-3-1-D-new",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 475008,
+      "reasoning_output_tokens": 584
+    },
+    {
+      "run_id": "65-map-3-1-D-old",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 478208,
+      "reasoning_output_tokens": 486
+    },
+    {
+      "run_id": "65-map-3-2-both-new",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 466944,
+      "reasoning_output_tokens": 849
+    },
+    {
+      "run_id": "65-map-3-2-both-old",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 820736,
+      "reasoning_output_tokens": 1141
+    },
+    {
+      "run_id": "65-map-3-3-refs-new",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 643968,
+      "reasoning_output_tokens": 827
+    },
+    {
+      "run_id": "65-map-3-3-refs-old",
+      "experiment": "VIS-MAP-TRANSFER",
+      "cached_input_tokens": 739840,
+      "reasoning_output_tokens": 985
+    }
+  ]
+}
