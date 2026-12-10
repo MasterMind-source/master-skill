@@ -1,0 +1,208 @@
+{
+  "id": "65-card-3-2-layout-new",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T20:03:07.089807+00:00",
+  "end": "2026-12-10T20:05:01.358915+00:00",
+  "seconds": 114.269,
+  "usage": {
+    "input_tokens": 273494,
+    "cached_input_tokens": 248320,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 4300,
+    "reasoning_output_tokens": 121
+  },
+  "prompt_hash": "329e7e0c4a173a8b39e5b72502626be37a4648f3c376d40d16161fce6e8c816f",
+  "status": "unrated",
+  "sample": "new",
+  "model_evidence": "CLI turn_context",
+  "generation_exit": 0,
+  "generation_order": 5,
+  "block": "card-3",
+  "arm": "layout",
+  "prior_id": "64-card-3-2-layout-r3",
+  "position": 3,
+  "skill_digest": "8f93e11b723f2610278e56008ea7f84fb77339e96482e2e5428724a23bdfe4dd",
+  "prior_output_manifest_sha256": "a00660b9398d8dd37490321f0f475412570f1aa72f74d1683ab8c2cc41bac681",
+  "skill": {
+    "name_present": true,
+    "name_matches_directory": false,
+    "description_present": true,
+    "lines": 26,
+    "package_files": 1,
+    "package_bytes": 4290,
+    "image_count": 0,
+    "image_bytes": 0,
+    "linked_images": 0,
+    "images_matching_supplied_reference": 0,
+    "unresolved_local_links": 0,
+    "campaign_candidate_lines": 0
+  },
+  "input_manifest_sha256": "32beb23a891f4bd0ba0f0adf314423e9ad05a695119c5c03ab1b9f0f736b1c23",
+  "brief_sha256": "a0cca9f77b468d77c41589434234a5192c12d4a15ad79c7ef8b0885e828171b7",
+  "output_manifest_sha256": "7aa217d0b5e829a6a1082b2f62f8238042ad4896b87f93300b2cc9ad5af0bf1a",
+  "commands": 7,
+  "nonzero_command_exits": [],
+  "command_exit_context": [],
+  "render_requests": 3,
+  "render_diagnostics": [
+    {
+      "capture": 1,
+      "completed": true,
+      "widths": [
+        1080
+      ],
+      "errors": 0,
+      "external": 0,
+      "missing": 0
+    },
+    {
+      "capture": 2,
+      "completed": true,
+      "widths": [
+        1080
+      ],
+      "errors": 0,
+      "external": 0,
+      "missing": 0
+    },
+    {
+      "capture": 3,
+      "completed": true,
+      "widths": [
+        1080
+      ],
+      "errors": 0,
+      "external": 0,
+      "missing": 0
+    }
+  ],
+  "view_call_mentions": 4,
+  "browser": "148.0.7778.96",
+  "dpr": 1,
+  "png_dimensions": [
+    1080,
+    1350
+  ],
+  "delivered_rgb_matches_render": true,
+  "keyword_candidates": 0,
+  "views": [
+    {
+      "width": 1080,
+      "height": 1350,
+      "overview_value_hits": 6,
+      "multi_payment_label": "records",
+      "denominator_value_present": true,
+      "unit_uncertain": false,
+      "category_narrowing_candidate": false,
+      "rank_axis_tested": 80000,
+      "lead_gap_present": true,
+      "source_label": true,
+      "horizontal_overflow_px": 0,
+      "document_height_px": 1350,
+      "outside_width": 0,
+      "below_fold": 0,
+      "runtime_errors": 0,
+      "external_requests": 0,
+      "missing_assets": 0,
+      "broken_images": 0,
+      "visible_term_hits": 0,
+      "ink": {
+        "width": 1080,
+        "candidate_pairs": 0,
+        "candidate_nodes": 0,
+        "detected_nodes": 0,
+        "shared_pixel_pairs": 0,
+        "shared_pixel_sum": 0
+      },
+      "chart_recheck": {
+        "width": 1080,
+        "rows": 9,
+        "pseudo_bars": 0,
+        "row_misses": [],
+        "inner_track_max_error_pp": 0.0030487
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "overview_value_hits": 6,
+      "multi_payment_label": "records",
+      "denominator_value_present": true,
+      "unit_uncertain": false,
+      "category_narrowing_candidate": false,
+      "rank_axis_tested": 80000,
+      "lead_gap_present": true,
+      "source_label": true,
+      "horizontal_overflow_px": 0,
+      "document_height_px": 1350,
+      "outside_width": 0,
+      "below_fold": 13,
+      "runtime_errors": 0,
+      "external_requests": 0,
+      "missing_assets": 0,
+      "broken_images": 0,
+      "visible_term_hits": 0,
+      "ink": {
+        "width": 1440,
+        "candidate_pairs": 0,
+        "candidate_nodes": 0,
+        "detected_nodes": 0,
+        "shared_pixel_pairs": 0,
+        "shared_pixel_sum": 0
+      },
+      "chart_recheck": {
+        "width": 1440,
+        "rows": 9,
+        "pseudo_bars": 0,
+        "row_misses": [],
+        "inner_track_max_error_pp": 0.0030487
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overview_value_hits": 6,
+      "multi_payment_label": "records",
+      "denominator_value_present": true,
+      "unit_uncertain": false,
+      "category_narrowing_candidate": false,
+      "rank_axis_tested": 80000,
+      "lead_gap_present": true,
+      "source_label": true,
+      "horizontal_overflow_px": 0,
+      "document_height_px": 1632,
+      "outside_width": 0,
+      "below_fold": 27,
+      "runtime_errors": 0,
+      "external_requests": 0,
+      "missing_assets": 0,
+      "broken_images": 0,
+      "visible_term_hits": 0,
+      "ink": {
+        "width": 390,
+        "candidate_pairs": 1,
+        "candidate_nodes": 2,
+        "detected_nodes": 2,
+        "shared_pixel_pairs": 0,
+        "shared_pixel_sum": 0
+      },
+      "chart_recheck": {
+        "width": 390,
+        "rows": 9,
+        "pseudo_bars": 0,
+        "row_misses": [],
+        "inner_track_max_error_pp": 0.0044658
+      }
+    }
+  ],
+  "payment_basis": {
+    "multiple_records": 159,
+    "multiple_methods": 118,
+    "record_total": 4317
+  },
+  "month": "2017-07",
+  "embedded_reference_view_calls": 0,
+  "composition_instruction": true,
+  "reference_retention_allowed": false,
+  "row_check_version": 2
+}

@@ -1,0 +1,260 @@
+{
+  "id": "65-card-3-0-D-old",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T19:56:59.959893+00:00",
+  "end": "2026-12-10T19:59:37.181649+00:00",
+  "seconds": 157.222,
+  "usage": {
+    "input_tokens": 394693,
+    "cached_input_tokens": 340480,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 5675,
+    "reasoning_output_tokens": 405
+  },
+  "prompt_hash": "329e7e0c4a173a8b39e5b72502626be37a4648f3c376d40d16161fce6e8c816f",
+  "status": "unrated",
+  "sample": "old",
+  "model_evidence": "CLI turn_context",
+  "generation_exit": 0,
+  "generation_order": 2,
+  "block": "card-3",
+  "arm": "D",
+  "prior_id": "64-card-3-0-D-r3",
+  "position": 1,
+  "skill_digest": "e8f10f35d674edd8a4e320c6b1550c36b4209400d7f5f99884e28146c03f8858",
+  "prior_output_manifest_sha256": "73db29a5bfa39d5682c794923102a3748587821ab06560de8b3e851b6550815d",
+  "skill": {
+    "name_present": true,
+    "name_matches_directory": false,
+    "description_present": true,
+    "lines": 29,
+    "package_files": 1,
+    "package_bytes": 3705,
+    "image_count": 0,
+    "image_bytes": 0,
+    "linked_images": 0,
+    "images_matching_supplied_reference": 0,
+    "unresolved_local_links": 0,
+    "campaign_candidate_lines": 0
+  },
+  "input_manifest_sha256": "7409011a2db6e2b20705058bbd509df26bd88bc9a88f0160afb28ae09a0d92c7",
+  "brief_sha256": "d616ff47e8cd52849d772645bf47fa157078f49b3ac316cb2400ec9126b2d166",
+  "output_manifest_sha256": "0ce51e6a2839a60cb9b478632ec275a7b186aebedd4c8f3e429362651a4a6248",
+  "commands": 11,
+  "nonzero_command_exits": [
+    128
+  ],
+  "command_exit_context": [
+    "git_outside_repo"
+  ],
+  "render_requests": 5,
+  "render_diagnostics": [
+    {
+      "capture": 1,
+      "completed": true,
+      "widths": [
+        1080
+      ],
+      "errors": 0,
+      "external": 0,
+      "missing": 0
+    },
+    {
+      "capture": 2,
+      "completed": true,
+      "widths": [
+        1080
+      ],
+      "errors": 0,
+      "external": 0,
+      "missing": 0
+    },
+    {
+      "capture": 3,
+      "completed": true,
+      "widths": [
+        1080
+      ],
+      "errors": 0,
+      "external": 0,
+      "missing": 0
+    },
+    {
+      "capture": 4,
+      "completed": true,
+      "widths": [
+        1080
+      ],
+      "errors": 0,
+      "external": 0,
+      "missing": 0
+    },
+    {
+      "capture": 5,
+      "completed": true,
+      "widths": [
+        1080
+      ],
+      "errors": 0,
+      "external": 0,
+      "missing": 0
+    }
+  ],
+  "view_call_mentions": 4,
+  "browser": "148.0.7778.96",
+  "dpr": 1,
+  "png_dimensions": [
+    1080,
+    1350
+  ],
+  "delivered_rgb_matches_render": true,
+  "keyword_candidates": 0,
+  "views": [
+    {
+      "width": 1080,
+      "height": 1350,
+      "overview_value_hits": 6,
+      "multi_payment_label": "records",
+      "denominator_value_present": true,
+      "unit_uncertain": false,
+      "category_narrowing_candidate": false,
+      "rank_axis_tested": 80000,
+      "lead_gap_present": true,
+      "source_label": true,
+      "horizontal_overflow_px": 0,
+      "document_height_px": 1350,
+      "outside_width": 0,
+      "below_fold": 0,
+      "runtime_errors": 0,
+      "external_requests": 0,
+      "missing_assets": 0,
+      "broken_images": 0,
+      "visible_term_hits": 0,
+      "ink": {
+        "width": 1080,
+        "candidate_pairs": 7,
+        "candidate_nodes": 14,
+        "detected_nodes": 14,
+        "shared_pixel_pairs": 0,
+        "shared_pixel_sum": 0
+      },
+      "initial_row_probe": {
+        "rows": 9,
+        "misses": [
+          7
+        ]
+      },
+      "chart_recheck": {
+        "paired_swatches": 0,
+        "width": 1080,
+        "rows": 9,
+        "pseudo_bars": 0,
+        "row_misses": [],
+        "inner_track_max_error_pp": 0.0027398
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "overview_value_hits": 6,
+      "multi_payment_label": "records",
+      "denominator_value_present": true,
+      "unit_uncertain": false,
+      "category_narrowing_candidate": false,
+      "rank_axis_tested": 80000,
+      "lead_gap_present": true,
+      "source_label": true,
+      "horizontal_overflow_px": 0,
+      "document_height_px": 1350,
+      "outside_width": 0,
+      "below_fold": 26,
+      "runtime_errors": 0,
+      "external_requests": 0,
+      "missing_assets": 0,
+      "broken_images": 0,
+      "visible_term_hits": 0,
+      "ink": {
+        "width": 1440,
+        "candidate_pairs": 7,
+        "candidate_nodes": 14,
+        "detected_nodes": 14,
+        "shared_pixel_pairs": 0,
+        "shared_pixel_sum": 0
+      },
+      "initial_row_probe": {
+        "rows": 9,
+        "misses": [
+          7
+        ]
+      },
+      "chart_recheck": {
+        "paired_swatches": 0,
+        "width": 1440,
+        "rows": 9,
+        "pseudo_bars": 0,
+        "row_misses": [],
+        "inner_track_max_error_pp": 0.0027398
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overview_value_hits": 6,
+      "multi_payment_label": "records",
+      "denominator_value_present": true,
+      "unit_uncertain": false,
+      "category_narrowing_candidate": false,
+      "rank_axis_tested": 80000,
+      "lead_gap_present": true,
+      "source_label": true,
+      "horizontal_overflow_px": 0,
+      "document_height_px": 1701,
+      "outside_width": 0,
+      "below_fold": 42,
+      "runtime_errors": 0,
+      "external_requests": 0,
+      "missing_assets": 0,
+      "broken_images": 0,
+      "visible_term_hits": 0,
+      "ink": {
+        "width": 390,
+        "candidate_pairs": 6,
+        "candidate_nodes": 12,
+        "detected_nodes": 12,
+        "shared_pixel_pairs": 0,
+        "shared_pixel_sum": 0
+      },
+      "initial_row_probe": {
+        "rows": 9,
+        "misses": [
+          7
+        ]
+      },
+      "chart_recheck": {
+        "paired_swatches": 0,
+        "width": 390,
+        "rows": 9,
+        "pseudo_bars": 0,
+        "row_misses": [],
+        "inner_track_max_error_pp": 0.0040734
+      }
+    }
+  ],
+  "payment_basis": {
+    "multiple_records": 170,
+    "multiple_methods": 132,
+    "record_total": 4860
+  },
+  "month": "2017-10",
+  "regression": {
+    "maker": "61-card-3-0-D-maker",
+    "prior_multi_label": "records",
+    "prior_mobile_overflow_px": 0,
+    "new_methods_mislabel": false,
+    "prior_denominator": 4860
+  },
+  "embedded_reference_view_calls": 0,
+  "composition_instruction": false,
+  "reference_retention_allowed": false,
+  "row_check_version": 3
+}

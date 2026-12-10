@@ -1376,6 +1376,262 @@
     }
   },
   {
+    "experiment": "VIS-CARD-TRANSFER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "card-transfer-new",
+    "arm": "D",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 395.577,
+      "median": 131.312
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 1028863,
+      "median": 331936
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 14451,
+      "median": 4939
+    }
+  },
+  {
+    "experiment": "VIS-CARD-TRANSFER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "card-transfer-new",
+    "arm": "both",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 343.775,
+      "median": 120.34
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 820035,
+      "median": 265796
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 12629,
+      "median": 4377
+    }
+  },
+  {
+    "experiment": "VIS-CARD-TRANSFER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "card-transfer-new",
+    "arm": "layout",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 331.447,
+      "median": 112.974
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 827766,
+      "median": 273494
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 12237,
+      "median": 4069
+    }
+  },
+  {
+    "experiment": "VIS-CARD-TRANSFER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "card-transfer-new",
+    "arm": "refs",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 412.193,
+      "median": 125.265
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 1052072,
+      "median": 310191
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 15618,
+      "median": 4846
+    }
+  },
+  {
+    "experiment": "VIS-CARD-TRANSFER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "card-transfer-old",
+    "arm": "D",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 413.677,
+      "median": 139.069
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 1023524,
+      "median": 384154
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 15237,
+      "median": 5014
+    }
+  },
+  {
+    "experiment": "VIS-CARD-TRANSFER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "card-transfer-old",
+    "arm": "both",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 330.38800000000003,
+      "median": 111.028
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 671014,
+      "median": 218537
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 12415,
+      "median": 4106
+    }
+  },
+  {
+    "experiment": "VIS-CARD-TRANSFER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "card-transfer-old",
+    "arm": "layout",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 358.856,
+      "median": 123.469
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 908641,
+      "median": 342769
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 13706,
+      "median": 4617
+    }
+  },
+  {
+    "experiment": "VIS-CARD-TRANSFER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "card-transfer-old",
+    "arm": "refs",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 353.406,
+      "median": 109.933
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 781441,
+      "median": 269401
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 13533,
+      "median": 4174
+    }
+  },
+  {
     "experiment": "VIS-MAKER",
     "protocol": "v1",
     "model": "gpt-6.2-sol",

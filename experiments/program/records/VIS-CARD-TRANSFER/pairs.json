@@ -1,0 +1,1051 @@
+{
+  "blocks": [
+    {
+      "block": "card-1",
+      "samples": {
+        "new": {
+          "runs": {
+            "D": "65-card-1-2-D-new",
+            "layout": "65-card-1-0-layout-new",
+            "refs": "65-card-1-1-refs-new",
+            "both": "65-card-1-3-both-new"
+          },
+          "differences": {
+            "layout_minus_D": {
+              "seconds": -18.361,
+              "input_tokens": -95290.0,
+              "cached_input_tokens": -88832.0,
+              "output_tokens": -692.0,
+              "package_bytes": 1233.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "both_minus_refs": {
+              "seconds": 4.843,
+              "input_tokens": 33495.0,
+              "cached_input_tokens": 19328.0,
+              "output_tokens": -181.0,
+              "package_bytes": -184.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "refs_minus_D": {
+              "seconds": 2.7,
+              "input_tokens": -15077.0,
+              "cached_input_tokens": -4224.0,
+              "output_tokens": 286.0,
+              "package_bytes": 613.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "both_minus_layout": {
+              "seconds": 25.904,
+              "input_tokens": 113708.0,
+              "cached_input_tokens": 103936.0,
+              "output_tokens": 797.0,
+              "package_bytes": -804.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "both_minus_D": {
+              "seconds": 7.543,
+              "input_tokens": 18418.0,
+              "cached_input_tokens": 15104.0,
+              "output_tokens": 105.0,
+              "package_bytes": 429.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "interaction": {
+              "seconds": 23.204,
+              "input_tokens": 128785.0,
+              "cached_input_tokens": 108160.0,
+              "output_tokens": 511.0,
+              "package_bytes": -1417.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            }
+          }
+        },
+        "old": {
+          "runs": {
+            "D": "65-card-1-2-D-old",
+            "layout": "65-card-1-0-layout-old",
+            "refs": "65-card-1-1-refs-old",
+            "both": "65-card-1-3-both-old"
+          },
+          "differences": {
+            "layout_minus_D": {
+              "seconds": 15.689,
+              "input_tokens": 107354.0,
+              "cached_input_tokens": 115328.0,
+              "output_tokens": 539.0,
+              "package_bytes": 1233.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": -1.0
+            },
+            "both_minus_refs": {
+              "seconds": 1.095,
+              "input_tokens": 5538.0,
+              "cached_input_tokens": -16512.0,
+              "output_tokens": -68.0,
+              "package_bytes": -184.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": -1.0
+            },
+            "refs_minus_D": {
+              "seconds": -7.453,
+              "input_tokens": -5939.0,
+              "cached_input_tokens": 8832.0,
+              "output_tokens": -374.0,
+              "package_bytes": 613.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "both_minus_layout": {
+              "seconds": -22.047,
+              "input_tokens": -107755.0,
+              "cached_input_tokens": -123008.0,
+              "output_tokens": -981.0,
+              "package_bytes": -804.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "both_minus_D": {
+              "seconds": -6.358,
+              "input_tokens": -401.0,
+              "cached_input_tokens": -7680.0,
+              "output_tokens": -442.0,
+              "package_bytes": 429.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": -1.0
+            },
+            "interaction": {
+              "seconds": -14.594,
+              "input_tokens": -101816.0,
+              "cached_input_tokens": -131840.0,
+              "output_tokens": -607.0,
+              "package_bytes": -1417.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            }
+          }
+        }
+      },
+      "new_minus_old": {
+        "D": {
+          "seconds": 5.179,
+          "input_tokens": 71351.0,
+          "cached_input_tokens": 78208.0,
+          "output_tokens": 12.0,
+          "package_bytes": 0.0,
+          "mobile_overflow_px": 0.0,
+          "methods_mislabel": -1.0
+        },
+        "layout": {
+          "seconds": -28.871,
+          "input_tokens": -131293.0,
+          "cached_input_tokens": -125952.0,
+          "output_tokens": -1219.0,
+          "package_bytes": 0.0,
+          "mobile_overflow_px": 0.0,
+          "methods_mislabel": 0.0
+        },
+        "refs": {
+          "seconds": 15.332,
+          "input_tokens": 62213.0,
+          "cached_input_tokens": 65152.0,
+          "output_tokens": 672.0,
+          "package_bytes": 0.0,
+          "mobile_overflow_px": 0.0,
+          "methods_mislabel": -1.0
+        },
+        "both": {
+          "seconds": 19.08,
+          "input_tokens": 90170.0,
+          "cached_input_tokens": 100992.0,
+          "output_tokens": 559.0,
+          "package_bytes": 0.0,
+          "mobile_overflow_px": 0.0,
+          "methods_mislabel": 0.0
+        }
+      }
+    },
+    {
+      "block": "card-2",
+      "samples": {
+        "new": {
+          "runs": {
+            "D": "65-card-2-0-D-new",
+            "layout": "65-card-2-2-layout-new",
+            "refs": "65-card-2-3-refs-new",
+            "both": "65-card-2-1-both-new"
+          },
+          "differences": {
+            "layout_minus_D": {
+              "seconds": -18.338,
+              "input_tokens": 1598.0,
+              "cached_input_tokens": -8704.0,
+              "output_tokens": -883.0,
+              "package_bytes": 511.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": -1.0
+            },
+            "both_minus_refs": {
+              "seconds": -3.322,
+              "input_tokens": -44395.0,
+              "cached_input_tokens": -26240.0,
+              "output_tokens": -95.0,
+              "package_bytes": 182060.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "refs_minus_D": {
+              "seconds": -7.65,
+              "input_tokens": -21745.0,
+              "cached_input_tokens": -46848.0,
+              "output_tokens": -480.0,
+              "package_bytes": 701.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": -1.0
+            },
+            "both_minus_layout": {
+              "seconds": 7.366,
+              "input_tokens": -67738.0,
+              "cached_input_tokens": -64384.0,
+              "output_tokens": 308.0,
+              "package_bytes": 182250.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "both_minus_D": {
+              "seconds": -10.972,
+              "input_tokens": -66140.0,
+              "cached_input_tokens": -73088.0,
+              "output_tokens": -575.0,
+              "package_bytes": 182761.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": -1.0
+            },
+            "interaction": {
+              "seconds": 15.016,
+              "input_tokens": -45993.0,
+              "cached_input_tokens": -17536.0,
+              "output_tokens": 788.0,
+              "package_bytes": 181549.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 1.0
+            }
+          }
+        },
+        "old": {
+          "runs": {
+            "D": "65-card-2-0-D-old",
+            "layout": "65-card-2-2-layout-old",
+            "refs": "65-card-2-3-refs-old",
+            "both": "65-card-2-1-both-old"
+          },
+          "differences": {
+            "layout_minus_D": {
+              "seconds": -15.6,
+              "input_tokens": -41385.0,
+              "cached_input_tokens": -24320.0,
+              "output_tokens": -397.0,
+              "package_bytes": 511.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": -1.0
+            },
+            "both_minus_refs": {
+              "seconds": -2.454,
+              "input_tokens": -61200.0,
+              "cached_input_tokens": -62848.0,
+              "output_tokens": 141.0,
+              "package_bytes": 182060.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "refs_minus_D": {
+              "seconds": -33.809,
+              "input_tokens": -114753.0,
+              "cached_input_tokens": -80000.0,
+              "output_tokens": -1252.0,
+              "package_bytes": 701.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": -1.0
+            },
+            "both_minus_layout": {
+              "seconds": -20.663,
+              "input_tokens": -134568.0,
+              "cached_input_tokens": -118528.0,
+              "output_tokens": -714.0,
+              "package_bytes": 182250.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "both_minus_D": {
+              "seconds": -36.263,
+              "input_tokens": -175953.0,
+              "cached_input_tokens": -142848.0,
+              "output_tokens": -1111.0,
+              "package_bytes": 182761.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": -1.0
+            },
+            "interaction": {
+              "seconds": 13.146,
+              "input_tokens": -19815.0,
+              "cached_input_tokens": -38528.0,
+              "output_tokens": 538.0,
+              "package_bytes": 181549.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 1.0
+            }
+          }
+        }
+      },
+      "new_minus_old": {
+        "D": {
+          "seconds": -7.757,
+          "input_tokens": -52218.0,
+          "cached_input_tokens": -29312.0,
+          "output_tokens": -62.0,
+          "package_bytes": 0.0,
+          "mobile_overflow_px": 0.0,
+          "methods_mislabel": 0.0
+        },
+        "layout": {
+          "seconds": -10.495,
+          "input_tokens": -9235.0,
+          "cached_input_tokens": -13696.0,
+          "output_tokens": -548.0,
+          "package_bytes": 0.0,
+          "mobile_overflow_px": 0.0,
+          "methods_mislabel": 0.0
+        },
+        "refs": {
+          "seconds": 18.402,
+          "input_tokens": 40790.0,
+          "cached_input_tokens": 3840.0,
+          "output_tokens": 710.0,
+          "package_bytes": 0.0,
+          "mobile_overflow_px": 0.0,
+          "methods_mislabel": 0.0
+        },
+        "both": {
+          "seconds": 17.534,
+          "input_tokens": 57595.0,
+          "cached_input_tokens": 40448.0,
+          "output_tokens": 474.0,
+          "package_bytes": 0.0,
+          "mobile_overflow_px": 0.0,
+          "methods_mislabel": 0.0
+        }
+      }
+    },
+    {
+      "block": "card-3",
+      "samples": {
+        "new": {
+          "runs": {
+            "D": "65-card-3-0-D-new",
+            "layout": "65-card-3-2-layout-new",
+            "refs": "65-card-3-3-refs-new",
+            "both": "65-card-3-1-both-new"
+          },
+          "differences": {
+            "layout_minus_D": {
+              "seconds": -27.431,
+              "input_tokens": -107405.0,
+              "cached_input_tokens": -103680.0,
+              "output_tokens": -639.0,
+              "package_bytes": 585.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "both_minus_refs": {
+              "seconds": -69.939,
+              "input_tokens": -221137.0,
+              "cached_input_tokens": -214272.0,
+              "output_tokens": -2713.0,
+              "package_bytes": -891.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "refs_minus_D": {
+              "seconds": 21.566,
+              "input_tokens": 60031.0,
+              "cached_input_tokens": 71424.0,
+              "output_tokens": 1361.0,
+              "package_bytes": 1523.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "both_minus_layout": {
+              "seconds": -20.942,
+              "input_tokens": -53701.0,
+              "cached_input_tokens": -39168.0,
+              "output_tokens": -713.0,
+              "package_bytes": 47.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "both_minus_D": {
+              "seconds": -48.373,
+              "input_tokens": -161106.0,
+              "cached_input_tokens": -142848.0,
+              "output_tokens": -1352.0,
+              "package_bytes": 632.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "interaction": {
+              "seconds": -42.508,
+              "input_tokens": -113732.0,
+              "cached_input_tokens": -110592.0,
+              "output_tokens": -2074.0,
+              "package_bytes": -1476.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            }
+          }
+        },
+        "old": {
+          "runs": {
+            "D": "65-card-3-0-D-old",
+            "layout": "65-card-3-2-layout-old",
+            "refs": "65-card-3-3-refs-old",
+            "both": "65-card-3-1-both-old"
+          },
+          "differences": {
+            "layout_minus_D": {
+              "seconds": -54.91,
+              "input_tokens": -180852.0,
+              "cached_input_tokens": -150272.0,
+              "output_tokens": -1673.0,
+              "package_bytes": 585.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "both_minus_refs": {
+              "seconds": -21.659,
+              "input_tokens": -54765.0,
+              "cached_input_tokens": -49408.0,
+              "output_tokens": -1191.0,
+              "package_bytes": -891.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "refs_minus_D": {
+              "seconds": -19.009,
+              "input_tokens": -121391.0,
+              "cached_input_tokens": -86528.0,
+              "output_tokens": -78.0,
+              "package_bytes": 1523.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "both_minus_layout": {
+              "seconds": 14.242,
+              "input_tokens": 4696.0,
+              "cached_input_tokens": 14336.0,
+              "output_tokens": 404.0,
+              "package_bytes": 47.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "both_minus_D": {
+              "seconds": -40.668,
+              "input_tokens": -176156.0,
+              "cached_input_tokens": -135936.0,
+              "output_tokens": -1269.0,
+              "package_bytes": 632.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            },
+            "interaction": {
+              "seconds": 33.251,
+              "input_tokens": 126087.0,
+              "cached_input_tokens": 100864.0,
+              "output_tokens": 482.0,
+              "package_bytes": -1476.0,
+              "mobile_overflow_px": 0.0,
+              "methods_mislabel": 0.0
+            }
+          }
+        }
+      },
+      "new_minus_old": {
+        "D": {
+          "seconds": -15.522,
+          "input_tokens": -13794.0,
+          "cached_input_tokens": 11520.0,
+          "output_tokens": -736.0,
+          "package_bytes": 0.0,
+          "mobile_overflow_px": 0.0,
+          "methods_mislabel": 0.0
+        },
+        "layout": {
+          "seconds": 11.957,
+          "input_tokens": 59653.0,
+          "cached_input_tokens": 58112.0,
+          "output_tokens": 298.0,
+          "package_bytes": 0.0,
+          "mobile_overflow_px": 0.0,
+          "methods_mislabel": 0.0
+        },
+        "refs": {
+          "seconds": 25.053,
+          "input_tokens": 167628.0,
+          "cached_input_tokens": 169472.0,
+          "output_tokens": 703.0,
+          "package_bytes": 0.0,
+          "mobile_overflow_px": 0.0,
+          "methods_mislabel": 0.0
+        },
+        "both": {
+          "seconds": -23.227,
+          "input_tokens": 1256.0,
+          "cached_input_tokens": 4608.0,
+          "output_tokens": -819.0,
+          "package_bytes": 0.0,
+          "mobile_overflow_px": 0.0,
+          "methods_mislabel": 0.0
+        }
+      }
+    }
+  ],
+  "summary": {
+    "new": {
+      "layout_minus_D": {
+        "seconds": {
+          "n": 3,
+          "median": -18.361,
+          "min": -27.431,
+          "max": -18.338
+        },
+        "input_tokens": {
+          "n": 3,
+          "median": -95290.0,
+          "min": -107405.0,
+          "max": 1598.0
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "median": -88832.0,
+          "min": -103680.0,
+          "max": -8704.0
+        },
+        "output_tokens": {
+          "n": 3,
+          "median": -692.0,
+          "min": -883.0,
+          "max": -639.0
+        },
+        "package_bytes": {
+          "n": 3,
+          "median": 585.0,
+          "min": 511.0,
+          "max": 1233.0
+        },
+        "mobile_overflow_px": {
+          "n": 3,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "methods_mislabel": {
+          "n": 3,
+          "median": 0.0,
+          "min": -1.0,
+          "max": 0.0
+        }
+      },
+      "both_minus_refs": {
+        "seconds": {
+          "n": 3,
+          "median": -3.322,
+          "min": -69.939,
+          "max": 4.843
+        },
+        "input_tokens": {
+          "n": 3,
+          "median": -44395.0,
+          "min": -221137.0,
+          "max": 33495.0
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "median": -26240.0,
+          "min": -214272.0,
+          "max": 19328.0
+        },
+        "output_tokens": {
+          "n": 3,
+          "median": -181.0,
+          "min": -2713.0,
+          "max": -95.0
+        },
+        "package_bytes": {
+          "n": 3,
+          "median": -184.0,
+          "min": -891.0,
+          "max": 182060.0
+        },
+        "mobile_overflow_px": {
+          "n": 3,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "methods_mislabel": {
+          "n": 3,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "refs_minus_D": {
+        "seconds": {
+          "n": 3,
+          "median": 2.7,
+          "min": -7.65,
+          "max": 21.566
+        },
+        "input_tokens": {
+          "n": 3,
+          "median": -15077.0,
+          "min": -21745.0,
+          "max": 60031.0
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "median": -4224.0,
+          "min": -46848.0,
+          "max": 71424.0
+        },
+        "output_tokens": {
+          "n": 3,
+          "median": 286.0,
+          "min": -480.0,
+          "max": 1361.0
+        },
+        "package_bytes": {
+          "n": 3,
+          "median": 701.0,
+          "min": 613.0,
+          "max": 1523.0
+        },
+        "mobile_overflow_px": {
+          "n": 3,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "methods_mislabel": {
+          "n": 3,
+          "median": 0.0,
+          "min": -1.0,
+          "max": 0.0
+        }
+      },
+      "both_minus_layout": {
+        "seconds": {
+          "n": 3,
+          "median": 7.366,
+          "min": -20.942,
+          "max": 25.904
+        },
+        "input_tokens": {
+          "n": 3,
+          "median": -53701.0,
+          "min": -67738.0,
+          "max": 113708.0
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "median": -39168.0,
+          "min": -64384.0,
+          "max": 103936.0
+        },
+        "output_tokens": {
+          "n": 3,
+          "median": 308.0,
+          "min": -713.0,
+          "max": 797.0
+        },
+        "package_bytes": {
+          "n": 3,
+          "median": 47.0,
+          "min": -804.0,
+          "max": 182250.0
+        },
+        "mobile_overflow_px": {
+          "n": 3,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "methods_mislabel": {
+          "n": 3,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "both_minus_D": {
+        "seconds": {
+          "n": 3,
+          "median": -10.972,
+          "min": -48.373,
+          "max": 7.543
+        },
+        "input_tokens": {
+          "n": 3,
+          "median": -66140.0,
+          "min": -161106.0,
+          "max": 18418.0
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "median": -73088.0,
+          "min": -142848.0,
+          "max": 15104.0
+        },
+        "output_tokens": {
+          "n": 3,
+          "median": -575.0,
+          "min": -1352.0,
+          "max": 105.0
+        },
+        "package_bytes": {
+          "n": 3,
+          "median": 632.0,
+          "min": 429.0,
+          "max": 182761.0
+        },
+        "mobile_overflow_px": {
+          "n": 3,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "methods_mislabel": {
+          "n": 3,
+          "median": 0.0,
+          "min": -1.0,
+          "max": 0.0
+        }
+      },
+      "interaction": {
+        "seconds": {
+          "n": 3,
+          "median": 15.016,
+          "min": -42.508,
+          "max": 23.204
+        },
+        "input_tokens": {
+          "n": 3,
+          "median": -45993.0,
+          "min": -113732.0,
+          "max": 128785.0
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "median": -17536.0,
+          "min": -110592.0,
+          "max": 108160.0
+        },
+        "output_tokens": {
+          "n": 3,
+          "median": 511.0,
+          "min": -2074.0,
+          "max": 788.0
+        },
+        "package_bytes": {
+          "n": 3,
+          "median": -1417.0,
+          "min": -1476.0,
+          "max": 181549.0
+        },
+        "mobile_overflow_px": {
+          "n": 3,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "methods_mislabel": {
+          "n": 3,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 1.0
+        }
+      }
+    },
+    "old": {
+      "layout_minus_D": {
+        "seconds": {
+          "n": 3,
+          "median": -15.6,
+          "min": -54.91,
+          "max": 15.689
+        },
+        "input_tokens": {
+          "n": 3,
+          "median": -41385.0,
+          "min": -180852.0,
+          "max": 107354.0
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "median": -24320.0,
+          "min": -150272.0,
+          "max": 115328.0
+        },
+        "output_tokens": {
+          "n": 3,
+          "median": -397.0,
+          "min": -1673.0,
+          "max": 539.0
+        },
+        "package_bytes": {
+          "n": 3,
+          "median": 585.0,
+          "min": 511.0,
+          "max": 1233.0
+        },
+        "mobile_overflow_px": {
+          "n": 3,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "methods_mislabel": {
+          "n": 3,
+          "median": -1.0,
+          "min": -1.0,
+          "max": 0.0
+        }
+      },
+      "both_minus_refs": {
+        "seconds": {
+          "n": 3,
+          "median": -2.454,
+          "min": -21.659,
+          "max": 1.095
+        },
+        "input_tokens": {
+          "n": 3,
+          "median": -54765.0,
+          "min": -61200.0,
+          "max": 5538.0
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "median": -49408.0,
+          "min": -62848.0,
+          "max": -16512.0
+        },
+        "output_tokens": {
+          "n": 3,
+          "median": -68.0,
+          "min": -1191.0,
+          "max": 141.0
+        },
+        "package_bytes": {
+          "n": 3,
+          "median": -184.0,
+          "min": -891.0,
+          "max": 182060.0
+        },
+        "mobile_overflow_px": {
+          "n": 3,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "methods_mislabel": {
+          "n": 3,
+          "median": 0.0,
+          "min": -1.0,
+          "max": 0.0
+        }
+      },
+      "refs_minus_D": {
+        "seconds": {
+          "n": 3,
+          "median": -19.009,
+          "min": -33.809,
+          "max": -7.453
+        },
+        "input_tokens": {
+          "n": 3,
+          "median": -114753.0,
+          "min": -121391.0,
+          "max": -5939.0
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "median": -80000.0,
+          "min": -86528.0,
+          "max": 8832.0
+        },
+        "output_tokens": {
+          "n": 3,
+          "median": -374.0,
+          "min": -1252.0,
+          "max": -78.0
+        },
+        "package_bytes": {
+          "n": 3,
+          "median": 701.0,
+          "min": 613.0,
+          "max": 1523.0
+        },
+        "mobile_overflow_px": {
+          "n": 3,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "methods_mislabel": {
+          "n": 3,
+          "median": 0.0,
+          "min": -1.0,
+          "max": 0.0
+        }
+      },
+      "both_minus_layout": {
+        "seconds": {
+          "n": 3,
+          "median": -20.663,
+          "min": -22.047,
+          "max": 14.242
+        },
+        "input_tokens": {
+          "n": 3,
+          "median": -107755.0,
+          "min": -134568.0,
+          "max": 4696.0
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "median": -118528.0,
+          "min": -123008.0,
+          "max": 14336.0
+        },
+        "output_tokens": {
+          "n": 3,
+          "median": -714.0,
+          "min": -981.0,
+          "max": 404.0
+        },
+        "package_bytes": {
+          "n": 3,
+          "median": 47.0,
+          "min": -804.0,
+          "max": 182250.0
+        },
+        "mobile_overflow_px": {
+          "n": 3,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "methods_mislabel": {
+          "n": 3,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "both_minus_D": {
+        "seconds": {
+          "n": 3,
+          "median": -36.263,
+          "min": -40.668,
+          "max": -6.358
+        },
+        "input_tokens": {
+          "n": 3,
+          "median": -175953.0,
+          "min": -176156.0,
+          "max": -401.0
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "median": -135936.0,
+          "min": -142848.0,
+          "max": -7680.0
+        },
+        "output_tokens": {
+          "n": 3,
+          "median": -1111.0,
+          "min": -1269.0,
+          "max": -442.0
+        },
+        "package_bytes": {
+          "n": 3,
+          "median": 632.0,
+          "min": 429.0,
+          "max": 182761.0
+        },
+        "mobile_overflow_px": {
+          "n": 3,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "methods_mislabel": {
+          "n": 3,
+          "median": -1.0,
+          "min": -1.0,
+          "max": 0.0
+        }
+      },
+      "interaction": {
+        "seconds": {
+          "n": 3,
+          "median": 13.146,
+          "min": -14.594,
+          "max": 33.251
+        },
+        "input_tokens": {
+          "n": 3,
+          "median": -19815.0,
+          "min": -101816.0,
+          "max": 126087.0
+        },
+        "cached_input_tokens": {
+          "n": 3,
+          "median": -38528.0,
+          "min": -131840.0,
+          "max": 100864.0
+        },
+        "output_tokens": {
+          "n": 3,
+          "median": 482.0,
+          "min": -607.0,
+          "max": 538.0
+        },
+        "package_bytes": {
+          "n": 3,
+          "median": -1417.0,
+          "min": -1476.0,
+          "max": 181549.0
+        },
+        "mobile_overflow_px": {
+          "n": 3,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "methods_mislabel": {
+          "n": 3,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 1.0
+        }
+      }
+    }
+  }
+}

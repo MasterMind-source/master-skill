@@ -1,0 +1,18 @@
+{
+  "experiment": "VIS-CARD-TRANSFER",
+  "run_id": "65-card-3-0-D-old",
+  "stage": "card-transfer-old",
+  "sample": "2017-10",
+  "block": "card-3",
+  "arm": "D",
+  "protocol": "v1",
+  "model": "gpt-6.2-sol",
+  "seconds": 157.222,
+  "input_tokens": 394693,
+  "output_tokens": 5675,
+  "status": "unrated",
+  "reason": "已复核数字、标签和渲染，未作视觉评级。",
+  "evidence": {
+    "audit.json": "40ee70a84a47229c549be3bb10647a9824dfc2d8607ffc3f7a7ddeebf5298bfa"
+  }
+}
