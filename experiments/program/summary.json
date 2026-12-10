@@ -1248,6 +1248,134 @@
     }
   },
   {
+    "experiment": "VIS-CARD-R3",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "evolution-card-r3",
+    "arm": "D",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 514.124,
+      "median": 193.662
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 1378371,
+      "median": 518034
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 20142,
+      "median": 7899
+    }
+  },
+  {
+    "experiment": "VIS-CARD-R3",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "evolution-card-r3",
+    "arm": "both",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 459.587,
+      "median": 159.857
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 1157164,
+      "median": 404993
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 18517,
+      "median": 6660
+    }
+  },
+  {
+    "experiment": "VIS-CARD-R3",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "evolution-card-r3",
+    "arm": "layout",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 424.081,
+      "median": 152.919
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 1127786,
+      "median": 375775
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 16574,
+      "median": 5929
+    }
+  },
+  {
+    "experiment": "VIS-CARD-R3",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "evolution-card-r3",
+    "arm": "refs",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 482.00800000000004,
+      "median": 167.054
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 1311815,
+      "median": 480842
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 19359,
+      "median": 6775
+    }
+  },
+  {
     "experiment": "VIS-MAKER",
     "protocol": "v1",
     "model": "gpt-6.2-sol",

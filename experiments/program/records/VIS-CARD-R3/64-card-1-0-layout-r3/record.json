@@ -1,0 +1,18 @@
+{
+  "experiment": "VIS-CARD-R3",
+  "run_id": "64-card-1-0-layout-r3",
+  "stage": "evolution-card-r3",
+  "sample": "2018-04",
+  "block": "card-1",
+  "arm": "layout",
+  "protocol": "v1",
+  "model": "gpt-6.2-sol",
+  "seconds": 167.495,
+  "input_tokens": 375775,
+  "output_tokens": 6512,
+  "status": "unrated",
+  "reason": "第三轮演进样稿，核对月报、标签和渲染，未作视觉评级。",
+  "evidence": {
+    "audit.json": "e8b9f624cba11cfad65b06cec9086cb0d0304d619cd9a18061cdecb4d8c1dbcc"
+  }
+}
