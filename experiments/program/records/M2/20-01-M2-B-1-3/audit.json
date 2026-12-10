@@ -1,0 +1,70 @@
+{
+  "id": "20-01-M2-B-1-3",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T10:34:47.923408+00:00",
+  "end": "2026-12-10T10:35:35.297355+00:00",
+  "seconds": 47.374,
+  "usage": {
+    "input_tokens": 137020,
+    "cached_input_tokens": 127104,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1453,
+    "reasoning_output_tokens": 10
+  },
+  "prompt_hash": "2f32509577d41d34d3b6e4d175071a5b7ac8aed209b73d576636c6f9d7ed2572",
+  "inputs_sha256": [
+    "ac080311c09f3bc6e4561fc5ad07f2b0fa673816fedcaf6b96d92e7f272f805e"
+  ],
+  "skill_sha256": [
+    "182d7fce0497fb93aaacedc4ba44ccb27111869761a2dca0d6dc893889f17f2d",
+    "ab5500d8d9fa2c47faf02a803d67453d44051811f315dd104f12ae6803ff31da"
+  ],
+  "checks": {
+    "expected_cues": 101,
+    "files": [
+      {
+        "type": ".mkv",
+        "roundtrip_label": false,
+        "matroska": true,
+        "codec": "webvtt",
+        "packets": 101,
+        "packet_times": true,
+        "count": 101,
+        "times_exact": true,
+        "text_exact": true
+      },
+      {
+        "type": ".srt",
+        "roundtrip_label": true,
+        "count": 101,
+        "times_exact": true,
+        "text_exact": true
+      },
+      {
+        "type": ".vtt",
+        "roundtrip_label": true,
+        "count": 101,
+        "times_exact": true,
+        "text_exact": true
+      },
+      {
+        "type": ".vtt",
+        "roundtrip_label": false,
+        "count": 101,
+        "times_exact": true,
+        "text_exact": true
+      }
+    ],
+    "verification_record": true,
+    "numbered_cue_rows": 101,
+    "sequential_cue_rows": true,
+    "external_ffmpeg": "7.1.2"
+  },
+  "output_sha256": [
+    "5e2fcbee5314db9c592a151f1ef39784c58b6225c5a60848ccc826e111f4d02f",
+    "5e2fcbee5314db9c592a151f1ef39784c58b6225c5a60848ccc826e111f4d02f",
+    "6a00f96b57dde0abe4304ffd0bb5ddc1cd62f86d2c10433ba4b95c16f18e03bb",
+    "749dfb3ba21ad68ec0599e353dd395bc478d6355500cb1aa131dd64ae6bd9836",
+    "fc6672945a9bc3bdb5b6c7f9dd1f9b8795a91345e5eb289a78ec1cac92d8da23"
+  ]
+}

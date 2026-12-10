@@ -1,0 +1,18 @@
+{
+  "experiment": "W1",
+  "stage": "source-diagnostics",
+  "sample": "holdout",
+  "protocol": "v1",
+  "block": "W1-1-2",
+  "run_id": "20-02-W1-B-1-2",
+  "arm": "B",
+  "model": "gpt-6.2-sol",
+  "seconds": 50.107,
+  "input_tokens": 74569,
+  "output_tokens": 1851,
+  "status": "unrated",
+  "reason": "仅记录可重复核对的客观指标，未作综合质量或人工评分。",
+  "evidence": {
+    "audit.json": "385c4e3cc6d5716ec138d2bd4d601fbd4c9a91d8e73734288dd75240b3f2bf58"
+  }
+}

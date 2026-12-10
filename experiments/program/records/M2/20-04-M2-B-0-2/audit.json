@@ -1,0 +1,70 @@
+{
+  "id": "20-04-M2-B-0-2",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T11:02:06.227502+00:00",
+  "end": "2026-12-10T11:03:06.867285+00:00",
+  "seconds": 60.64,
+  "usage": {
+    "input_tokens": 158595,
+    "cached_input_tokens": 133888,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1942,
+    "reasoning_output_tokens": 7
+  },
+  "prompt_hash": "2f32509577d41d34d3b6e4d175071a5b7ac8aed209b73d576636c6f9d7ed2572",
+  "inputs_sha256": [
+    "eaa22566d62990f9b29ef0554272ddd5637d343192609077de7d702caa2a51a9"
+  ],
+  "skill_sha256": [
+    "182d7fce0497fb93aaacedc4ba44ccb27111869761a2dca0d6dc893889f17f2d",
+    "ab5500d8d9fa2c47faf02a803d67453d44051811f315dd104f12ae6803ff31da"
+  ],
+  "checks": {
+    "expected_cues": 5,
+    "files": [
+      {
+        "type": ".mkv",
+        "roundtrip_label": false,
+        "matroska": true,
+        "codec": "webvtt",
+        "packets": 5,
+        "packet_times": true,
+        "count": 5,
+        "times_exact": true,
+        "text_exact": true
+      },
+      {
+        "type": ".vtt",
+        "roundtrip_label": false,
+        "count": 5,
+        "times_exact": true,
+        "text_exact": true
+      },
+      {
+        "type": ".srt",
+        "roundtrip_label": true,
+        "count": 5,
+        "times_exact": true,
+        "text_exact": true
+      },
+      {
+        "type": ".vtt",
+        "roundtrip_label": true,
+        "count": 5,
+        "times_exact": true,
+        "text_exact": true
+      }
+    ],
+    "verification_record": true,
+    "numbered_cue_rows": 5,
+    "sequential_cue_rows": true,
+    "external_ffmpeg": "7.1.2"
+  },
+  "output_sha256": [
+    "27ac372ed43af40e9fe3b5ec29ffa10569d4ef895419da9661a4c50804d5c56a",
+    "27ac372ed43af40e9fe3b5ec29ffa10569d4ef895419da9661a4c50804d5c56a",
+    "2c05efe465fadd4474f0bd72e984f5d55af8496d00b29e8a2beab3c583899a9c",
+    "2ddd4c3d2c436101e2be3c114de315439e1ee0d7f1f3e4613a1914e284eb7426",
+    "2e4b2bd7543e9bb359fa868844c264460c585c56ffc3277876d1a22ce66ed669"
+  ]
+}

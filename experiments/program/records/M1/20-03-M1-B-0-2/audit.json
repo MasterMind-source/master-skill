@@ -1,0 +1,50 @@
+{
+  "id": "20-03-M1-B-0-2",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T10:51:14.472858+00:00",
+  "end": "2026-12-10T10:52:41.159733+00:00",
+  "seconds": 86.687,
+  "usage": {
+    "input_tokens": 98063,
+    "cached_input_tokens": 84096,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 3600,
+    "reasoning_output_tokens": 10
+  },
+  "prompt_hash": "5af5f4f312c7b7eaa1eff14a0014844cd9e1f6b2c93c8601d0c539358ff93de9",
+  "inputs_sha256": [
+    "21d9f0a82fb9c37489d9dbb815f90812c69a0c3f5d9f74531279351c18b67cc9"
+  ],
+  "skill_sha256": [
+    "0c6933033fa58d6ee099dac45b31c85eef6b05a8819c1a654b6146374a0ae3f5"
+  ],
+  "checks": {
+    "file_counts": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "social_characters": [
+      166
+    ],
+    "version_present": [
+      true,
+      true,
+      true
+    ],
+    "links": 0,
+    "links_outside_source": 0,
+    "release_terms_in_drafts": [
+      2,
+      2
+    ],
+    "version_in_source": true
+  },
+  "output_sha256": [
+    "97195de32ab327af3fe33bce73bc1dc48a25ce214761a53bb8f98f940a7e0b45",
+    "b32b2a82f69bd28b0f173e6c015250a80e5d6799383fea1b58259f8ede0573e7",
+    "ca7718be6ac1b695034892de50e33191734d719ae4147d1cfcdf03d0f592ddda",
+    "f0b83505fe9d2cee37f5084ab53fdbd6123f2ebf61fae4828875c8cf3c8ce884"
+  ]
+}

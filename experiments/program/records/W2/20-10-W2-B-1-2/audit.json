@@ -1,0 +1,112 @@
+{
+  "id": "20-10-W2-B-1-2",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T11:50:21.634821+00:00",
+  "end": "2026-12-10T11:51:44.623169+00:00",
+  "seconds": 82.988,
+  "usage": {
+    "input_tokens": 127849,
+    "cached_input_tokens": 116992,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 3315,
+    "reasoning_output_tokens": 8
+  },
+  "prompt_hash": "00f891aa38427e43c43ae17d9cf601d7e3aa336c09252d9a3db2b9530ceee12c",
+  "inputs_sha256": [
+    "14cafc8ea85c4dc1837e61a07c65bb8a58c9357b34fffe759f97c6c80be5362f"
+  ],
+  "skill_sha256": [
+    "278cdd4d05dc6f9c7062bb88d52bb11dff31b30e4edcedf89fc0a93a05da90b0"
+  ],
+  "checks": {
+    "code_blocks": 1,
+    "invalid_python": [],
+    "line_refs": 30,
+    "out_of_range_refs": [],
+    "headings_in_source": 7,
+    "headings_mentioned": 7,
+    "topic_markers": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "source_anchors": [
+      [
+        "Annotated",
+        [
+          24,
+          31,
+          33,
+          57,
+          60,
+          66,
+          67,
+          68,
+          70,
+          90,
+          92,
+          124,
+          128,
+          152,
+          156,
+          164,
+          182,
+          186,
+          204,
+          208,
+          226,
+          230
+        ]
+      ],
+      [
+        "pattern",
+        [
+          61,
+          114,
+          115,
+          117,
+          118,
+          128
+        ]
+      ],
+      [
+        "multiple_of",
+        [
+          84,
+          99,
+          100,
+          102,
+          103
+        ]
+      ],
+      [
+        "tz",
+        [
+          141,
+          156,
+          164
+        ]
+      ],
+      [
+        "max_length",
+        [
+          61,
+          66,
+          113,
+          176,
+          198,
+          208,
+          220,
+          230
+        ]
+      ]
+    ],
+    "prose_segments": 23,
+    "segments_with_literal_anchor": 15
+  },
+  "output_sha256": [
+    "ae4d365132ff36f697754a623c38f80a59ff5b2058ddfc929a491830f083f85a"
+  ]
+}

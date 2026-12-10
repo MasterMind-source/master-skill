@@ -10,5 +10,10 @@
 | [O2 工作簿复验](program/records/O2/README.md) | 两组每份月表匹配 435/435 个位置，每份年表匹配 860/860 个位置。年度 Skill 组的公式需另行重算，两个样本的耗时差方向不同。 |
 | [六站制作过程](program/records/Maker-6/README.md) | 六组独立基线与制作输入逐项核对，记录制作成本、文件结构与字幕校验正反例。仅作过程记录，未评级。 |
 | [G3 三页离线站点](program/records/G3/README.md) | 两组 12 份成品均通过离线结构复核，6 对中有 5 对加载 Skill 后耗时较长。未评视觉质量。 |
+| [M2 字幕往返](program/records/M2/README.md) | 12 份字幕均通过往返核验。6 对中加载 Skill 的一组每次都更快。 |
+| [M1 多平台发布草稿](program/records/M1/README.md) | 12 份交付均含三稿与校对清单。短帖长 118–177 个字符，未超过 180。 |
+| [O3 会议纪要](program/records/O3/README.md) | 12 份纪要的 152 个链接条次均可回指原文。关键行动人与期限做了定点核对。 |
+| [W1 演说解读](program/records/W1/README.md) | 12 份均有四项交付，正文 704–976 个汉字。提取的 33 个英文片段均能回指原文。 |
+| [W2 技术文档解读](program/records/W2/README.md) | 16 个 Python 示例代码块均可解析。8 份使用了可识别的行号引用，183 个起始行号均未越界。 |
 
 [机器汇总](program/summary.json)按实验、阶段、组别和模型分开统计。运行 `python3 experiments/program/summarize.py --check` 可在仓库根目录核对汇总及公开证据文件的摘要。原六站数据见[六站实测报告](../docs/zh-CN/04-evaluation-results.md)。

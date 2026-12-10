@@ -1,0 +1,17 @@
+{
+  "experiment": "M2",
+  "stage": "subtitle-roundtrip",
+  "sample": "original",
+  "protocol": "v1",
+  "block": "M2-0-3",
+  "run_id": "20-03-M2-A-0-3",
+  "arm": "A",
+  "model": "gpt-6.2-sol",
+  "seconds": 51.395,
+  "input_tokens": 91805,
+  "output_tokens": 1762,
+  "status": "passed",
+  "evidence": {
+    "audit.json": "727b393362df7378576f160423b61a298807b81001ba73513b23efb71d53a67e"
+  }
+}

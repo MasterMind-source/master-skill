@@ -1,0 +1,70 @@
+{
+  "id": "20-10-M2-B-0-3",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T11:47:10.598269+00:00",
+  "end": "2026-12-10T11:48:00.897310+00:00",
+  "seconds": 50.299,
+  "usage": {
+    "input_tokens": 134256,
+    "cached_input_tokens": 110720,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1574,
+    "reasoning_output_tokens": 0
+  },
+  "prompt_hash": "2f32509577d41d34d3b6e4d175071a5b7ac8aed209b73d576636c6f9d7ed2572",
+  "inputs_sha256": [
+    "eaa22566d62990f9b29ef0554272ddd5637d343192609077de7d702caa2a51a9"
+  ],
+  "skill_sha256": [
+    "182d7fce0497fb93aaacedc4ba44ccb27111869761a2dca0d6dc893889f17f2d",
+    "ab5500d8d9fa2c47faf02a803d67453d44051811f315dd104f12ae6803ff31da"
+  ],
+  "checks": {
+    "expected_cues": 5,
+    "files": [
+      {
+        "type": ".srt",
+        "roundtrip_label": true,
+        "count": 5,
+        "times_exact": true,
+        "text_exact": true
+      },
+      {
+        "type": ".vtt",
+        "roundtrip_label": true,
+        "count": 5,
+        "times_exact": true,
+        "text_exact": true
+      },
+      {
+        "type": ".mkv",
+        "roundtrip_label": false,
+        "matroska": true,
+        "codec": "webvtt",
+        "packets": 5,
+        "packet_times": true,
+        "count": 5,
+        "times_exact": true,
+        "text_exact": true
+      },
+      {
+        "type": ".vtt",
+        "roundtrip_label": false,
+        "count": 5,
+        "times_exact": true,
+        "text_exact": true
+      }
+    ],
+    "verification_record": true,
+    "numbered_cue_rows": 5,
+    "sequential_cue_rows": true,
+    "external_ffmpeg": "7.1.2"
+  },
+  "output_sha256": [
+    "27ac372ed43af40e9fe3b5ec29ffa10569d4ef895419da9661a4c50804d5c56a",
+    "27ac372ed43af40e9fe3b5ec29ffa10569d4ef895419da9661a4c50804d5c56a",
+    "2ddd4c3d2c436101e2be3c114de315439e1ee0d7f1f3e4613a1914e284eb7426",
+    "3064968f7e84c9746817a2843c0a40edf6cd1e65de7b5df287881ef995223feb",
+    "bbb39a97403ad4167f7d707643de2097354d9815c2c5d8d200376416fa8be86e"
+  ]
+}

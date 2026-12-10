@@ -1,0 +1,39 @@
+{
+  "id": "20-08-W1-A-1-1",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T11:35:02.914285+00:00",
+  "end": "2026-12-10T11:36:12.303163+00:00",
+  "seconds": 69.389,
+  "usage": {
+    "input_tokens": 116232,
+    "cached_input_tokens": 101632,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2741,
+    "reasoning_output_tokens": 59
+  },
+  "prompt_hash": "39d6a43fd2ab747080fa88c395f988af7fba695473049cb007e0d5ee513e5e1d",
+  "inputs_sha256": [
+    "8057a5f78197481249ba4c21eebc94a610dae84c86c6927b96d33899ce31bfe8"
+  ],
+  "skill_sha256": [],
+  "checks": {
+    "body_han_count": 811,
+    "sections": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "quoted_fragments": 2,
+    "literal_matches": 2,
+    "english_spans": 2,
+    "spans_in_source": 2,
+    "in_han_range": true
+  },
+  "output_sha256": [
+    "304039aeec13d32e09da44d6456bacc50cbf3d9151cabeff48ccb832f1ce69dc",
+    "3c40ae8aa00fff279e42bf413b8792bda2a7c76b5074373f75536251028fd463",
+    "78f98a6351587f76f2fe084c82484819729b89a3058b72550a0cb24991f2c0d4",
+    "c124f08515af685b148c89c561e1411ef98fd71db216465339fa1ac249e73c18"
+  ]
+}

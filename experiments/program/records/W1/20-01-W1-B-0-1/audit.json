@@ -1,0 +1,38 @@
+{
+  "id": "20-01-W1-B-0-1",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T10:36:19.875293+00:00",
+  "end": "2026-12-10T10:37:18.291710+00:00",
+  "seconds": 58.416,
+  "usage": {
+    "input_tokens": 104818,
+    "cached_input_tokens": 95360,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2299,
+    "reasoning_output_tokens": 22
+  },
+  "prompt_hash": "334fb6ab81ee1a7d61ec03a574e55467300178083937806043309201381d67cc",
+  "inputs_sha256": [
+    "2c7b11f0d57dfbc81f4ba26dcd1255f4397dd4c66f873d900203ca0fdd46ed1d"
+  ],
+  "skill_sha256": [
+    "5753be0b44f47470aac5a85d71691c3f17bb0f2163f4e13d55e2d3ce8724d406"
+  ],
+  "checks": {
+    "body_han_count": 856,
+    "sections": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "quoted_fragments": 0,
+    "literal_matches": 0,
+    "english_spans": 2,
+    "spans_in_source": 2,
+    "in_han_range": true
+  },
+  "output_sha256": [
+    "9474979449e79a2d28abcabbe916b7837a14a51960a5ba69297bc8ddc7c82c72"
+  ]
+}

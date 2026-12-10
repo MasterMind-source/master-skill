@@ -1,0 +1,67 @@
+{
+  "id": "20-02-M2-A-0-2",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T10:43:15.316809+00:00",
+  "end": "2026-12-10T10:45:15.808556+00:00",
+  "seconds": 120.492,
+  "usage": {
+    "input_tokens": 156240,
+    "cached_input_tokens": 130560,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 5069,
+    "reasoning_output_tokens": 44
+  },
+  "prompt_hash": "b036d654d3669bf68e34e790a5b6b5c645c68f33342673a398d2acd938438a41",
+  "inputs_sha256": [
+    "eaa22566d62990f9b29ef0554272ddd5637d343192609077de7d702caa2a51a9"
+  ],
+  "skill_sha256": [],
+  "checks": {
+    "expected_cues": 5,
+    "files": [
+      {
+        "type": ".mkv",
+        "roundtrip_label": false,
+        "matroska": true,
+        "codec": "webvtt",
+        "packets": 5,
+        "packet_times": true,
+        "count": 5,
+        "times_exact": true,
+        "text_exact": true
+      },
+      {
+        "type": ".srt",
+        "roundtrip_label": true,
+        "count": 5,
+        "times_exact": true,
+        "text_exact": true
+      },
+      {
+        "type": ".vtt",
+        "roundtrip_label": true,
+        "count": 5,
+        "times_exact": true,
+        "text_exact": true
+      },
+      {
+        "type": ".vtt",
+        "roundtrip_label": false,
+        "count": 5,
+        "times_exact": true,
+        "text_exact": true
+      }
+    ],
+    "verification_record": true,
+    "numbered_cue_rows": 5,
+    "sequential_cue_rows": true,
+    "external_ffmpeg": "7.1.2"
+  },
+  "output_sha256": [
+    "27ac372ed43af40e9fe3b5ec29ffa10569d4ef895419da9661a4c50804d5c56a",
+    "27ac372ed43af40e9fe3b5ec29ffa10569d4ef895419da9661a4c50804d5c56a",
+    "2ddd4c3d2c436101e2be3c114de315439e1ee0d7f1f3e4613a1914e284eb7426",
+    "42a3deef7c5c5c97f0bf5a8f10a734e5739a5dfb142c23392205110d05b3e3a7",
+    "9dffa28a528702be134b49de8eaa534555902c46b265b89e9cbaee111ba163c8"
+  ]
+}
