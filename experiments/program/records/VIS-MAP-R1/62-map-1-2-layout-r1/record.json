@@ -1,0 +1,18 @@
+{
+  "experiment": "VIS-MAP-R1",
+  "run_id": "62-map-1-2-layout-r1",
+  "stage": "evolution-map-r1",
+  "sample": "development",
+  "block": "map-1",
+  "arm": "layout",
+  "protocol": "v1",
+  "model": "gpt-6.2-sol",
+  "seconds": 398.924,
+  "input_tokens": 786679,
+  "output_tokens": 16175,
+  "status": "unrated",
+  "reason": "首轮演进样稿，只核对数据、渲染和交互，未作视觉评级。",
+  "evidence": {
+    "audit.json": "704c84b8fa4681e4fa7ea34c5cb44209e74cb9a7a1bd292d4de14dcb1995543d"
+  }
+}

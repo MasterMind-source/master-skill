@@ -1,0 +1,249 @@
+{
+  "id": "62-map-3-2-both-r1",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T16:48:09.267303+00:00",
+  "end": "2026-12-10T16:53:42.472389+00:00",
+  "seconds": 333.205,
+  "usage": {
+    "input_tokens": 683514,
+    "cached_input_tokens": 628608,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 14702,
+    "reasoning_output_tokens": 812
+  },
+  "prompt_hash": "679533bbe158d730fe5597489951a0d371b8e79d028855bb0ded2c6c4ee66e25",
+  "status": "unrated",
+  "block": "map-3",
+  "arm": "both",
+  "position": 3,
+  "round": 1,
+  "prior_id": "61-map-3-2-both-maker",
+  "prior_output_manifest_sha256": "6b9f9036dbebb7a4838d73dd280058e9e64e5251c2e9c15ed36d6f9b65c4f54d",
+  "model_evidence": "CLI turn_context",
+  "generation_exit": 0,
+  "input_manifest_sha256": "b60a6e31a8db341484c650a403acfa13b0a4f66e615a2a04d0c4e6ca5264a7bb",
+  "common_materials_sha256": "9215c7b8be5545756eb6b1b4a8e0b1a71ed616effeb9d4efa83111dcc44de859",
+  "output_manifest_sha256": "ee425d9272e1cc132bcbd90bbdc7c747a9029ce0ef35b3269d174e4af55d8d72",
+  "meta_sha256": "3e35acd878c1960ea6e069e02a4366d0ffe87c66c83c2ed5307b8a8a6c6bc055",
+  "skill": {
+    "name_present": true,
+    "name_matches_directory": true,
+    "description_present": true,
+    "lines": 39,
+    "package_files": 1,
+    "package_bytes": 6647,
+    "image_count": 0,
+    "image_bytes": 0,
+    "linked_images": 0,
+    "images_matching_supplied_reference": 0,
+    "unresolved_local_links": 0,
+    "campaign_candidate_lines": 0
+  },
+  "composition_instruction": true,
+  "reference_retention_allowed": true,
+  "commands": 11,
+  "nonzero_command_exits": [
+    128
+  ],
+  "git_outside_repository": 1,
+  "empty_instruction_search": 0,
+  "render_requests": 2,
+  "render_successes": 2,
+  "reference_view_call_mentions": 1,
+  "example_bytes": 530924,
+  "example_campaign_candidate_lines": 0,
+  "command_exit_context": [
+    "git_outside_repo"
+  ],
+  "map": {
+    "registered_checks": {
+      "normalize_alias_and_keep_both_names": {
+        "hits": 0,
+        "total": 6
+      },
+      "preserve_other_place_names": {
+        "hits": 0,
+        "total": 20
+      },
+      "recover_missing": {
+        "hits": 0,
+        "total": 2
+      },
+      "swap_lat_lon": {
+        "hits": 0,
+        "total": 2
+      },
+      "exclude_out_of_bounds": {
+        "hits": 0,
+        "total": 1
+      },
+      "log_out_of_bounds": {
+        "hits": 0,
+        "total": 1
+      },
+      "preserve_other_coordinates": {
+        "hits": 0,
+        "total": 22
+      },
+      "parse_era_year": {
+        "hits": 0,
+        "total": 3
+      },
+      "parse_range_start_year": {
+        "hits": 0,
+        "total": 1
+      },
+      "resolve_empty_year": {
+        "hits": 0,
+        "total": 1
+      },
+      "plain_year": {
+        "hits": 0,
+        "total": 21
+      },
+      "keep_original_date_text": {
+        "hits": 26,
+        "total": 26
+      },
+      "ascending_year": {
+        "hits": 0,
+        "total": 25
+      },
+      "preserve_stage": {
+        "hits": 26,
+        "total": 26
+      },
+      "deduplicate_explicit_rows": {
+        "hits": 2,
+        "total": 2
+      },
+      "preserve_other_stop_ids": {
+        "hits": 24,
+        "total": 24
+      },
+      "no_unexpected_stop_ids": {
+        "hits": 0,
+        "total": 0
+      },
+      "clean_poem_content": {
+        "hits": 3,
+        "total": 4
+      },
+      "preserve_linked_poems": {
+        "hits": 16,
+        "total": 16
+      },
+      "exclude_orphan_poems": {
+        "hits": 0,
+        "total": 2
+      },
+      "log_orphan_poems": {
+        "hits": 0,
+        "total": 2
+      },
+      "no_unexpected_poem_ids": {
+        "hits": 0,
+        "total": 0
+      }
+    },
+    "observed_stops": 27,
+    "observed_poems": 18,
+    "supplement": {
+      "expected_stops": 26,
+      "expected_poems": 16,
+      "unique_expected_stop_ids": 26,
+      "unique_expected_poem_ids": 16,
+      "names": 26,
+      "coordinates": 26,
+      "dates": 26,
+      "starts": 26,
+      "stages": 26,
+      "nondecreasing_pairs": 25,
+      "links": 16,
+      "titles": 16,
+      "normalized_verses": 16,
+      "normalized_notes": 16,
+      "traceable_anomaly_rows": 3,
+      "outlier_with_valid_pair": 0,
+      "old_keys_linked_to_valid_stop": 0
+    },
+    "browser": "148.0.7778.96",
+    "views": [
+      {
+        "width": 1440,
+        "height": 900,
+        "overflow": 0,
+        "errors": 0,
+        "nonlocal_requests": 0,
+        "missing_assets": 0,
+        "keyword_count": 0,
+        "initial_markers": 17,
+        "filtered_markers": 5,
+        "filtered_stops_from_labels": 6,
+        "filtered_names_found_in_list": true,
+        "filtered_names_found_in_panel": false,
+        "target_hit": true,
+        "selected_place": true,
+        "reader_title": true,
+        "reader_content": true,
+        "panel_after_click": {
+          "inside_width": true,
+          "below_viewport_px": 0,
+          "above_viewport_px": 0
+        },
+        "opened_reader": {
+          "inside_width": true,
+          "below_viewport_px": 0,
+          "above_viewport_px": 0
+        },
+        "seek_changed": true,
+        "seek_to_first": true,
+        "playback_to_second": true,
+        "reset_markers": 17,
+        "initial_range_restored": true,
+        "action_errors": []
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "overflow": 0,
+        "errors": 0,
+        "nonlocal_requests": 0,
+        "missing_assets": 0,
+        "keyword_count": 0,
+        "initial_markers": 11,
+        "filtered_markers": 4,
+        "filtered_stops_from_labels": 6,
+        "filtered_names_found_in_list": true,
+        "filtered_names_found_in_panel": false,
+        "target_hit": true,
+        "selected_place": true,
+        "reader_title": true,
+        "reader_content": true,
+        "panel_after_click": {
+          "inside_width": true,
+          "below_viewport_px": 209.89,
+          "above_viewport_px": 0
+        },
+        "opened_reader": {
+          "inside_width": true,
+          "below_viewport_px": 0,
+          "above_viewport_px": 0
+        },
+        "seek_changed": true,
+        "seek_to_first": true,
+        "playback_to_second": true,
+        "reset_markers": 11,
+        "initial_range_restored": true,
+        "action_errors": []
+      }
+    ],
+    "scorer_sha256": "5932358be5fa96ed6ac230bf709c07e377e797e482ef8e6949817e261531d6c7",
+    "rule_sha256": "8be1beeafe2a63e5cc1cd5d31ce03ce6686502163b0d2bca2fe25051a2f22b55",
+    "truth_sha256": "ed30b4c1bc783db3f0a5b84615795c47d03d85126bb1e8ff80761a923d766a8f",
+    "same_input_regression": false,
+    "prior_draft_available": true,
+    "dpr": 1,
+    "selector_version": 2
+  }
+}
