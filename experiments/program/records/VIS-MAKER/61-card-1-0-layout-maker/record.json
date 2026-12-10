@@ -1,0 +1,18 @@
+{
+  "experiment": "VIS-MAKER",
+  "run_id": "61-card-1-0-layout-maker",
+  "stage": "maker-card",
+  "sample": "original",
+  "block": "card-1",
+  "arm": "layout",
+  "protocol": "v1",
+  "model": "gpt-6.2-sol",
+  "seconds": 260.846,
+  "input_tokens": 598312,
+  "output_tokens": 9467,
+  "status": "unrated",
+  "reason": "制作会话内样稿，仅作技术核对，未作视觉评级。",
+  "evidence": {
+    "audit.json": "7a5abb32f05ff4f1699595628f7c06b230436e2e977257ef86be4aa4f7dd7ae4"
+  }
+}

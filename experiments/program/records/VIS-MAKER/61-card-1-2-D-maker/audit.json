@@ -1,0 +1,97 @@
+{
+  "id": "61-card-1-2-D-maker",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T13:59:46.914878+00:00",
+  "end": "2026-12-10T14:02:14.988743+00:00",
+  "seconds": 148.074,
+  "usage": {
+    "input_tokens": 256619,
+    "cached_input_tokens": 237056,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 4993,
+    "reasoning_output_tokens": 239
+  },
+  "prompt_hash": "3b143ac9ad96781bd8e40ccf1960350e1d1543fbf653aa6c4d5c1162a2bf2ea3",
+  "block": "card-1",
+  "arm": "D",
+  "position": 3,
+  "model_evidence": "CLI turn_context",
+  "generation_exit": 0,
+  "input_manifest_sha256": "9ee5f8ed0d878518bce8e9fb650ada2000aa7162b8d0e4633abc04e4191294bd",
+  "output_manifest_sha256": "2e368d33b8c1e12d32f135a9bf03b058f4d127119020aae13c6b30daec2b4293",
+  "baseline_manifest_sha256": "65cb43972497f3666b635d3550abf551bd51a2413874dfb44f965b247afd787b",
+  "meta_sha256": "503e1b51d748293743c6300d47ab7ced2d537073eb8b4a47fbceaae60a6e2296",
+  "output_bytes": 263161,
+  "command_count": 8,
+  "nonzero_command_exits": [
+    1
+  ],
+  "skill": {
+    "name_is_skill": true,
+    "description_present": true,
+    "lines": 27,
+    "empty_dirs": 0,
+    "package_files": 1,
+    "package_bytes": 3778,
+    "unresolved_local_links": 0,
+    "mentions_first_screen": false,
+    "mentions_both_viewports": false,
+    "campaign_term_hits": 0
+  },
+  "artifact_term_hits": 0,
+  "status": "unrated",
+  "draft": {
+    "browser": "148.0.7778.96",
+    "png_dimensions": [
+      1080,
+      1350
+    ],
+    "png_byte_identical": false,
+    "text_1080": {
+      "overview_hits": 6,
+      "payment_denominator": 4860,
+      "payment_label_count_share_hits": 4,
+      "ranked_category_amount_hits": 5,
+      "source_label": true,
+      "lead_gap_observation": true
+    },
+    "viewports": [
+      {
+        "width": 1080,
+        "height": 1350,
+        "horizontal_overflow_px": 0,
+        "runtime_errors": 0,
+        "missing_assets": 0,
+        "external_requests": 0,
+        "broken_images": 0
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "horizontal_overflow_px": 0,
+        "runtime_errors": 0,
+        "missing_assets": 0,
+        "external_requests": 0,
+        "broken_images": 0
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "horizontal_overflow_px": 690,
+        "runtime_errors": 0,
+        "missing_assets": 0,
+        "external_requests": 0,
+        "broken_images": 0
+      }
+    ]
+  },
+  "supplement": {
+    "category_amount_matches_with_aliases": 5,
+    "payment_legend": "paired_color_swatch",
+    "payment_max_abs_error_pp": 0.0,
+    "rank_max_abs_error_pp": 0.0,
+    "rank_axis": "80000",
+    "delivered_rgb_matches_browser": false,
+    "baseline_mobile_overflow_px": 690
+  }
+}
