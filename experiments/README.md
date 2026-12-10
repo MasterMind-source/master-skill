@@ -21,5 +21,6 @@
 | [视觉任务开发基线](program/records/VIS-BASE/README.md) | 三张数据卡的数字与排名均能复核。三份地图均可筛选、读诗和播放，数据表对越界和孤立记录的处理有差异。未做视觉评级。 |
 | [数据卡 Skill 制作](program/records/VIS-MAKER/README.md) | 三批制作样稿中，原版指令有 4/6 份窄屏横向溢出，增加构图和自检指令后为 0/6。未评视觉质量。 |
 | [地图 Skill 制作](program/records/VIS-MAP-MAKER/README.md) | 12 份技能包中有 9 份附带地图。1 份在两个视口均因标记重叠误选相邻地点，键盘可读。未评视觉质量。 |
+| [数据卡首轮演进](program/records/VIS-CARD-R1/README.md) | 三批中，加入构图与自检要求的 6 份均无窄屏横向溢出，其余 6 份均溢出 690 像素。允许附图的 6 份中仅 1 份实际附图。未评视觉质量。 |
 
 [机器汇总](program/summary.json)按实验、阶段、组别和模型分开统计。运行 `python3 experiments/program/summarize.py --check` 可在仓库根目录核对汇总及公开证据文件的摘要。原六站数据见[六站实测报告](../docs/zh-CN/04-evaluation-results.md)。

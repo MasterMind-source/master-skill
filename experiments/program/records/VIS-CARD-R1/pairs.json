@@ -1,0 +1,357 @@
+{
+  "blocks": [
+    {
+      "block": "card-1",
+      "runs": {
+        "layout": "62-card-1-0-layout-r1",
+        "refs": "62-card-1-1-refs-r1",
+        "D": "62-card-1-2-D-r1",
+        "both": "62-card-1-3-both-r1"
+      },
+      "differences": {
+        "layout_minus_D": {
+          "seconds": 53.447,
+          "input_tokens": 236514.0,
+          "output_tokens": 1598.0,
+          "package_bytes": 1381.0,
+          "mobile_overflow_px": -690.0
+        },
+        "both_minus_refs": {
+          "seconds": 26.415,
+          "input_tokens": 56854.0,
+          "output_tokens": 1147.0,
+          "package_bytes": 443.0,
+          "mobile_overflow_px": -690.0
+        },
+        "refs_minus_D": {
+          "seconds": 7.957,
+          "input_tokens": 36908.0,
+          "output_tokens": 165.0,
+          "package_bytes": 872.0,
+          "mobile_overflow_px": 0.0
+        },
+        "both_minus_layout": {
+          "seconds": -19.075,
+          "input_tokens": -142752.0,
+          "output_tokens": -286.0,
+          "package_bytes": -66.0,
+          "mobile_overflow_px": 0.0
+        },
+        "both_minus_D": {
+          "seconds": 34.372,
+          "input_tokens": 93762.0,
+          "output_tokens": 1312.0,
+          "package_bytes": 1315.0,
+          "mobile_overflow_px": -690.0
+        },
+        "interaction": {
+          "seconds": -27.032,
+          "input_tokens": -179660.0,
+          "output_tokens": -451.0,
+          "package_bytes": -938.0,
+          "mobile_overflow_px": 0.0
+        }
+      }
+    },
+    {
+      "block": "card-2",
+      "runs": {
+        "D": "62-card-2-0-D-r1",
+        "both": "62-card-2-1-both-r1",
+        "layout": "62-card-2-2-layout-r1",
+        "refs": "62-card-2-3-refs-r1"
+      },
+      "differences": {
+        "layout_minus_D": {
+          "seconds": 7.496,
+          "input_tokens": -7946.0,
+          "output_tokens": -474.0,
+          "package_bytes": 20.0,
+          "mobile_overflow_px": -690.0
+        },
+        "both_minus_refs": {
+          "seconds": 74.074,
+          "input_tokens": 117034.0,
+          "output_tokens": 3648.0,
+          "package_bytes": 183752.0,
+          "mobile_overflow_px": -690.0
+        },
+        "refs_minus_D": {
+          "seconds": 30.216,
+          "input_tokens": 24826.0,
+          "output_tokens": 912.0,
+          "package_bytes": -502.0,
+          "mobile_overflow_px": 0.0
+        },
+        "both_minus_layout": {
+          "seconds": 96.794,
+          "input_tokens": 149806.0,
+          "output_tokens": 5034.0,
+          "package_bytes": 183230.0,
+          "mobile_overflow_px": 0.0
+        },
+        "both_minus_D": {
+          "seconds": 104.29,
+          "input_tokens": 141860.0,
+          "output_tokens": 4560.0,
+          "package_bytes": 183250.0,
+          "mobile_overflow_px": -690.0
+        },
+        "interaction": {
+          "seconds": 66.578,
+          "input_tokens": 124980.0,
+          "output_tokens": 4122.0,
+          "package_bytes": 183732.0,
+          "mobile_overflow_px": 0.0
+        }
+      }
+    },
+    {
+      "block": "card-3",
+      "runs": {
+        "D": "62-card-3-0-D-r1",
+        "both": "62-card-3-1-both-r1",
+        "layout": "62-card-3-2-layout-r1",
+        "refs": "62-card-3-3-refs-r1"
+      },
+      "differences": {
+        "layout_minus_D": {
+          "seconds": 6.588,
+          "input_tokens": -54388.0,
+          "output_tokens": 856.0,
+          "package_bytes": 674.0,
+          "mobile_overflow_px": -690.0
+        },
+        "both_minus_refs": {
+          "seconds": -5.759,
+          "input_tokens": -79619.0,
+          "output_tokens": 296.0,
+          "package_bytes": -648.0,
+          "mobile_overflow_px": -690.0
+        },
+        "refs_minus_D": {
+          "seconds": -6.221,
+          "input_tokens": -110217.0,
+          "output_tokens": -603.0,
+          "package_bytes": 1413.0,
+          "mobile_overflow_px": 0.0
+        },
+        "both_minus_layout": {
+          "seconds": -18.568,
+          "input_tokens": -135448.0,
+          "output_tokens": -1163.0,
+          "package_bytes": 91.0,
+          "mobile_overflow_px": 0.0
+        },
+        "both_minus_D": {
+          "seconds": -11.98,
+          "input_tokens": -189836.0,
+          "output_tokens": -307.0,
+          "package_bytes": 765.0,
+          "mobile_overflow_px": -690.0
+        },
+        "interaction": {
+          "seconds": -12.347,
+          "input_tokens": -25231.0,
+          "output_tokens": -560.0,
+          "package_bytes": -1322.0,
+          "mobile_overflow_px": 0.0
+        }
+      }
+    }
+  ],
+  "summary": {
+    "layout_minus_D": {
+      "seconds": {
+        "n": 3,
+        "median": 7.496,
+        "min": 6.588,
+        "max": 53.447
+      },
+      "input_tokens": {
+        "n": 3,
+        "median": -7946.0,
+        "min": -54388.0,
+        "max": 236514.0
+      },
+      "output_tokens": {
+        "n": 3,
+        "median": 856.0,
+        "min": -474.0,
+        "max": 1598.0
+      },
+      "package_bytes": {
+        "n": 3,
+        "median": 674.0,
+        "min": 20.0,
+        "max": 1381.0
+      },
+      "mobile_overflow_px": {
+        "n": 3,
+        "median": -690.0,
+        "min": -690.0,
+        "max": -690.0
+      }
+    },
+    "both_minus_refs": {
+      "seconds": {
+        "n": 3,
+        "median": 26.415,
+        "min": -5.759,
+        "max": 74.074
+      },
+      "input_tokens": {
+        "n": 3,
+        "median": 56854.0,
+        "min": -79619.0,
+        "max": 117034.0
+      },
+      "output_tokens": {
+        "n": 3,
+        "median": 1147.0,
+        "min": 296.0,
+        "max": 3648.0
+      },
+      "package_bytes": {
+        "n": 3,
+        "median": 443.0,
+        "min": -648.0,
+        "max": 183752.0
+      },
+      "mobile_overflow_px": {
+        "n": 3,
+        "median": -690.0,
+        "min": -690.0,
+        "max": -690.0
+      }
+    },
+    "refs_minus_D": {
+      "seconds": {
+        "n": 3,
+        "median": 7.957,
+        "min": -6.221,
+        "max": 30.216
+      },
+      "input_tokens": {
+        "n": 3,
+        "median": 24826.0,
+        "min": -110217.0,
+        "max": 36908.0
+      },
+      "output_tokens": {
+        "n": 3,
+        "median": 165.0,
+        "min": -603.0,
+        "max": 912.0
+      },
+      "package_bytes": {
+        "n": 3,
+        "median": 872.0,
+        "min": -502.0,
+        "max": 1413.0
+      },
+      "mobile_overflow_px": {
+        "n": 3,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    "both_minus_layout": {
+      "seconds": {
+        "n": 3,
+        "median": -18.568,
+        "min": -19.075,
+        "max": 96.794
+      },
+      "input_tokens": {
+        "n": 3,
+        "median": -135448.0,
+        "min": -142752.0,
+        "max": 149806.0
+      },
+      "output_tokens": {
+        "n": 3,
+        "median": -286.0,
+        "min": -1163.0,
+        "max": 5034.0
+      },
+      "package_bytes": {
+        "n": 3,
+        "median": 91.0,
+        "min": -66.0,
+        "max": 183230.0
+      },
+      "mobile_overflow_px": {
+        "n": 3,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    "both_minus_D": {
+      "seconds": {
+        "n": 3,
+        "median": 34.372,
+        "min": -11.98,
+        "max": 104.29
+      },
+      "input_tokens": {
+        "n": 3,
+        "median": 93762.0,
+        "min": -189836.0,
+        "max": 141860.0
+      },
+      "output_tokens": {
+        "n": 3,
+        "median": 1312.0,
+        "min": -307.0,
+        "max": 4560.0
+      },
+      "package_bytes": {
+        "n": 3,
+        "median": 1315.0,
+        "min": 765.0,
+        "max": 183250.0
+      },
+      "mobile_overflow_px": {
+        "n": 3,
+        "median": -690.0,
+        "min": -690.0,
+        "max": -690.0
+      }
+    },
+    "interaction": {
+      "seconds": {
+        "n": 3,
+        "median": -12.347,
+        "min": -27.032,
+        "max": 66.578
+      },
+      "input_tokens": {
+        "n": 3,
+        "median": -25231.0,
+        "min": -179660.0,
+        "max": 124980.0
+      },
+      "output_tokens": {
+        "n": 3,
+        "median": -451.0,
+        "min": -560.0,
+        "max": 4122.0
+      },
+      "package_bytes": {
+        "n": 3,
+        "median": -938.0,
+        "min": -1322.0,
+        "max": 183732.0
+      },
+      "mobile_overflow_px": {
+        "n": 3,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    }
+  }
+}
