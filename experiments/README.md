@@ -1,0 +1,11 @@
+# 已完成的实验复核
+
+下表列出可核验的已完成记录。一次复核可包含多个成品或断言；台账中的通过数指复核任务本身，成品质量请看各份报告的分母和失败项。
+
+| 记录 | 样本与结论 |
+| --- | --- |
+| [环境与旧评分复现](program/records/ENV/ENV-001/audit.json) | 19 份冻结成品逐字段复现旧评分 JSON。见[原运行环境](program/history/v13-environment.txt)。 |
+| [异常留痕复算](program/records/SCORE/SCORE-001/report.md) | 同一套修订判据重算全部 19 份。4 份 D+ 改分，另 15 份总分不变；这次没有重新生成成品。 |
+| [内部断言与独立真值](program/records/C-EVAL/C-EVAL-001/report.md) | C v4 苏轼通过 15/15 条适用内部断言，李白通过 7/7 条。独立数据核验均为 3/4，各保留一条应剔除的越界记录。 |
+
+[机器汇总](program/summary.json)按实验、阶段、组别和模型分开统计。运行 `python3 experiments/program/summarize.py --check` 可在仓库根目录核对汇总及公开证据文件的摘要。原六站数据见[六站实测报告](../docs/zh-CN/04-evaluation-results.md)。

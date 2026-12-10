@@ -107,6 +107,8 @@ flowchart LR
 
 查看各站耗时与输出 Token 变化、完整验证矩阵及 `G2` 前端页面四代对照，请阅读完整 [**实测结果报告**](docs/zh-CN/04-evaluation-results.md)。
 
+诗人地图的独立复核结果、失败项和复现说明见[已完成的实验复核](experiments/README.md)。
+
 ## 快速开始
 
 ### 安装

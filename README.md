@@ -107,6 +107,8 @@ Evaluated end-to-end at baseline commit `76af7b8` across **6 real-world stations
 
 See the full [**Evaluation Results**](docs/en/04-evaluation-results.md) for latency/token deltas, verification matrices, and `G2` frontend showcase comparisons.
 
+[Completed experiment audits and evidence](experiments/README.md) include independent checks of the historical poet-map outputs.
+
 ## Quick Start
 
 ### Install
