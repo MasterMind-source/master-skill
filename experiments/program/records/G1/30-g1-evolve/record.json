@@ -1,0 +1,18 @@
+{
+  "experiment": "G1",
+  "run_id": "30-g1-evolve",
+  "protocol": "v1",
+  "stage": "revision",
+  "sample": "historical",
+  "block": "G1-historical",
+  "arm": "V",
+  "model": "gpt-6.2-sol",
+  "seconds": 31.164,
+  "input_tokens": 95050,
+  "output_tokens": 853,
+  "status": "unrated",
+  "reason": "只记录修订过程与客观量测，未进行人工可读性和综合质量评级。",
+  "evidence": {
+    "audit.json": "a56fef8a30b240afed0c8abaa233b5804b7d9f0b5a688b25510fd7d4fdea1211"
+  }
+}

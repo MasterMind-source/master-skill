@@ -1,0 +1,18 @@
+{
+  "experiment": "G1",
+  "run_id": "31-g1-01-A-orig",
+  "protocol": "v1",
+  "stage": "offline-measurements",
+  "sample": "orig",
+  "block": "G1-orig",
+  "arm": "A",
+  "model": "gpt-6.2-sol",
+  "seconds": 172.029,
+  "input_tokens": 511409,
+  "output_tokens": 6781,
+  "status": "unrated",
+  "reason": "只记录修订过程与客观量测，未进行人工可读性和综合质量评级。",
+  "evidence": {
+    "audit.json": "23cd3cba522b018d146ed4df0737727006435c8af8cf9c7f0cd2c87dccc757e8"
+  }
+}

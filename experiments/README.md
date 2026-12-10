@@ -16,5 +16,6 @@
 | [W1 演说解读](program/records/W1/README.md) | 12 份均有四项交付，正文 704–976 个汉字。提取的 33 个英文片段均能回指原文。 |
 | [W2 技术文档解读](program/records/W2/README.md) | 16 个 Python 示例代码块均可解析。8 份使用了可识别的行号引用，183 个起始行号均未越界。 |
 | [D3 处理器复验](program/records/D3/README.md) | 9 份补丁均通过独立功能、全文件回归与 Ruff 检查。历史留出 A 组两个新增测试缺少行为说明。 |
+| [G1 能源简报](program/records/G1/README.md) | 六份年度表共核对 420 个位置，未发现数值或缺失标记差异。修订版两份窄屏图表最小字号均达到 12 CSS px，未评可读性。 |
 
 [机器汇总](program/summary.json)按实验、阶段、组别和模型分开统计。运行 `python3 experiments/program/summarize.py --check` 可在仓库根目录核对汇总及公开证据文件的摘要。原六站数据见[六站实测报告](../docs/zh-CN/04-evaluation-results.md)。

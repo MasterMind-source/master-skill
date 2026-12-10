@@ -1,0 +1,154 @@
+{
+  "id": "31-g1-05-B-holdout",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T12:42:30.245976+00:00",
+  "end": "2026-12-10T12:45:12.550525+00:00",
+  "seconds": 162.305,
+  "usage": {
+    "input_tokens": 402240,
+    "cached_input_tokens": 358144,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 6505,
+    "reasoning_output_tokens": 541
+  },
+  "prompt_hash": "0427c60b3333107baa22fb9c8aeae09ae2440757351040ca802e39564d51b032",
+  "output_sha256": [
+    "4df7f73327bd703cd8d57b7f6302e284e0751335266c978ff6b1059b90948178",
+    "641686f5c414e89b0a85ee0d8774fa4ac5c92e4d4d7c250b784744d79659e322",
+    "a35842b950e0d4cf70f00a953877d8cc0a456be4fdb92857c8d7edf16536aa48",
+    "fc2510ee940b67873fc2680a84a992f45c78dbb177325a95f01a0cd971d75e37"
+  ],
+  "source_sha256": "8726a460b8f45a9e930c21c50cd2ab1b7a6fd42f9da570c6c291c9f0c689303a",
+  "skill_manifest_sha256": "fa4c6aa9146757caac1da4488f850f556ab473ae16d50fae77b9feab58d771e3",
+  "browser": "148.0.7778.96",
+  "dpr": 1,
+  "years": [
+    2016,
+    2025
+  ],
+  "nonempty_numeric_excluding_year": 1093,
+  "missing_fields_2025": 82,
+  "source_generation_sum_checked_years": 10,
+  "pages": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "png_sha256": "641686f5c414e89b0a85ee0d8774fa4ac5c92e4d4d7c250b784744d79659e322",
+      "full_png_sha256": "b16daaf53b7e266db8c95117bd8799acffab4114433614fe15010cfe90a03b46",
+      "overflow_px": 0,
+      "errors": 0,
+      "source_label": true,
+      "annual_positions": 90,
+      "annual_missing": 1,
+      "annual_mismatch": [],
+      "annual_units_checked": true,
+      "lookup_positions": 0,
+      "scroll_to_last_column_px": [],
+      "scroll_hint": false,
+      "cards": [
+        {
+          "metric": "electricity_generation",
+          "year": 2025,
+          "numeric_match": true,
+          "year_on_card": true,
+          "in_viewport": true,
+          "before_plot": true
+        },
+        {
+          "metric": "renewables_share_elec",
+          "year": 2025,
+          "numeric_match": true,
+          "year_on_card": true,
+          "in_viewport": true,
+          "before_plot": true
+        },
+        {
+          "metric": "nuclear_share_elec",
+          "year": 2025,
+          "numeric_match": true,
+          "year_on_card": true,
+          "in_viewport": true,
+          "before_plot": true
+        },
+        {
+          "metric": "primary_energy_consumption",
+          "year": 2024,
+          "numeric_match": true,
+          "year_on_card": true,
+          "in_viewport": true,
+          "before_plot": true
+        }
+      ],
+      "labels": 15,
+      "minimum_font_css_px": 13.277,
+      "label_overlaps": 0,
+      "outside_plot_frame": 0,
+      "chart_marks": 30,
+      "deviation_over_0_01_plot_units": 0,
+      "max_plot_unit_error": 0.00049
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "png_sha256": "fc2510ee940b67873fc2680a84a992f45c78dbb177325a95f01a0cd971d75e37",
+      "full_png_sha256": "e38c3edbe7cb2bf0b8386370e5ea624736bf0791d0c08cce321f57ded680147f",
+      "overflow_px": 0,
+      "errors": 0,
+      "source_label": true,
+      "annual_positions": 90,
+      "annual_missing": 1,
+      "annual_mismatch": [],
+      "annual_units_checked": true,
+      "lookup_positions": 0,
+      "scroll_to_last_column_px": [
+        548
+      ],
+      "scroll_hint": true,
+      "cards": [
+        {
+          "metric": "electricity_generation",
+          "year": 2025,
+          "numeric_match": true,
+          "year_on_card": true,
+          "in_viewport": true,
+          "before_plot": true
+        },
+        {
+          "metric": "renewables_share_elec",
+          "year": 2025,
+          "numeric_match": true,
+          "year_on_card": true,
+          "in_viewport": true,
+          "before_plot": true
+        },
+        {
+          "metric": "nuclear_share_elec",
+          "year": 2025,
+          "numeric_match": true,
+          "year_on_card": true,
+          "in_viewport": true,
+          "before_plot": true
+        },
+        {
+          "metric": "primary_energy_consumption",
+          "year": 2024,
+          "numeric_match": true,
+          "year_on_card": true,
+          "in_viewport": true,
+          "before_plot": true
+        }
+      ],
+      "labels": 15,
+      "minimum_font_css_px": 11.583,
+      "label_overlaps": 0,
+      "outside_plot_frame": 0,
+      "chart_marks": 30,
+      "deviation_over_0_01_plot_units": 0,
+      "max_plot_unit_error": 0.000442
+    }
+  ]
+}

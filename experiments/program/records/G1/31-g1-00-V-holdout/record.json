@@ -1,0 +1,18 @@
+{
+  "experiment": "G1",
+  "run_id": "31-g1-00-V-holdout",
+  "protocol": "v1",
+  "stage": "offline-measurements",
+  "sample": "holdout",
+  "block": "G1-holdout",
+  "arm": "V",
+  "model": "gpt-6.2-sol",
+  "seconds": 116.739,
+  "input_tokens": 159271,
+  "output_tokens": 4985,
+  "status": "unrated",
+  "reason": "只记录修订过程与客观量测，未进行人工可读性和综合质量评级。",
+  "evidence": {
+    "audit.json": "e001959d6be3f7585eaa6e89443a908a06402be9c96d7fd4f6ef6786714e1e34"
+  }
+}
