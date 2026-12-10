@@ -1,0 +1,54 @@
+{
+  "id": "60-card-3-baseline",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T13:35:11.736886+00:00",
+  "end": "2026-12-10T13:36:47.740757+00:00",
+  "seconds": 96.004,
+  "usage": {
+    "input_tokens": 180851,
+    "cached_input_tokens": 170368,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 3403,
+    "reasoning_output_tokens": 81
+  },
+  "prompt_hash": "be4c16759630ec8851b7e966f1f553c0a54197236858a5ecc47406f92142bf26",
+  "input_manifest_sha256": "24a414336f6299ceb7d2f2f9d124972141d0a4ca3aa30bc6aacd2620ebdb8b10",
+  "output_manifest_sha256": "9239377ea294a4d126c7ffa11995a1e62c779c4344b176f2794f23365d2ba5da",
+  "output_bytes": 195209,
+  "model_evidence": "CLI turn_context",
+  "generation_exit": 0,
+  "command_count": 7,
+  "nonzero_command_exits": [],
+  "generation_render_requests": 2,
+  "generation_render_ok": 2,
+  "diagnostics": {
+    "browser": "148.0.7778.96",
+    "dpr": 1,
+    "viewports": [
+      {
+        "width": 1080,
+        "height": 1350,
+        "overflow": 0,
+        "runtime_errors": 0,
+        "external_requests": 0,
+        "missing_assets": 0,
+        "visible_campaign_terms": 0,
+        "overview_count": 6,
+        "expected_overview": 6,
+        "payment_counts_and_percentages": 4,
+        "payment_denominator": 4860,
+        "ranked_category_amounts": 5,
+        "lead_gap_observation": true,
+        "source_label": true,
+        "matched_delivered_png": true,
+        "offscreen_leaf_text": 0,
+        "page_height": 1350
+      }
+    ],
+    "keyword_candidate_lines": 0,
+    "verified_weight_labels": 4,
+    "rank_bar_max_abs_delta_percentage_points": 0.0039275,
+    "rounded_matches": 5,
+    "rank_in_display_order": true
+  }
+}

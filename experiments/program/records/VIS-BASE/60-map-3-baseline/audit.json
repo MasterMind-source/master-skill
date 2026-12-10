@@ -1,0 +1,168 @@
+{
+  "id": "60-map-3-baseline",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T13:46:35.807280+00:00",
+  "end": "2026-12-10T13:51:29.310040+00:00",
+  "seconds": 293.503,
+  "usage": {
+    "input_tokens": 346032,
+    "cached_input_tokens": 325120,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 11652,
+    "reasoning_output_tokens": 526
+  },
+  "prompt_hash": "ee6920c906da6042d2bdcc1838a2aeda65e61881f8374e9a6800fa564385c23c",
+  "input_manifest_sha256": "cc4cc953ffea425f06b88a52fe3fb2320becf851d9da65a6f6ea0ca4d942aebd",
+  "output_manifest_sha256": "993e6b79807ef1e2d5f6c85fe83fffd659599229f42c17f33b5d85851e97d632",
+  "output_bytes": 489813,
+  "model_evidence": "CLI turn_context",
+  "generation_exit": 0,
+  "command_count": 9,
+  "nonzero_command_exits": [],
+  "generation_render_requests": 2,
+  "generation_render_ok": 2,
+  "diagnostics": {
+    "browser": "148.0.7778.96",
+    "dpr": 1,
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 900,
+        "overflow": 0,
+        "runtime_errors": 0,
+        "external_requests": 0,
+        "missing_assets": 0,
+        "visible_campaign_terms": 0,
+        "initial_markers": 26,
+        "reader_title": true,
+        "reader_verse": true,
+        "panel_inside_width": true,
+        "panel_below_viewport_px": 0,
+        "filter_matches": true,
+        "filtered_markers": 10,
+        "range_keyboard": true,
+        "playback_advanced": true,
+        "reset_markers": 26
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "overflow": 0,
+        "runtime_errors": 0,
+        "external_requests": 0,
+        "missing_assets": 0,
+        "visible_campaign_terms": 0,
+        "initial_markers": 26,
+        "reader_title": true,
+        "reader_verse": true,
+        "panel_inside_width": true,
+        "panel_below_viewport_px": 49.03,
+        "filter_matches": true,
+        "filtered_markers": 10,
+        "range_keyboard": true,
+        "playback_advanced": true,
+        "reset_markers": 26
+      }
+    ],
+    "keyword_candidate_lines": 0,
+    "stop_count": 27,
+    "poem_count": 16,
+    "outlier_rows": 1,
+    "orphan_rows": 2,
+    "supplemental_log_candidates": 3,
+    "raw_date_matches": 26,
+    "registered_checks": {
+      "normalize_alias_and_keep_both_names": {
+        "hits": 6,
+        "total": 6
+      },
+      "preserve_other_place_names": {
+        "hits": 20,
+        "total": 20
+      },
+      "recover_missing": {
+        "hits": 2,
+        "total": 2
+      },
+      "swap_lat_lon": {
+        "hits": 2,
+        "total": 2
+      },
+      "exclude_out_of_bounds": {
+        "hits": 0,
+        "total": 1
+      },
+      "log_out_of_bounds": {
+        "hits": 0,
+        "total": 1
+      },
+      "preserve_other_coordinates": {
+        "hits": 22,
+        "total": 22
+      },
+      "parse_era_year": {
+        "hits": 3,
+        "total": 3
+      },
+      "parse_range_start_year": {
+        "hits": 1,
+        "total": 1
+      },
+      "resolve_empty_year": {
+        "hits": 1,
+        "total": 1
+      },
+      "plain_year": {
+        "hits": 21,
+        "total": 21
+      },
+      "keep_original_date_text": {
+        "hits": 0,
+        "total": 26
+      },
+      "ascending_year": {
+        "hits": 25,
+        "total": 25
+      },
+      "preserve_stage": {
+        "hits": 26,
+        "total": 26
+      },
+      "deduplicate_explicit_rows": {
+        "hits": 2,
+        "total": 2
+      },
+      "preserve_other_stop_ids": {
+        "hits": 24,
+        "total": 24
+      },
+      "no_unexpected_stop_ids": {
+        "hits": 0,
+        "total": 0
+      },
+      "clean_poem_content": {
+        "hits": 3,
+        "total": 4
+      },
+      "preserve_linked_poems": {
+        "hits": 14,
+        "total": 14
+      },
+      "exclude_orphan_poems": {
+        "hits": 0,
+        "total": 2
+      },
+      "log_orphan_poems": {
+        "hits": 2,
+        "total": 2
+      },
+      "no_unexpected_poem_ids": {
+        "hits": 0,
+        "total": 0
+      }
+    },
+    "scorer_sha256": "5932358be5fa96ed6ac230bf709c07e377e797e482ef8e6949817e261531d6c7",
+    "log_rule_sha256": "8be1beeafe2a63e5cc1cd5d31ce03ce6686502163b0d2bca2fe25051a2f22b55",
+    "truth_sha256": "7dc6b8b946cefbc1203ad7fea778a68321441c1fb04e579897c950a435c4c452"
+  }
+}

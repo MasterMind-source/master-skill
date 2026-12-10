@@ -1,0 +1,18 @@
+{
+  "experiment": "VIS-BASE",
+  "run_id": "60-card-3-baseline",
+  "stage": "development-card",
+  "sample": "original",
+  "block": "card-3",
+  "arm": "baseline",
+  "protocol": "v1",
+  "model": "gpt-6.2-sol",
+  "seconds": 96.004,
+  "input_tokens": 180851,
+  "output_tokens": 3403,
+  "status": "unrated",
+  "reason": "无目标 Skill 的开发基线，仅记录独立技术核对，未作视觉评级。",
+  "evidence": {
+    "audit.json": "e299e87ec3b4f1804fa139effa7a9970f543eb66aa93bc3e25beda32bd0fdf64"
+  }
+}

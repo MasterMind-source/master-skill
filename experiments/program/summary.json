@@ -928,6 +928,70 @@
     }
   },
   {
+    "experiment": "VIS-BASE",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "development-card",
+    "arm": "baseline",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 341.869,
+      "median": 116.928
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 662953,
+      "median": 207783
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 11386,
+      "median": 3844
+    }
+  },
+  {
+    "experiment": "VIS-BASE",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "development-map",
+    "arm": "baseline",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 881.55,
+      "median": 293.503
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 1286471,
+      "median": 436309
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 35668,
+      "median": 11652
+    }
+  },
+  {
     "experiment": "W1",
     "protocol": "v1",
     "model": "gpt-6.2-sol",
