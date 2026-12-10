@@ -736,6 +736,198 @@
     }
   },
   {
+    "experiment": "UPGRADE",
+    "protocol": "v1",
+    "model": "gpt-6.1-sol",
+    "stage": "codec-regression",
+    "arm": "A",
+    "attempts": 6,
+    "counts": {
+      "passed": 6,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 0
+    },
+    "scored": 6,
+    "pass_fraction": 1.0,
+    "seconds": {
+      "known": 6,
+      "sum": 482.669,
+      "median": 79.34700000000001
+    },
+    "input_tokens": {
+      "known": 6,
+      "sum": 499665,
+      "median": 84367.0
+    },
+    "output_tokens": {
+      "known": 6,
+      "sum": 18235,
+      "median": 2959.0
+    }
+  },
+  {
+    "experiment": "UPGRADE",
+    "protocol": "v1",
+    "model": "gpt-6.1-sol",
+    "stage": "codec-regression",
+    "arm": "B",
+    "attempts": 6,
+    "counts": {
+      "passed": 6,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 0
+    },
+    "scored": 6,
+    "pass_fraction": 1.0,
+    "seconds": {
+      "known": 6,
+      "sum": 440.044,
+      "median": 72.0085
+    },
+    "input_tokens": {
+      "known": 6,
+      "sum": 379208,
+      "median": 68669.0
+    },
+    "output_tokens": {
+      "known": 6,
+      "sum": 17645,
+      "median": 2787.0
+    }
+  },
+  {
+    "experiment": "UPGRADE",
+    "protocol": "v1",
+    "model": "gpt-6.1-sol",
+    "stage": "codec-regression",
+    "arm": "T",
+    "attempts": 6,
+    "counts": {
+      "passed": 6,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 0
+    },
+    "scored": 6,
+    "pass_fraction": 1.0,
+    "seconds": {
+      "known": 6,
+      "sum": 509.23199999999997,
+      "median": 85.827
+    },
+    "input_tokens": {
+      "known": 6,
+      "sum": 501534,
+      "median": 86784.5
+    },
+    "output_tokens": {
+      "known": 6,
+      "sum": 19282,
+      "median": 3213.0
+    }
+  },
+  {
+    "experiment": "UPGRADE",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "codec-regression",
+    "arm": "A",
+    "attempts": 6,
+    "counts": {
+      "passed": 6,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 0
+    },
+    "scored": 6,
+    "pass_fraction": 1.0,
+    "seconds": {
+      "known": 6,
+      "sum": 437.024,
+      "median": 71.41399999999999
+    },
+    "input_tokens": {
+      "known": 6,
+      "sum": 596848,
+      "median": 97296.0
+    },
+    "output_tokens": {
+      "known": 6,
+      "sum": 16528,
+      "median": 2845.0
+    }
+  },
+  {
+    "experiment": "UPGRADE",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "codec-regression",
+    "arm": "B",
+    "attempts": 6,
+    "counts": {
+      "passed": 6,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 0
+    },
+    "scored": 6,
+    "pass_fraction": 1.0,
+    "seconds": {
+      "known": 6,
+      "sum": 445.438,
+      "median": 73.96799999999999
+    },
+    "input_tokens": {
+      "known": 6,
+      "sum": 603586,
+      "median": 94307.5
+    },
+    "output_tokens": {
+      "known": 6,
+      "sum": 17158,
+      "median": 2684.5
+    }
+  },
+  {
+    "experiment": "UPGRADE",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "codec-regression",
+    "arm": "T",
+    "attempts": 6,
+    "counts": {
+      "passed": 6,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 0
+    },
+    "scored": 6,
+    "pass_fraction": 1.0,
+    "seconds": {
+      "known": 6,
+      "sum": 438.47999999999996,
+      "median": 69.4555
+    },
+    "input_tokens": {
+      "known": 6,
+      "sum": 541898,
+      "median": 93990.5
+    },
+    "output_tokens": {
+      "known": 6,
+      "sum": 15719,
+      "median": 2730.5
+    }
+  },
+  {
     "experiment": "W1",
     "protocol": "v1",
     "model": "gpt-6.2-sol",

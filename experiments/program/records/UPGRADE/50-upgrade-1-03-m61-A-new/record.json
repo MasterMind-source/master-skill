@@ -1,0 +1,17 @@
+{
+  "experiment": "UPGRADE",
+  "run_id": "50-upgrade-1-03-m61-A-new",
+  "protocol": "v1",
+  "stage": "codec-regression",
+  "block": "new-1",
+  "sample": "new",
+  "arm": "A",
+  "model": "gpt-6.1-sol",
+  "seconds": 65.486,
+  "input_tokens": 81235,
+  "output_tokens": 2531,
+  "status": "passed",
+  "evidence": {
+    "audit.json": "840f36a291d2c62962d0a297642759ce9283ea02d434f42af550a209cddb9d27"
+  }
+}

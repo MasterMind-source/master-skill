@@ -1,0 +1,542 @@
+[
+  {
+    "sample": "old",
+    "rep": 1,
+    "first": "50-upgrade-1-09-m61-B-old",
+    "second": "50-upgrade-1-07-m61-A-old",
+    "seconds": -18.131,
+    "input_tokens": -17184,
+    "output_tokens": -472,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 2,
+    "first": "50-upgrade-2-04-m61-B-old",
+    "second": "50-upgrade-2-08-m61-A-old",
+    "seconds": -7.618,
+    "input_tokens": -32377,
+    "output_tokens": -48,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 3,
+    "first": "50-upgrade-3-01-m61-B-old",
+    "second": "50-upgrade-3-08-m61-A-old",
+    "seconds": 5.484,
+    "input_tokens": -29692,
+    "output_tokens": 667,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 1,
+    "first": "50-upgrade-1-06-m61-T-old",
+    "second": "50-upgrade-1-07-m61-A-old",
+    "seconds": -11.134,
+    "input_tokens": -1674,
+    "output_tokens": -644,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 2,
+    "first": "50-upgrade-2-06-m61-T-old",
+    "second": "50-upgrade-2-08-m61-A-old",
+    "seconds": 9.851,
+    "input_tokens": -14362,
+    "output_tokens": 420,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 3,
+    "first": "50-upgrade-3-04-m61-T-old",
+    "second": "50-upgrade-3-08-m61-A-old",
+    "seconds": 7.981,
+    "input_tokens": -10915,
+    "output_tokens": 695,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 1,
+    "first": "50-upgrade-1-06-m61-T-old",
+    "second": "50-upgrade-1-09-m61-B-old",
+    "seconds": 6.997,
+    "input_tokens": 15510,
+    "output_tokens": -172,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 2,
+    "first": "50-upgrade-2-06-m61-T-old",
+    "second": "50-upgrade-2-04-m61-B-old",
+    "seconds": 17.469,
+    "input_tokens": 18015,
+    "output_tokens": 468,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 3,
+    "first": "50-upgrade-3-04-m61-T-old",
+    "second": "50-upgrade-3-01-m61-B-old",
+    "seconds": 2.497,
+    "input_tokens": 18777,
+    "output_tokens": 28,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 1,
+    "first": "50-upgrade-1-04-m62-B-old",
+    "second": "50-upgrade-1-05-m62-A-old",
+    "seconds": -4.045,
+    "input_tokens": -12914,
+    "output_tokens": -364,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 2,
+    "first": "50-upgrade-2-00-m62-B-old",
+    "second": "50-upgrade-2-10-m62-A-old",
+    "seconds": 24.567,
+    "input_tokens": 6330,
+    "output_tokens": 1125,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 3,
+    "first": "50-upgrade-3-02-m62-B-old",
+    "second": "50-upgrade-3-09-m62-A-old",
+    "seconds": -25.021,
+    "input_tokens": -61239,
+    "output_tokens": -666,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 1,
+    "first": "50-upgrade-1-11-m62-T-old",
+    "second": "50-upgrade-1-05-m62-A-old",
+    "seconds": -8.014,
+    "input_tokens": -13887,
+    "output_tokens": -506,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 2,
+    "first": "50-upgrade-2-07-m62-T-old",
+    "second": "50-upgrade-2-10-m62-A-old",
+    "seconds": 32.958,
+    "input_tokens": 4650,
+    "output_tokens": -188,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 3,
+    "first": "50-upgrade-3-06-m62-T-old",
+    "second": "50-upgrade-3-09-m62-A-old",
+    "seconds": -29.284,
+    "input_tokens": -60900,
+    "output_tokens": -740,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 1,
+    "first": "50-upgrade-1-11-m62-T-old",
+    "second": "50-upgrade-1-04-m62-B-old",
+    "seconds": -3.969,
+    "input_tokens": -973,
+    "output_tokens": -142,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 2,
+    "first": "50-upgrade-2-07-m62-T-old",
+    "second": "50-upgrade-2-00-m62-B-old",
+    "seconds": 8.391,
+    "input_tokens": -1680,
+    "output_tokens": -1313,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 3,
+    "first": "50-upgrade-3-06-m62-T-old",
+    "second": "50-upgrade-3-02-m62-B-old",
+    "seconds": -4.263,
+    "input_tokens": 339,
+    "output_tokens": -74,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 1,
+    "first": "50-upgrade-1-05-m62-A-old",
+    "second": "50-upgrade-1-07-m61-A-old",
+    "seconds": -23.218,
+    "input_tokens": 19953,
+    "output_tokens": -766,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 2,
+    "first": "50-upgrade-2-10-m62-A-old",
+    "second": "50-upgrade-2-08-m61-A-old",
+    "seconds": -7.289,
+    "input_tokens": 6686,
+    "output_tokens": 2,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 3,
+    "first": "50-upgrade-3-09-m62-A-old",
+    "second": "50-upgrade-3-08-m61-A-old",
+    "seconds": 14.422,
+    "input_tokens": 54924,
+    "output_tokens": 313,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 1,
+    "first": "50-upgrade-1-04-m62-B-old",
+    "second": "50-upgrade-1-09-m61-B-old",
+    "seconds": -9.132,
+    "input_tokens": 24223,
+    "output_tokens": -658,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 2,
+    "first": "50-upgrade-2-00-m62-B-old",
+    "second": "50-upgrade-2-04-m61-B-old",
+    "seconds": 24.896,
+    "input_tokens": 45393,
+    "output_tokens": 1175,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 3,
+    "first": "50-upgrade-3-02-m62-B-old",
+    "second": "50-upgrade-3-01-m61-B-old",
+    "seconds": -16.083,
+    "input_tokens": 23377,
+    "output_tokens": -1020,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 1,
+    "first": "50-upgrade-1-11-m62-T-old",
+    "second": "50-upgrade-1-06-m61-T-old",
+    "seconds": -20.098,
+    "input_tokens": 7740,
+    "output_tokens": -628,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 2,
+    "first": "50-upgrade-2-07-m62-T-old",
+    "second": "50-upgrade-2-06-m61-T-old",
+    "seconds": 15.818,
+    "input_tokens": 25698,
+    "output_tokens": -606,
+    "primary": "tie"
+  },
+  {
+    "sample": "old",
+    "rep": 3,
+    "first": "50-upgrade-3-06-m62-T-old",
+    "second": "50-upgrade-3-04-m61-T-old",
+    "seconds": -22.843,
+    "input_tokens": 4939,
+    "output_tokens": -1122,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 1,
+    "first": "50-upgrade-1-02-m61-B-new",
+    "second": "50-upgrade-1-03-m61-A-new",
+    "seconds": -5.671,
+    "input_tokens": -30958,
+    "output_tokens": -286,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 2,
+    "first": "50-upgrade-2-05-m61-B-new",
+    "second": "50-upgrade-2-02-m61-A-new",
+    "seconds": -4.01,
+    "input_tokens": 3583,
+    "output_tokens": -147,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 3,
+    "first": "50-upgrade-3-05-m61-B-new",
+    "second": "50-upgrade-3-03-m61-A-new",
+    "seconds": -12.679,
+    "input_tokens": -13829,
+    "output_tokens": -304,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 1,
+    "first": "50-upgrade-1-01-m61-T-new",
+    "second": "50-upgrade-1-03-m61-A-new",
+    "seconds": 14.992,
+    "input_tokens": 22359,
+    "output_tokens": 524,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 2,
+    "first": "50-upgrade-2-11-m61-T-new",
+    "second": "50-upgrade-2-02-m61-A-new",
+    "seconds": -2.21,
+    "input_tokens": 2677,
+    "output_tokens": -64,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 3,
+    "first": "50-upgrade-3-11-m61-T-new",
+    "second": "50-upgrade-3-03-m61-A-new",
+    "seconds": 7.083,
+    "input_tokens": 3784,
+    "output_tokens": 116,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 1,
+    "first": "50-upgrade-1-01-m61-T-new",
+    "second": "50-upgrade-1-02-m61-B-new",
+    "seconds": 20.663,
+    "input_tokens": 53317,
+    "output_tokens": 810,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 2,
+    "first": "50-upgrade-2-11-m61-T-new",
+    "second": "50-upgrade-2-05-m61-B-new",
+    "seconds": 1.8,
+    "input_tokens": -906,
+    "output_tokens": 83,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 3,
+    "first": "50-upgrade-3-11-m61-T-new",
+    "second": "50-upgrade-3-05-m61-B-new",
+    "seconds": 19.762,
+    "input_tokens": 17613,
+    "output_tokens": 420,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 1,
+    "first": "50-upgrade-1-00-m62-B-new",
+    "second": "50-upgrade-1-08-m62-A-new",
+    "seconds": -4.042,
+    "input_tokens": 5744,
+    "output_tokens": -114,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 2,
+    "first": "50-upgrade-2-01-m62-B-new",
+    "second": "50-upgrade-2-09-m62-A-new",
+    "seconds": 17.939,
+    "input_tokens": 45391,
+    "output_tokens": 592,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 3,
+    "first": "50-upgrade-3-10-m62-B-new",
+    "second": "50-upgrade-3-00-m62-A-new",
+    "seconds": -0.984,
+    "input_tokens": 23426,
+    "output_tokens": 57,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 1,
+    "first": "50-upgrade-1-10-m62-T-new",
+    "second": "50-upgrade-1-08-m62-A-new",
+    "seconds": -12.328,
+    "input_tokens": -15053,
+    "output_tokens": -468,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 2,
+    "first": "50-upgrade-2-03-m62-T-new",
+    "second": "50-upgrade-2-09-m62-A-new",
+    "seconds": 12.883,
+    "input_tokens": 26562,
+    "output_tokens": 776,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 3,
+    "first": "50-upgrade-3-07-m62-T-new",
+    "second": "50-upgrade-3-00-m62-A-new",
+    "seconds": 5.241,
+    "input_tokens": 3678,
+    "output_tokens": 317,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 1,
+    "first": "50-upgrade-1-10-m62-T-new",
+    "second": "50-upgrade-1-00-m62-B-new",
+    "seconds": -8.286,
+    "input_tokens": -20797,
+    "output_tokens": -354,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 2,
+    "first": "50-upgrade-2-03-m62-T-new",
+    "second": "50-upgrade-2-01-m62-B-new",
+    "seconds": -5.056,
+    "input_tokens": -18829,
+    "output_tokens": 184,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 3,
+    "first": "50-upgrade-3-07-m62-T-new",
+    "second": "50-upgrade-3-10-m62-B-new",
+    "seconds": 6.225,
+    "input_tokens": -19748,
+    "output_tokens": 260,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 1,
+    "first": "50-upgrade-1-08-m62-A-new",
+    "second": "50-upgrade-1-03-m61-A-new",
+    "seconds": -0.922,
+    "input_tokens": 5905,
+    "output_tokens": -29,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 2,
+    "first": "50-upgrade-2-09-m62-A-new",
+    "second": "50-upgrade-2-02-m61-A-new",
+    "seconds": -15.142,
+    "input_tokens": 5079,
+    "output_tokens": -641,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 3,
+    "first": "50-upgrade-3-00-m62-A-new",
+    "second": "50-upgrade-3-03-m61-A-new",
+    "seconds": -13.496,
+    "input_tokens": 4636,
+    "output_tokens": -586,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 1,
+    "first": "50-upgrade-1-00-m62-B-new",
+    "second": "50-upgrade-1-02-m61-B-new",
+    "seconds": 0.707,
+    "input_tokens": 42607,
+    "output_tokens": 143,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 2,
+    "first": "50-upgrade-2-01-m62-B-new",
+    "second": "50-upgrade-2-05-m61-B-new",
+    "seconds": 6.807,
+    "input_tokens": 46887,
+    "output_tokens": 98,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 3,
+    "first": "50-upgrade-3-10-m62-B-new",
+    "second": "50-upgrade-3-05-m61-B-new",
+    "seconds": -1.801,
+    "input_tokens": 41891,
+    "output_tokens": -225,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 1,
+    "first": "50-upgrade-1-10-m62-T-new",
+    "second": "50-upgrade-1-01-m61-T-new",
+    "seconds": -28.242,
+    "input_tokens": -31507,
+    "output_tokens": -1021,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 2,
+    "first": "50-upgrade-2-03-m62-T-new",
+    "second": "50-upgrade-2-11-m61-T-new",
+    "seconds": -0.049,
+    "input_tokens": 28964,
+    "output_tokens": 199,
+    "primary": "tie"
+  },
+  {
+    "sample": "new",
+    "rep": 3,
+    "first": "50-upgrade-3-07-m62-T-new",
+    "second": "50-upgrade-3-11-m61-T-new",
+    "seconds": -15.338,
+    "input_tokens": 4530,
+    "output_tokens": -385,
+    "primary": "tie"
+  }
+]
