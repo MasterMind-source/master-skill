@@ -1,0 +1,17 @@
+{
+  "experiment": "G3",
+  "stage": "offline-structure",
+  "sample": "holdout",
+  "protocol": "v1",
+  "block": "G3-1-1",
+  "run_id": "20-07-G3-A-1-1",
+  "arm": "A",
+  "model": "gpt-6.2-sol",
+  "seconds": 124.012,
+  "input_tokens": 154353,
+  "output_tokens": 5532,
+  "status": "passed",
+  "evidence": {
+    "audit.json": "8bc6fa16030f3e7ed0bb178b705d35508efc49b6ede95747e85e74aee3ded34f"
+  }
+}

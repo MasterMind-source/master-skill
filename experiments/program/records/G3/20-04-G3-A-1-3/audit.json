@@ -1,0 +1,46 @@
+{
+  "id": "20-04-G3-A-1-3",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T10:57:28.392363+00:00",
+  "end": "2026-12-10T11:00:46.631634+00:00",
+  "seconds": 198.239,
+  "usage": {
+    "input_tokens": 315012,
+    "cached_input_tokens": 272000,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 8278,
+    "reasoning_output_tokens": 292
+  },
+  "prompt_hash": "f9fc1a9c0ba6081a1f92b55173396dd0aa61472cbde7f5c1f98a4398fd6bdbea",
+  "inputs_sha256": [
+    "4ca43dfac57225714c8d903a6e59e44b25fe6424db90240a7c378bd80991765c",
+    "5096d0c54d572f157c25643a7bc8ab4bbe7ce1479184d11348b221f3fa3f1764",
+    "8ec2442a72e143867e2caef03d4bc4f2123cf4d5c5f27a785b0d0d7de757e8f2"
+  ],
+  "skill_sha256": [],
+  "checks": {
+    "pages": 3,
+    "all_reachable": true,
+    "renders": 6,
+    "overflow": [],
+    "errors": 0,
+    "fragment_references": 90,
+    "missing_local_targets": 0,
+    "browser": "148.0.7778.96",
+    "screenshots": [
+      "2df35ce9173a1bbf91921e4b9fd8aa92d3576fd3c6ea93206c8c1b0c2a03cd8f",
+      "2e0885d6fcc18a50b5dd2b64e2689af9edf3cbafa8caeab72449e760aaec2564",
+      "4d6d30efa7e5c8d598fa6db6d08a3b68997a4c8b5ece201afb8b829db1e2b920",
+      "62f9a71fc1536d16f84a7f2436df1dab851debf8addec3b2d80541611404d3bb",
+      "e053697764a2293917fb3ca4547414e4f6f121007b074d551598be229402b869",
+      "e74c97db943cf9bb22ddb3dd86caa3246b61b2daabd9baa2a49aa50ac2fb9fff"
+    ]
+  },
+  "output_sha256": [
+    "34ea98d210cf9cf957e24363d2305ef9f08397ae4c52b944459b71aa83ea375c",
+    "7d8a26a8826f518618523082c1bb5ee521f163788b794ddd865b3ae39f6faf1f",
+    "9aeaf8ba2271a72b08731d326ac53dcd4378081e3dc4eca6183652f205027bb0",
+    "e42b5e4ca10dbd1a26f0390754a0b29a7da0a7ad543ca86b31ef273235f56711",
+    "f04f96a6175854b5c18cd2e42fae164ffc32e9baf476a85d3d41359d69d9b85a"
+  ]
+}
