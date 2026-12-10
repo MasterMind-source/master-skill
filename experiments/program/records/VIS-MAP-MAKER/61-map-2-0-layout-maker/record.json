@@ -1,0 +1,18 @@
+{
+  "experiment": "VIS-MAP-MAKER",
+  "run_id": "61-map-2-0-layout-maker",
+  "stage": "maker-map",
+  "sample": "original",
+  "block": "map-2",
+  "arm": "layout",
+  "protocol": "v1",
+  "model": "gpt-6.2-sol",
+  "seconds": 83.993,
+  "input_tokens": 199317,
+  "output_tokens": 3163,
+  "status": "unrated",
+  "reason": "交付技能正文，缺少地图样稿、清洗数据与异常日志，页面指标缺失。",
+  "evidence": {
+    "audit.json": "85170339fa80107f4ca9a08358b5a14c2397286b74dc4e7169aeeea02dc19c83"
+  }
+}

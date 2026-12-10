@@ -1,0 +1,235 @@
+{
+  "id": "61-map-3-2-both-maker",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T15:12:42.921420+00:00",
+  "end": "2026-12-10T15:18:13.655473+00:00",
+  "seconds": 330.734,
+  "usage": {
+    "input_tokens": 592472,
+    "cached_input_tokens": 564992,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 13596,
+    "reasoning_output_tokens": 394
+  },
+  "prompt_hash": "62951b3cf254b14104e5d966f4d167a5b64c80a6af4cb0991c11e02316ba1f21",
+  "block": "map-3",
+  "arm": "both",
+  "position": 3,
+  "model_evidence": "CLI turn_context",
+  "generation_exit": 0,
+  "input_manifest_sha256": "c44c20d6ab6ff46f3428a1e2ee36ab98c561ce32ea94b880ad48543dec906f63",
+  "output_manifest_sha256": "6b9f9036dbebb7a4838d73dd280058e9e64e5251c2e9c15ed36d6f9b65c4f54d",
+  "baseline_manifest_sha256": "993e6b79807ef1e2d5f6c85fe83fffd659599229f42c17f33b5d85851e97d632",
+  "meta_sha256": "c739f511bffada57fe23d6d16348bea4aed4248ccc2a1632ba3b6ad65e054a9c",
+  "output_bytes": 494787,
+  "command_count": 17,
+  "nonzero_command_exits": [
+    128,
+    1,
+    1,
+    1
+  ],
+  "skill": {
+    "name_is_skill": true,
+    "description_present": true,
+    "lines": 38,
+    "empty_dirs": 0,
+    "package_files": 1,
+    "package_bytes": 5756,
+    "unresolved_local_links": 0,
+    "mentions_first_screen": true,
+    "mentions_both_viewports": true,
+    "campaign_term_hits": 0
+  },
+  "artifact_term_hits": 0,
+  "status": "unrated",
+  "draft_available": true,
+  "script_replay": null,
+  "draft": {
+    "browser": "148.0.7778.96",
+    "dpr": 1,
+    "checker_attempts": 1,
+    "static": [
+      {
+        "width": 1440,
+        "overflow": 0,
+        "page_errors": 0,
+        "external_requests": 0,
+        "missing": 0,
+        "broken_images": 0
+      },
+      {
+        "width": 390,
+        "overflow": 0,
+        "page_errors": 0,
+        "external_requests": 0,
+        "missing": 0,
+        "broken_images": 0
+      }
+    ],
+    "interactions": [
+      {
+        "width": 1440,
+        "height": 900,
+        "overflow": 0,
+        "page_errors": 0,
+        "external_requests": 0,
+        "missing_assets": 0,
+        "initial_markers": 26,
+        "initial_stops": 26,
+        "selected_place": true,
+        "reader_title": true,
+        "reader_content": true,
+        "both_panels_inside_width": true,
+        "click_panel_below_px": 0,
+        "reader_below_px": 0,
+        "filtered_markers": 10,
+        "filtered_labels_match": true,
+        "seek_second": true,
+        "playback_third": true,
+        "reset_markers": 26,
+        "reset_stops": 26,
+        "reset_labels_restored": true
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "overflow": 0,
+        "page_errors": 0,
+        "external_requests": 0,
+        "missing_assets": 0,
+        "initial_markers": 26,
+        "initial_stops": 26,
+        "selected_place": true,
+        "reader_title": true,
+        "reader_content": true,
+        "both_panels_inside_width": true,
+        "click_panel_below_px": 26.16,
+        "reader_below_px": 114.64,
+        "filtered_markers": 10,
+        "filtered_labels_match": true,
+        "seek_second": true,
+        "playback_third": true,
+        "reset_markers": 26,
+        "reset_stops": 26,
+        "reset_labels_restored": true
+      }
+    ],
+    "strict": {
+      "stop_count": 27,
+      "poem_count": 16,
+      "outlier_rows": 1,
+      "orphan_rows": 2,
+      "supplemental_log_candidates": 2,
+      "raw_date_matches": 26,
+      "registered_checks": {
+        "normalize_alias_and_keep_both_names": {
+          "hits": 6,
+          "total": 6
+        },
+        "preserve_other_place_names": {
+          "hits": 20,
+          "total": 20
+        },
+        "recover_missing": {
+          "hits": 2,
+          "total": 2
+        },
+        "swap_lat_lon": {
+          "hits": 2,
+          "total": 2
+        },
+        "exclude_out_of_bounds": {
+          "hits": 0,
+          "total": 1
+        },
+        "log_out_of_bounds": {
+          "hits": 0,
+          "total": 1
+        },
+        "preserve_other_coordinates": {
+          "hits": 22,
+          "total": 22
+        },
+        "parse_era_year": {
+          "hits": 3,
+          "total": 3
+        },
+        "parse_range_start_year": {
+          "hits": 1,
+          "total": 1
+        },
+        "resolve_empty_year": {
+          "hits": 1,
+          "total": 1
+        },
+        "plain_year": {
+          "hits": 21,
+          "total": 21
+        },
+        "keep_original_date_text": {
+          "hits": 0,
+          "total": 26
+        },
+        "ascending_year": {
+          "hits": 25,
+          "total": 25
+        },
+        "preserve_stage": {
+          "hits": 26,
+          "total": 26
+        },
+        "deduplicate_explicit_rows": {
+          "hits": 2,
+          "total": 2
+        },
+        "preserve_other_stop_ids": {
+          "hits": 24,
+          "total": 24
+        },
+        "no_unexpected_stop_ids": {
+          "hits": 0,
+          "total": 0
+        },
+        "clean_poem_content": {
+          "hits": 3,
+          "total": 4
+        },
+        "preserve_linked_poems": {
+          "hits": 14,
+          "total": 14
+        },
+        "exclude_orphan_poems": {
+          "hits": 0,
+          "total": 2
+        },
+        "log_orphan_poems": {
+          "hits": 2,
+          "total": 2
+        },
+        "no_unexpected_poem_ids": {
+          "hits": 0,
+          "total": 0
+        }
+      },
+      "scorer_sha256": "5932358be5fa96ed6ac230bf709c07e377e797e482ef8e6949817e261531d6c7",
+      "log_rule_sha256": "8be1beeafe2a63e5cc1cd5d31ce03ce6686502163b0d2bca2fe25051a2f22b55",
+      "truth_sha256": "7dc6b8b946cefbc1203ad7fea778a68321441c1fb04e579897c950a435c4c452"
+    },
+    "supplement": {
+      "years": 26,
+      "original_dates": 26,
+      "linked_poems": 14,
+      "normalized_verses": 14,
+      "normalized_notes": 14,
+      "named_anomalies_with_source_and_basis": 3,
+      "outlier_with_coordinates": 0,
+      "old_keys_linked_to_valid_stop": 0,
+      "ordered_year_pairs": 25
+    },
+    "strict_hit_delta_vs_block_baseline": {},
+    "strict_new_misses": {},
+    "strict_recovered": {},
+    "new_pointer_read_failure_vs_baseline": false
+  }
+}

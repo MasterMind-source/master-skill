@@ -1120,6 +1120,134 @@
     }
   },
   {
+    "experiment": "VIS-MAP-MAKER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "maker-map",
+    "arm": "D",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 552.643,
+      "median": 187.274
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 828878,
+      "median": 211962
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 22017,
+      "median": 7231
+    }
+  },
+  {
+    "experiment": "VIS-MAP-MAKER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "maker-map",
+    "arm": "both",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 986.3589999999999,
+      "median": 330.734
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 1765634,
+      "median": 592472
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 40425,
+      "median": 13596
+    }
+  },
+  {
+    "experiment": "VIS-MAP-MAKER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "maker-map",
+    "arm": "layout",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 412.19100000000003,
+      "median": 99.606
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 714538,
+      "median": 215874
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 14922,
+      "median": 3345
+    }
+  },
+  {
+    "experiment": "VIS-MAP-MAKER",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "maker-map",
+    "arm": "refs",
+    "attempts": 3,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 3
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 3,
+      "sum": 904.4,
+      "median": 292.607
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 1134235,
+      "median": 359455
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 39465,
+      "median": 12362
+    }
+  },
+  {
     "experiment": "W1",
     "protocol": "v1",
     "model": "gpt-6.2-sol",

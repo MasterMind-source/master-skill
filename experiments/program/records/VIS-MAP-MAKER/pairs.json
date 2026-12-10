@@ -1,0 +1,150 @@
+{
+  "blocks": [
+    {
+      "block": "map-1",
+      "baseline_manifest_sha256": "39b57439e53860aafdbb5b72d24c8e3a7a627ac2db31b9478e481d7eb100ba98",
+      "runs": {
+        "both": "61-map-1-0-both-maker",
+        "refs": "61-map-1-1-refs-maker",
+        "layout": "61-map-1-2-layout-maker",
+        "D": "61-map-1-3-D-maker"
+      },
+      "difference_from_D": {
+        "refs": {
+          "seconds": 105.333,
+          "input_tokens": 218185,
+          "output_tokens": 5131,
+          "package_bytes": 126
+        },
+        "layout": {
+          "seconds": -87.668,
+          "input_tokens": 11378,
+          "output_tokens": -3886,
+          "package_bytes": 3669
+        },
+        "both": {
+          "seconds": 63.62,
+          "input_tokens": 183021,
+          "output_tokens": 2788,
+          "package_bytes": 736
+        }
+      },
+      "sessions_with_html": 3,
+      "layout_pair_mean_minus_original_pair_mean": {
+        "seconds": -64.6905,
+        "input_tokens": -11893.0,
+        "output_tokens": -3114.5,
+        "package_bytes": 2139.5
+      },
+      "draft_missing_arms": [
+        "layout"
+      ]
+    },
+    {
+      "block": "map-2",
+      "baseline_manifest_sha256": "c1b46f8d1920d32a815c7402f84f6c2c6671375774bc2755743bf46f7df6f4c1",
+      "runs": {
+        "layout": "61-map-2-0-layout-maker",
+        "both": "61-map-2-1-both-maker",
+        "refs": "61-map-2-2-refs-maker",
+        "D": "61-map-2-3-D-maker"
+      },
+      "difference_from_D": {
+        "refs": {
+          "seconds": 69.008,
+          "input_tokens": -60321,
+          "output_tokens": 3848,
+          "package_bytes": 14834
+        },
+        "layout": {
+          "seconds": -182.654,
+          "input_tokens": -213103,
+          "output_tokens": -8221,
+          "package_bytes": 2702
+        },
+        "both": {
+          "seconds": 138.084,
+          "input_tokens": 373225,
+          "output_tokens": 5426,
+          "package_bytes": -818
+        }
+      },
+      "sessions_with_html": 3,
+      "layout_pair_mean_minus_original_pair_mean": {
+        "seconds": -56.789,
+        "input_tokens": 110221.5,
+        "output_tokens": -3321.5,
+        "package_bytes": -6475.0
+      },
+      "draft_missing_arms": [
+        "layout"
+      ]
+    },
+    {
+      "block": "map-3",
+      "baseline_manifest_sha256": "993e6b79807ef1e2d5f6c85fe83fffd659599229f42c17f33b5d85851e97d632",
+      "runs": {
+        "layout": "61-map-3-0-layout-maker",
+        "D": "61-map-3-1-D-maker",
+        "both": "61-map-3-2-both-maker",
+        "refs": "61-map-3-3-refs-maker"
+      },
+      "difference_from_D": {
+        "refs": {
+          "seconds": 177.416,
+          "input_tokens": 147493,
+          "output_tokens": 8469,
+          "package_bytes": -2565
+        },
+        "layout": {
+          "seconds": 129.87,
+          "input_tokens": 87385,
+          "output_tokens": 5012,
+          "package_bytes": -2410
+        },
+        "both": {
+          "seconds": 232.012,
+          "input_tokens": 380510,
+          "output_tokens": 10194,
+          "package_bytes": -1762
+        }
+      },
+      "sessions_with_html": 3,
+      "layout_pair_mean_minus_original_pair_mean": {
+        "seconds": 92.233,
+        "input_tokens": 160201.0,
+        "output_tokens": 3368.5,
+        "package_bytes": -803.5
+      },
+      "draft_missing_arms": [
+        "D"
+      ]
+    }
+  ],
+  "summary": {
+    "seconds": {
+      "n": 3,
+      "median": -56.789,
+      "min": -64.6905,
+      "max": 92.233
+    },
+    "input_tokens": {
+      "n": 3,
+      "median": 110221.5,
+      "min": -11893.0,
+      "max": 160201.0
+    },
+    "output_tokens": {
+      "n": 3,
+      "median": -3114.5,
+      "min": -3321.5,
+      "max": 3368.5
+    },
+    "package_bytes": {
+      "n": 3,
+      "median": -803.5,
+      "min": -6475.0,
+      "max": 2139.5
+    }
+  }
+}

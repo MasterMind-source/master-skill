@@ -1,0 +1,18 @@
+{
+  "experiment": "VIS-MAP-MAKER",
+  "run_id": "61-map-2-3-D-maker",
+  "stage": "maker-map",
+  "sample": "original",
+  "block": "map-2",
+  "arm": "D",
+  "protocol": "v1",
+  "model": "gpt-6.2-sol",
+  "seconds": 266.647,
+  "input_tokens": 412420,
+  "output_tokens": 11384,
+  "status": "unrated",
+  "reason": "制作样稿仅核对客观指标，未评视觉质量。",
+  "evidence": {
+    "audit.json": "b619a80e64c53190b9be6aa1cfa1207f91e54886e7aea0a38fc62bac9bf953ea"
+  }
+}

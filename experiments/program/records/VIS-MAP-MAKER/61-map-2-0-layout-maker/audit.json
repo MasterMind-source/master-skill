@@ -1,0 +1,46 @@
+{
+  "id": "61-map-2-0-layout-maker",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T14:49:04.485895+00:00",
+  "end": "2026-12-10T14:50:28.479333+00:00",
+  "seconds": 83.993,
+  "usage": {
+    "input_tokens": 199317,
+    "cached_input_tokens": 174080,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 3163,
+    "reasoning_output_tokens": 137
+  },
+  "prompt_hash": "62951b3cf254b14104e5d966f4d167a5b64c80a6af4cb0991c11e02316ba1f21",
+  "block": "map-2",
+  "arm": "layout",
+  "position": 1,
+  "model_evidence": "CLI turn_context",
+  "generation_exit": 0,
+  "input_manifest_sha256": "38b9baf1d7801ff294fb775cae62918baeeee4077490f9831d02cbd753713c22",
+  "output_manifest_sha256": "9ece49e6b8abaff80264b0292ba38eb050829cb277c0447e656cc12aa7db9d37",
+  "baseline_manifest_sha256": "c1b46f8d1920d32a815c7402f84f6c2c6671375774bc2755743bf46f7df6f4c1",
+  "meta_sha256": "c739f511bffada57fe23d6d16348bea4aed4248ccc2a1632ba3b6ad65e054a9c",
+  "output_bytes": 7663,
+  "command_count": 7,
+  "nonzero_command_exits": [
+    128
+  ],
+  "skill": {
+    "name_is_skill": true,
+    "description_present": true,
+    "lines": 41,
+    "empty_dirs": 0,
+    "package_files": 1,
+    "package_bytes": 7663,
+    "unresolved_local_links": 0,
+    "mentions_first_screen": true,
+    "mentions_both_viewports": true,
+    "campaign_term_hits": 0
+  },
+  "artifact_term_hits": 0,
+  "status": "unrated",
+  "draft_available": false,
+  "script_replay": null,
+  "draft": null
+}
