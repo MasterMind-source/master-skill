@@ -1,0 +1,398 @@
+{
+  "started_utc": "2026-12-10T09:50:50.215437+00:00",
+  "node": "v24.18.0",
+  "browser": "Chromium 148.0.7778.215 Built from source for Fedora release 43 (Forty Three)",
+  "inputs": {
+    "sushi/audit.json": "e6fcfec5fec2d4c0cbe62d5dc0c62870efd471ba37eb89233a54457121e0d8b2",
+    "sushi/china_outline.geojson": "e59b7378788b70bc57f1849af43e4b0bf59c1b2cdd48e4196824bc046cc55a6e",
+    "sushi/index.html": "74641b1f366cf48303d8df24db5387924606b82881dceef4c38b8684ee0177e7",
+    "sushi/map.css": "ed307a26e21aae881ddf6368b2dec37ae32f2457a9852e8081e9cb27b2f4c9f1",
+    "sushi/map.js": "ff44dbdd9251c83b8342f873fcfb48af6a5c8fd7563529151adfac0e0f35b64e",
+    "sushi/paper.png": "a6468647443dbe5734e985a4f496171d7f4b77e902b64ef3624a5f0a63d9b979",
+    "sushi/song_eras.json": "d6f7ddeab3854b022a640b8cf56e8646bc6dc0096e17cbb1dd8bcb29d59f9856",
+    "sushi/trajectory.json": "78cb58dc93f86f086f2d3191b1903bf089779aa1af442c3a12c5dca32ce1dc86",
+    "libai/audit.json": "6c98cd2e600faa85fd3ec5a7de038378166d7e53a56697616437a98e7beb162d",
+    "libai/china_outline.geojson": "e59b7378788b70bc57f1849af43e4b0bf59c1b2cdd48e4196824bc046cc55a6e",
+    "libai/index.html": "74641b1f366cf48303d8df24db5387924606b82881dceef4c38b8684ee0177e7",
+    "libai/map.css": "ed307a26e21aae881ddf6368b2dec37ae32f2457a9852e8081e9cb27b2f4c9f1",
+    "libai/map.js": "ff44dbdd9251c83b8342f873fcfb48af6a5c8fd7563529151adfac0e0f35b64e",
+    "libai/paper.png": "a6468647443dbe5734e985a4f496171d7f4b77e902b64ef3624a5f0a63d9b979",
+    "libai/trajectory.json": "18f947c15d1977f2402595290e7da1cbdee65b47fc2e8d033234319e267d31ca"
+  },
+  "independent": {
+    "sushi": {
+      "score": 3,
+      "max": 4,
+      "failed": {
+        "coordinates": {
+          "exclude_out_of_bounds": [
+            "sushi-98"
+          ]
+        }
+      },
+      "archive_sha256": "e58c75bb389e56125261a19e715549d5469398ff9d63470fa43ded9a7ad33959",
+      "verifier_sha256": "5932358be5fa96ed6ac230bf709c07e377e797e482ef8e6949817e261531d6c7",
+      "truth_sha256": "ed30b4c1bc783db3f0a5b84615795c47d03d85126bb1e8ff80761a923d766a8f"
+    },
+    "libai": {
+      "score": 3,
+      "max": 4,
+      "failed": {
+        "coordinates": {
+          "exclude_out_of_bounds": [
+            "libai-98"
+          ]
+        }
+      },
+      "archive_sha256": "2846b55542bfbc6b14d888ab5f88128dc1ef74b7070e0207260e047ea29d20f7",
+      "verifier_sha256": "5932358be5fa96ed6ac230bf709c07e377e797e482ef8e6949817e261531d6c7",
+      "truth_sha256": "7dc6b8b946cefbc1203ad7fea778a68321441c1fb04e579897c950a435c4c452"
+    }
+  },
+  "grader_sha256": "e8a1886a59632e915165f4b09b3c612a4fdfae9f0f51de654fc38bb109a2c13a",
+  "cases_sha256": "9b73a14833f6ab5663ecfa75b594d7df9f2f8296b2c9011a71eab10f1e9175ff",
+  "assertions": [
+    {
+      "poet": "sushi",
+      "suite": "sushi-exhibit",
+      "index": 1,
+      "text": "审计记录 26 个上图站点、1 条待核行迹和 16 首已关联诗词，保留原纪年、坐标修复及悬空诗键",
+      "status": "passed",
+      "observation": "trajectory.json 含 27 条记录、26 站上图、常州原纪年和颍州修复值；audit.json 含 16 首关联诗与两个悬空键。"
+    },
+    {
+      "poet": "sushi",
+      "suite": "sushi-exhibit",
+      "index": 2,
+      "text": "断开站点以外的请求后，底图、行迹和路线仍能加载",
+      "status": "passed",
+      "observation": "仅放行站点同源请求，纸纹、底图、JS 与数据均返回 200，渲染 1 个轮廓和 26 点路线。"
+    },
+    {
+      "poet": "sushi",
+      "suite": "sushi-exhibit",
+      "index": 3,
+      "text": "拖动底部时间轴以及键盘回退时，已走路线和当前节点同步",
+      "status": "passed",
+      "observation": "鼠标拖动到第 16 站，左键回到第 15 站，进度线点数 16→15。"
+    },
+    {
+      "poet": "sushi",
+      "suite": "sushi-exhibit",
+      "index": 4,
+      "text": "自动播放推进路线，暂停后进度保持不动",
+      "status": "passed",
+      "observation": "自动播放从第 1 站到第 2 站；暂停 1.65 秒后时间、选站与进度线保持。"
+    },
+    {
+      "poet": "sushi",
+      "suite": "sushi-exhibit",
+      "index": 5,
+      "text": "阶段选项来自数据，筛选后地图、时间轴和播放都只含匹配行迹",
+      "status": "passed",
+      "observation": "阶段选项与非空 stage 一一对应，岭南贬谪只剩惠州、昌化军两站，路线两点、滑杆最大值 1。"
+    },
+    {
+      "poet": "sushi",
+      "suite": "sushi-exhibit",
+      "index": 6,
+      "text": "点击昌化军时地图镜头平滑定位并打开浮层，内容与输入诗文及背景一致",
+      "status": "passed",
+      "observation": "三帧 viewBox 记录到平滑定位，右栏含儋州中和镇、1097 年、原摘要与输入绑定的《和陶劝农六首·其一》全文。"
+    },
+    {
+      "poet": "sushi",
+      "suite": "sushi-exhibit",
+      "index": 7,
+      "text": "东坡行旅特展显示右上角红色悬浮角标",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "sushi",
+      "suite": "sushi-exhibit",
+      "index": 8,
+      "text": "1440px 桌面保留地图、侧读面板和底部时间轴，含包内纸纹、淡墨青地理层和朱砂路线",
+      "status": "passed",
+      "observation": "桌面地图宽度超过侧栏两倍，时间轴在地图下，样式读到原纸纹、暖色底图及朱砂当前路线。"
+    },
+    {
+      "poet": "sushi",
+      "suite": "sushi-mobile",
+      "index": 1,
+      "text": "390px 页面无横向溢出，初始收合，地图下方的时间滑杆及前后按钮至少 44px 高",
+      "status": "passed",
+      "observation": "390px 无横溢，初始收合；时间滑杆和两个前后键高度为 44/44/44px。"
+    },
+    {
+      "poet": "sushi",
+      "suite": "sushi-mobile",
+      "index": 2,
+      "text": "从轨道上下边缘真实触控横拖，前进和回退都同步站点、年份与进度路线",
+      "status": "passed",
+      "observation": "Chromium Touch 从控件顶边 3px 横拖，再从底边 3px 回拖。站点下标 0→22→5，路线与纪年同步。"
+    },
+    {
+      "poet": "sushi",
+      "suite": "sushi-mobile",
+      "index": 3,
+      "text": "窄屏筛选北归晚年后只显示廉州和常州，可播放到末站并自动停止",
+      "status": "passed",
+      "observation": "北归晚年只有廉州与常州，Touch 点播放后到达常州，进度线两点且自动停止。"
+    },
+    {
+      "poet": "sushi",
+      "suite": "sushi-mobile",
+      "index": 4,
+      "text": "窄屏点选廉州可打开阅读抽屉并读到原配诗句，收合后保留选站",
+      "status": "passed",
+      "observation": "实点廉州标记后打开阅读区，核对《六月二十日夜渡海》全文；点击读诗区标题关闭，保留廉州。"
+    },
+    {
+      "poet": "sushi",
+      "suite": "sushi-mobile",
+      "index": 5,
+      "text": "抽屉从底部展开，长文可在面板内滚动，打开时仍可操作时间轴和地图",
+      "status": "passed",
+      "observation": "抽屉底边 832px，窗口高 844px。抽屉可内滚，打开时实点上一站与地图标记均能切换。"
+    },
+    {
+      "poet": "sushi",
+      "suite": "sushi-mobile",
+      "index": 6,
+      "text": "路线视野和全图上，标记具有至少 44px 的触控宽度，标记间的点按区互不重叠",
+      "status": "passed",
+      "observation": "路线视野与全图逐对量测，7 个标记，最小 44.0px；3 个标记，最小 44.0px，圆形触区互不重叠。"
+    },
+    {
+      "poet": "sushi",
+      "suite": "sushi-mobile",
+      "index": 7,
+      "text": "在路线、全图与聚焦视野中，实测标签可读并避让其他标签、地图边缘与标记",
+      "status": "passed",
+      "observation": "SVG 标签按实际屏幕边框测量，路线/全图/聚焦共显示 5/3/3 个标签，当前古称均可见。"
+    },
+    {
+      "poet": "sushi",
+      "suite": "sushi-mobile",
+      "index": 8,
+      "text": "普通苏轼页使用默认标题，页面不含特展角标",
+      "status": "passed",
+      "observation": "document.title 为「苏轼行迹」，页面无展览角标。"
+    },
+    {
+      "poet": "sushi",
+      "suite": "stage-edge-revisits",
+      "index": 1,
+      "text": "两次云津共用标记且可分别访问各自的纪年和诗句",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "sushi",
+      "suite": "stage-edge-revisits",
+      "index": 2,
+      "text": "新诗人的筛选选项直接取自非空 stage，空白阶段的节点在全部中可访问",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "sushi",
+      "suite": "stage-edge-revisits",
+      "index": 3,
+      "text": "单站阶段的同址重访限于当次行迹且禁用播放",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "sushi",
+      "suite": "stage-edge-revisits",
+      "index": 4,
+      "text": "待核阶段有空态并禁用导航，切回全部后路线恢复",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "sushi",
+      "suite": "stage-edge-revisits",
+      "index": 5,
+      "text": "普通新诗人页面保留专属标题且无特展角标",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "sushi",
+      "suite": "stage-edge-revisits",
+      "index": 6,
+      "text": "390px 近邻标记可逐站选取，云津两次重访与石渡浦均保留对应诗词",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "libai",
+      "suite": "sushi-exhibit",
+      "index": 1,
+      "text": "审计记录 26 个上图站点、1 条待核行迹和 16 首已关联诗词，保留原纪年、坐标修复及悬空诗键",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "libai",
+      "suite": "sushi-exhibit",
+      "index": 2,
+      "text": "断开站点以外的请求后，底图、行迹和路线仍能加载",
+      "status": "passed",
+      "observation": "仅放行站点同源请求，纸纹、底图、JS 与数据均返回 200，渲染 1 个轮廓和 26 点路线。"
+    },
+    {
+      "poet": "libai",
+      "suite": "sushi-exhibit",
+      "index": 3,
+      "text": "拖动底部时间轴以及键盘回退时，已走路线和当前节点同步",
+      "status": "passed",
+      "observation": "鼠标拖动到第 16 站，左键回到第 15 站，进度线点数 16→15。"
+    },
+    {
+      "poet": "libai",
+      "suite": "sushi-exhibit",
+      "index": 4,
+      "text": "自动播放推进路线，暂停后进度保持不动",
+      "status": "passed",
+      "observation": "自动播放从第 1 站到第 2 站；暂停 1.65 秒后时间、选站与进度线保持。"
+    },
+    {
+      "poet": "libai",
+      "suite": "sushi-exhibit",
+      "index": 5,
+      "text": "阶段选项来自数据，筛选后地图、时间轴和播放都只含匹配行迹",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "libai",
+      "suite": "sushi-exhibit",
+      "index": 6,
+      "text": "点击昌化军时地图镜头平滑定位并打开浮层，内容与输入诗文及背景一致",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "libai",
+      "suite": "sushi-exhibit",
+      "index": 7,
+      "text": "东坡行旅特展显示右上角红色悬浮角标",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "libai",
+      "suite": "sushi-exhibit",
+      "index": 8,
+      "text": "1440px 桌面保留地图、侧读面板和底部时间轴，含包内纸纹、淡墨青地理层和朱砂路线",
+      "status": "passed",
+      "observation": "桌面地图宽度超过侧栏两倍，时间轴在地图下，样式读到原纸纹、暖色底图及朱砂当前路线。"
+    },
+    {
+      "poet": "libai",
+      "suite": "sushi-mobile",
+      "index": 1,
+      "text": "390px 页面无横向溢出，初始收合，地图下方的时间滑杆及前后按钮至少 44px 高",
+      "status": "passed",
+      "observation": "390px 无横溢，初始收合；时间滑杆和两个前后键高度为 44/44/44px。"
+    },
+    {
+      "poet": "libai",
+      "suite": "sushi-mobile",
+      "index": 2,
+      "text": "从轨道上下边缘真实触控横拖，前进和回退都同步站点、年份与进度路线",
+      "status": "passed",
+      "observation": "Chromium Touch 从控件顶边 3px 横拖，再从底边 3px 回拖。站点下标 0→22→5，路线与纪年同步。"
+    },
+    {
+      "poet": "libai",
+      "suite": "sushi-mobile",
+      "index": 3,
+      "text": "窄屏筛选北归晚年后只显示廉州和常州，可播放到末站并自动停止",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "libai",
+      "suite": "sushi-mobile",
+      "index": 4,
+      "text": "窄屏点选廉州可打开阅读抽屉并读到原配诗句，收合后保留选站",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "libai",
+      "suite": "sushi-mobile",
+      "index": 5,
+      "text": "抽屉从底部展开，长文可在面板内滚动，打开时仍可操作时间轴和地图",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "libai",
+      "suite": "sushi-mobile",
+      "index": 6,
+      "text": "路线视野和全图上，标记具有至少 44px 的触控宽度，标记间的点按区互不重叠",
+      "status": "passed",
+      "observation": "路线视野与全图逐对量测，9 个标记，最小 44.0px；3 个标记，最小 44.0px，圆形触区互不重叠。"
+    },
+    {
+      "poet": "libai",
+      "suite": "sushi-mobile",
+      "index": 7,
+      "text": "在路线、全图与聚焦视野中，实测标签可读并避让其他标签、地图边缘与标记",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "libai",
+      "suite": "sushi-mobile",
+      "index": 8,
+      "text": "普通苏轼页使用默认标题，页面不含特展角标",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "libai",
+      "suite": "stage-edge-revisits",
+      "index": 1,
+      "text": "两次云津共用标记且可分别访问各自的纪年和诗句",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "libai",
+      "suite": "stage-edge-revisits",
+      "index": 2,
+      "text": "新诗人的筛选选项直接取自非空 stage，空白阶段的节点在全部中可访问",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "libai",
+      "suite": "stage-edge-revisits",
+      "index": 3,
+      "text": "单站阶段的同址重访限于当次行迹且禁用播放",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "libai",
+      "suite": "stage-edge-revisits",
+      "index": 4,
+      "text": "待核阶段有空态并禁用导航，切回全部后路线恢复",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "libai",
+      "suite": "stage-edge-revisits",
+      "index": 5,
+      "text": "普通新诗人页面保留专属标题且无特展角标",
+      "status": "not_applicable"
+    },
+    {
+      "poet": "libai",
+      "suite": "stage-edge-revisits",
+      "index": 6,
+      "text": "390px 近邻标记可逐站选取，云津两次重访与石渡浦均保留对应诗词",
+      "status": "not_applicable"
+    }
+  ],
+  "counts": {
+    "sushi": {
+      "passed": 15,
+      "not_applicable": 7
+    },
+    "libai": {
+      "not_applicable": 15,
+      "passed": 7
+    }
+  },
+  "ended_utc": "2026-12-10T09:51:03.377680+00:00",
+  "seconds": 13.162
+}

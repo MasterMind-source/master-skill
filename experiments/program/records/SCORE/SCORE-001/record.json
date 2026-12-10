@@ -1,0 +1,20 @@
+{
+  "experiment": "SCORE",
+  "run_id": "SCORE-001",
+  "stage": "retrospective-replay",
+  "sample": "19 frozen poet-map outputs",
+  "arm": "semantic-log-check",
+  "model": "none",
+  "protocol": "score-v2",
+  "block": "archive-20261210",
+  "status": "passed",
+  "seconds": 0.353,
+  "input_tokens": null,
+  "output_tokens": null,
+  "evidence": {
+    "execution.json": "e80737f8ec9fa57bae3fd3bcb754c0fa43c7806017b84dc91f465266f2d6f4d3",
+    "pairs.json": "88631433bd635e51703d1901172708407ee167a641d6738cea81c36f755997bf",
+    "report.md": "ec520c0e00f25d03a9a7c43a94a89d33f8a8e4b91be4fc0bbca3ef9375db9b97",
+    "rescore.py": "8be1beeafe2a63e5cc1cd5d31ce03ce6686502163b0d2bca2fe25051a2f22b55"
+  }
+}

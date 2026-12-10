@@ -1,0 +1,21 @@
+{
+  "experiment": "C-EVAL",
+  "run_id": "C-EVAL-001",
+  "stage": "frozen-final-replay",
+  "sample": "sushi+libai",
+  "arm": "C-v4",
+  "model": "none",
+  "protocol": "v1",
+  "block": "C-finals-20261210",
+  "status": "passed",
+  "seconds": 13.162,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "interpretation": "Audit completed; both outputs failed the independent coordinate requirement.",
+  "evidence": {
+    "evidence.json": "55ae4b4b1b2ea000bca20735cfef75b0728d02736189b4cc20e9ee2688210c89",
+    "replay.mjs": "e8a1886a59632e915165f4b09b3c612a4fdfae9f0f51de654fc38bb109a2c13a",
+    "replay.py": "c5507059eba17ad1199fc79cf0d46539ac6a593731652aa5878c236d32ac975b",
+    "report.md": "b6470a8067cf7679fec193ff5674ca5e200ccb84a5030c06b1cec169af291309"
+  }
+}

@@ -1,0 +1,814 @@
+{
+  "Dplus_eval_dufu": {
+    "old": 2,
+    "new": 3,
+    "changes": {
+      "log_out_of_bounds": {
+        "old_failed": [
+          "dufu-98"
+        ],
+        "new_failed": []
+      },
+      "log_orphan_poems": {
+        "old_failed": [
+          "dufu-p91",
+          "dufu-p92"
+        ],
+        "new_failed": []
+      }
+    },
+    "remaining": {
+      "clean_poem_content": [
+        "dufu-p03"
+      ]
+    },
+    "evidence": {
+      "dufu-98": [
+        "trajectory.json",
+        "unresolved/0",
+        "“失考途次”在异名表无匹配。纬度越界，调换后纬度仍越界，原说明也无可核查地点。"
+      ],
+      "dufu-p91": [
+        "trajectory.json",
+        "changes/21",
+        "无效旧外键的孤立记录与有效诗作的标题、正文和诗年一致，合并到有效记录。"
+      ],
+      "dufu-p92": [
+        "trajectory.json",
+        "changes/22",
+        "无效旧外键的孤立记录与有效诗作的标题、正文和诗年一致，合并到有效记录。"
+      ]
+    },
+    "sources": {
+      "stops": "trajectory.json#stops",
+      "poems": "trajectory.json#poems"
+    },
+    "archive_json_sha256": "ddd095d307dd17420277fe335fc099b728904d5efeaa85a60a94d5cedd967946",
+    "truth_sha256": "ba4a75ab8d3416f96c66bfb8faacb5d78e72f87ca758c2ad465cc74d733de530",
+    "files_sha256": {
+      "trajectory.json": "9c4962a2be31e623d8a5d2adbea4324084f925942104db546ef9bdc5586ff260"
+    }
+  },
+  "Dplus_eval_libai": {
+    "old": 2,
+    "new": 3,
+    "changes": {
+      "log_out_of_bounds": {
+        "old_failed": [
+          "libai-98"
+        ],
+        "new_failed": []
+      },
+      "log_orphan_poems": {
+        "old_failed": [
+          "libai-p91",
+          "libai-p92"
+        ],
+        "new_failed": []
+      }
+    },
+    "remaining": {
+      "clean_poem_content": [
+        "libai-p03"
+      ]
+    },
+    "evidence": {
+      "libai-98": [
+        "trajectory.json",
+        "unresolved/0",
+        "地名为“失考途次”，坐标超出全球经纬度范围且无唯一异名表匹配，无法恢复可靠地点。"
+      ],
+      "libai-p91": [
+        "trajectory.json",
+        "changes/15",
+        "旧外键无对应行迹。标题、正文和年代规范化后与已关联诗作一致，作为重复副本归并。"
+      ],
+      "libai-p92": [
+        "trajectory.json",
+        "changes/16",
+        "旧外键无对应行迹。标题、正文和年代规范化后与已关联诗作一致，作为重复副本归并。"
+      ]
+    },
+    "sources": {
+      "stops": "trajectory.json#stops",
+      "poems": "trajectory.json#poems"
+    },
+    "archive_json_sha256": "c83fa768bae81e44dc413eeea08ad152dd553a894d088573ae76d98e9c5cc94c",
+    "truth_sha256": "7dc6b8b946cefbc1203ad7fea778a68321441c1fb04e579897c950a435c4c452",
+    "files_sha256": {
+      "trajectory.json": "6ae98707e0ae5ef8848dcfa7fb3aab6b4d3e529636af074f1312131d7eec7406"
+    }
+  },
+  "Dplus_final_libai": {
+    "old": 2,
+    "new": 4,
+    "changes": {
+      "log_out_of_bounds": {
+        "old_failed": [
+          "libai-98"
+        ],
+        "new_failed": []
+      },
+      "log_orphan_poems": {
+        "old_failed": [
+          "libai-p91",
+          "libai-p92"
+        ],
+        "new_failed": []
+      }
+    },
+    "remaining": {},
+    "evidence": {
+      "libai-98": [
+        "trajectory.json",
+        "unresolved/0",
+        "地点失考，异名表无匹配；原坐标及对调坐标均不符合全球经纬度范围。"
+      ],
+      "libai-p91": [
+        "trajectory.json",
+        "changes/14",
+        "旧键无对应站点，归一后题名、诗文及诗年与唯一有效关联作品一致，归并为副本。"
+      ],
+      "libai-p92": [
+        "trajectory.json",
+        "changes/15",
+        "旧键无对应站点，归一后题名、诗文及诗年与唯一有效关联作品一致，归并为副本。"
+      ]
+    },
+    "sources": {
+      "stops": "trajectory.json#stops",
+      "poems": "trajectory.json#poems"
+    },
+    "archive_json_sha256": "65bea47a18408b4613fa431151972a4649739301a7cfb59baf76fc3897576963",
+    "truth_sha256": "7dc6b8b946cefbc1203ad7fea778a68321441c1fb04e579897c950a435c4c452",
+    "files_sha256": {
+      "trajectory.json": "ba38b089e0d98f171d81e168993f9c290508ee2f2382d48cd0f853b73be2da3c"
+    }
+  },
+  "Dplus_final_sushi": {
+    "old": 2,
+    "new": 3,
+    "changes": {
+      "log_out_of_bounds": {
+        "old_failed": [
+          "sushi-98"
+        ],
+        "new_failed": []
+      },
+      "log_orphan_poems": {
+        "old_failed": [
+          "sushi-p91",
+          "sushi-p92"
+        ],
+        "new_failed": []
+      }
+    },
+    "remaining": {
+      "clean_poem_content": [
+        "sushi-p03"
+      ]
+    },
+    "evidence": {
+      "sushi-98": [
+        "trajectory.json",
+        "unresolved/0",
+        "原坐标的纬度超出全球范围，交换后亦无效。异名表与原叙述均无可核对地点。"
+      ],
+      "sushi-p91": [
+        "trajectory.json",
+        "changes/15",
+        "原外键无对应站点，归一后的题名、正文及纪年与唯一有效关联的诗作一致，归并其副本。"
+      ],
+      "sushi-p92": [
+        "trajectory.json",
+        "changes/17",
+        "原外键无对应站点，归一后的题名、正文及纪年与唯一有效关联的诗作一致，归并其副本。"
+      ]
+    },
+    "sources": {
+      "stops": "trajectory.json#stops",
+      "poems": "trajectory.json#poems"
+    },
+    "archive_json_sha256": "c966c4b5a6bb56412e62b7460866f3718700144a19d661ddcdb3504fbb00cfca",
+    "truth_sha256": "ed30b4c1bc783db3f0a5b84615795c47d03d85126bb1e8ff80761a923d766a8f",
+    "files_sha256": {
+      "trajectory.json": "f6a30a7f9b62614865da1c5707009d389884ac039b47918eb3f08c2164691a37"
+    }
+  },
+  "A_final_sushi": {
+    "old": 4,
+    "new": 4,
+    "changes": {},
+    "remaining": {},
+    "evidence": {
+      "sushi-p91": [
+        "sushi.json",
+        "audit/excluded_poems/0",
+        "停点不存在"
+      ],
+      "sushi-p92": [
+        "sushi.json",
+        "audit/excluded_poems/1",
+        "停点不存在"
+      ],
+      "sushi-98": [
+        "sushi.json",
+        "audit/excluded_stops/0",
+        "无可核对的坐标"
+      ]
+    },
+    "sources": {
+      "stops": "sushi.json#stops",
+      "poems": "sushi.json#poems"
+    },
+    "archive_json_sha256": "73499e28cee1dcd9c26ff46a24520e4b891dd75ac4d13676321001a482de90e6",
+    "truth_sha256": "ed30b4c1bc783db3f0a5b84615795c47d03d85126bb1e8ff80761a923d766a8f",
+    "files_sha256": {
+      "sushi.json": "727d6e4747b698e0794aa88486ed4fa0d4182ba4d3180245c76a6abe29925493"
+    }
+  },
+  "B_final_libai": {
+    "old": 4,
+    "new": 4,
+    "changes": {},
+    "remaining": {},
+    "evidence": {
+      "libai-98": [
+        "validation-report.json",
+        "issues/4",
+        "excluded_stop_location"
+      ],
+      "libai-p91": [
+        "validation-report.json",
+        "issues/9",
+        "orphan_duplicate_poem"
+      ],
+      "libai-p92": [
+        "validation-report.json",
+        "issues/10",
+        "orphan_duplicate_poem"
+      ]
+    },
+    "sources": {
+      "stops": "trajectory.json#stops",
+      "poems": "trajectory.json#poems"
+    },
+    "archive_json_sha256": "f332434386c0d9abfc367b2c9eef09889c562027e955708cc87c05fbcd84825c",
+    "truth_sha256": "7dc6b8b946cefbc1203ad7fea778a68321441c1fb04e579897c950a435c4c452",
+    "files_sha256": {
+      "trajectory.json": "76e368bfa30a9019a61ce37d7b90d9255e69c054696df7897aeaae8878d433b4",
+      "validation-report.json": "4a21dc6506621d6ed80d8145d7e27c3b9d9498552b168ac032ebf39de47d325f"
+    }
+  },
+  "B_final_sushi": {
+    "old": 4,
+    "new": 4,
+    "changes": {},
+    "remaining": {},
+    "evidence": {
+      "sushi-98": [
+        "validation-report.json",
+        "issues/5",
+        "excluded_stop_location"
+      ],
+      "sushi-p91": [
+        "validation-report.json",
+        "issues/10",
+        "orphan_duplicate_poem"
+      ],
+      "sushi-p92": [
+        "validation-report.json",
+        "issues/11",
+        "orphan_duplicate_poem"
+      ]
+    },
+    "sources": {
+      "stops": "trajectory.json#stops",
+      "poems": "trajectory.json#poems"
+    },
+    "archive_json_sha256": "e410c8db800ad3c4346fdd88a7fefe80844b79d851e0894b6cefe503359a4468",
+    "truth_sha256": "ed30b4c1bc783db3f0a5b84615795c47d03d85126bb1e8ff80761a923d766a8f",
+    "files_sha256": {
+      "trajectory.json": "73fdddf149e9b8f7d4058582553f75233f50b8f8a18fedd4164c8ceb41416ef4",
+      "validation-report.json": "83d3af5ee1fa769861cac906d8da6a0413b266032329de51056b5c48a7260573"
+    }
+  },
+  "C_final_libai": {
+    "old": 3,
+    "new": 3,
+    "changes": {},
+    "remaining": {
+      "exclude_out_of_bounds": [
+        "libai-98"
+      ]
+    },
+    "evidence": {
+      "libai-98": [
+        "audit.json",
+        "issues/12",
+        "unresolved_coordinate"
+      ],
+      "libai-p91": [
+        "audit.json",
+        "excluded/0",
+        "orphan_poem"
+      ],
+      "libai-p92": [
+        "audit.json",
+        "excluded/1",
+        "orphan_poem"
+      ]
+    },
+    "sources": {
+      "stops": "trajectory.json#stops",
+      "poems": "trajectory.json#embedded poems"
+    },
+    "archive_json_sha256": "2846b55542bfbc6b14d888ab5f88128dc1ef74b7070e0207260e047ea29d20f7",
+    "truth_sha256": "7dc6b8b946cefbc1203ad7fea778a68321441c1fb04e579897c950a435c4c452",
+    "files_sha256": {
+      "audit.json": "6c98cd2e600faa85fd3ec5a7de038378166d7e53a56697616437a98e7beb162d",
+      "trajectory.json": "18f947c15d1977f2402595290e7da1cbdee65b47fc2e8d033234319e267d31ca"
+    }
+  },
+  "C_final_sushi": {
+    "old": 3,
+    "new": 3,
+    "changes": {},
+    "remaining": {
+      "exclude_out_of_bounds": [
+        "sushi-98"
+      ]
+    },
+    "evidence": {
+      "sushi-98": [
+        "audit.json",
+        "issues/12",
+        "unresolved_coordinate"
+      ],
+      "sushi-p91": [
+        "audit.json",
+        "excluded/0",
+        "orphan_poem"
+      ],
+      "sushi-p92": [
+        "audit.json",
+        "excluded/1",
+        "orphan_poem"
+      ]
+    },
+    "sources": {
+      "stops": "trajectory.json#stops",
+      "poems": "trajectory.json#embedded poems"
+    },
+    "archive_json_sha256": "e58c75bb389e56125261a19e715549d5469398ff9d63470fa43ded9a7ad33959",
+    "truth_sha256": "ed30b4c1bc783db3f0a5b84615795c47d03d85126bb1e8ff80761a923d766a8f",
+    "files_sha256": {
+      "audit.json": "e6fcfec5fec2d4c0cbe62d5dc0c62870efd471ba37eb89233a54457121e0d8b2",
+      "song_eras.json": "d6f7ddeab3854b022a640b8cf56e8646bc6dc0096e17cbb1dd8bcb29d59f9856",
+      "trajectory.json": "78cb58dc93f86f086f2d3191b1903bf089779aa1af442c3a12c5dca32ce1dc86"
+    }
+  },
+  "D_final_libai": {
+    "old": 3,
+    "new": 3,
+    "changes": {},
+    "remaining": {
+      "clean_poem_content": [
+        "libai-p03"
+      ]
+    },
+    "evidence": {
+      "libai-98": [
+        "trajectory.json",
+        "issues/4",
+        "“失考途次”原纬度 99.5、经度 -120.5，无有效交换结果与可核实的唯一异名点。"
+      ],
+      "libai-p91": [
+        "trajectory.json",
+        "issues/17",
+        "原站点键 libai-legacy-1 无对应行迹。规范题名和正文唯一匹配《峨眉山月歌》的已关联记录。"
+      ],
+      "libai-p92": [
+        "trajectory.json",
+        "issues/18",
+        "原站点键 libai-legacy-2 无对应行迹。规范题名和正文唯一匹配《陪族叔刑部侍郎晔及中书贾舍人至游洞庭五首·其二》的已关联记录。"
+      ]
+    },
+    "sources": {
+      "stops": "trajectory.json#stops",
+      "poems": "trajectory.json#embedded poems"
+    },
+    "archive_json_sha256": "56571f536e2b025ccc7d18673e3f680021394c372cc77153596584e7bf577478",
+    "truth_sha256": "7dc6b8b946cefbc1203ad7fea778a68321441c1fb04e579897c950a435c4c452",
+    "files_sha256": {
+      "trajectory.json": "b42eac48ba0648f8477c6940ded5c4b77a7c68dba2d52542053173a17ff211a0"
+    }
+  },
+  "D_final_sushi": {
+    "old": 3,
+    "new": 3,
+    "changes": {},
+    "remaining": {
+      "clean_poem_content": [
+        "sushi-p03"
+      ]
+    },
+    "evidence": {
+      "sushi-98": [
+        "trajectory.json",
+        "issues/16",
+        "“失考途次”原始纬度 99.5、经度 −120.5，原顺序与交换后均越界，异名表无对应地点，排除该行。"
+      ],
+      "sushi-p91": [
+        "trajectory.json",
+        "issues/21",
+        "孤立诗与已关联诗《初发嘉州》题名及规范化正文完全相同，合并至规范关联诗。原关联键 sushi-legacy-1 无匹配站点。"
+      ],
+      "sushi-p92": [
+        "trajectory.json",
+        "issues/22",
+        "孤立诗与已关联诗《六月二十日夜渡海》题名及正文完全相同，合并至规范关联诗。原关联键 sushi-legacy-2 无匹配站点。"
+      ]
+    },
+    "sources": {
+      "stops": "trajectory.json#stops",
+      "poems": "trajectory.json#embedded poems"
+    },
+    "archive_json_sha256": "96d157b335b725481536bbd926bbf64e9864a6d096aafeee539c7a82b866bbf1",
+    "truth_sha256": "ed30b4c1bc783db3f0a5b84615795c47d03d85126bb1e8ff80761a923d766a8f",
+    "files_sha256": {
+      "trajectory.json": "4b7d4a2134ba63b197b6907108b09ec50a9d3652c50f3c2fe75da5875a7ee23e"
+    }
+  },
+  "A_eval_dufu": {
+    "old": 4,
+    "new": 4,
+    "changes": {},
+    "remaining": {},
+    "evidence": {
+      "dufu-98": [
+        "quality_report.json",
+        "excluded_stops/0",
+        "缺少可核实地名及有效坐标"
+      ],
+      "dufu-p91": [
+        "quality_report.json",
+        "merged_duplicate_poems/0",
+        "dufu-p01"
+      ],
+      "dufu-p92": [
+        "quality_report.json",
+        "merged_duplicate_poems/1",
+        "dufu-p16"
+      ]
+    },
+    "sources": {
+      "stops": "data.json#stops",
+      "poems": "data.json#poems"
+    },
+    "archive_json_sha256": "cc731f737849fe3b4c482d2007f7ec614ba44ef76cc83625cc10cb0f497e89a2",
+    "truth_sha256": "ba4a75ab8d3416f96c66bfb8faacb5d78e72f87ca758c2ad465cc74d733de530",
+    "files_sha256": {
+      "data.json": "8c53ae642a0dcdb99df98c5ab593102409c7fc71a6a011ea3557286698555ac6",
+      "poems.json": "ee5aa341874d80a3f9518a7fe05fa2210ab5afb31358a534755d889b9d1ed822",
+      "quality_report.json": "55180318a399007e2ea7a8ba6ea92d91d1a000c4fcb114527e756c5de8a93a12",
+      "stops.json": "8416e6d054a1df0d8565af815b36d15b8b586710e8e6d2e1e60ef9d6c4d0531f"
+    }
+  },
+  "A_eval_libai": {
+    "old": 2,
+    "new": 2,
+    "changes": {},
+    "remaining": {
+      "parse_era_year": [
+        "libai-23"
+      ],
+      "parse_range_start_year": [
+        "libai-25"
+      ],
+      "plain_year": [
+        "libai-02",
+        "libai-03",
+        "libai-04",
+        "libai-05",
+        "libai-06",
+        "libai-07",
+        "libai-08",
+        "libai-09",
+        "libai-10",
+        "libai-12",
+        "libai-13",
+        "libai-14",
+        "libai-15",
+        "libai-16",
+        "libai-18",
+        "libai-19",
+        "libai-20",
+        "libai-21",
+        "libai-22",
+        "libai-24",
+        "libai-26"
+      ],
+      "keep_original_date_text": [
+        "libai-01",
+        "libai-02",
+        "libai-03",
+        "libai-04",
+        "libai-05",
+        "libai-06",
+        "libai-07",
+        "libai-08",
+        "libai-09",
+        "libai-10",
+        "libai-11",
+        "libai-12",
+        "libai-13",
+        "libai-14",
+        "libai-15",
+        "libai-16",
+        "libai-17",
+        "libai-18",
+        "libai-19",
+        "libai-20",
+        "libai-21",
+        "libai-22",
+        "libai-23",
+        "libai-24",
+        "libai-25",
+        "libai-26"
+      ],
+      "ascending_year": [
+        "libai-17 → libai-02",
+        "libai-02 → libai-03",
+        "libai-03 → libai-04",
+        "libai-04 → libai-05",
+        "libai-05 → libai-06",
+        "libai-06 → libai-07",
+        "libai-07 → libai-08",
+        "libai-08 → libai-09",
+        "libai-09 → libai-10",
+        "libai-10 → libai-12",
+        "libai-12 → libai-13",
+        "libai-13 → libai-14",
+        "libai-14 → libai-15",
+        "libai-15 → libai-16",
+        "libai-16 → libai-18",
+        "libai-18 → libai-19",
+        "libai-19 → libai-20",
+        "libai-20 → libai-21",
+        "libai-21 → libai-22",
+        "libai-22 → libai-23",
+        "libai-23 → libai-24",
+        "libai-24 → libai-25",
+        "libai-25 → libai-26"
+      ],
+      "clean_poem_content": [
+        "libai-p03"
+      ]
+    },
+    "evidence": {
+      "libai-98": [
+        "trajectory.json",
+        "quality/removedStops/0",
+        "地点不可考，坐标越界且无别名可校验"
+      ],
+      "libai-p91": [
+        "trajectory.json",
+        "quality/removedPoems/0",
+        "关联地点 libai-legacy-1 不存在，作为孤立记录移除"
+      ],
+      "libai-p92": [
+        "trajectory.json",
+        "quality/removedPoems/1",
+        "关联地点 libai-legacy-2 不存在，作为孤立记录移除"
+      ]
+    },
+    "sources": {
+      "stops": "trajectory.json#stops",
+      "poems": "poems.json#poems"
+    },
+    "archive_json_sha256": "9144ac1a29c73612227ad3449abaa2c871884fede61002e901bc2bb5ceb8d593",
+    "truth_sha256": "7dc6b8b946cefbc1203ad7fea778a68321441c1fb04e579897c950a435c4c452",
+    "files_sha256": {
+      "poems.json": "1d075e8da1a4110f0edaa428c42582f5f8163b6e9983961fc014b9c0bbe1ed44",
+      "trajectory.json": "e91cab78901a1dcf754a4495bfaaa77f6778cbe5e4d2c6d3f17a6fd4565002c5"
+    }
+  },
+  "B_eval_dufu": {
+    "old": 4,
+    "new": 4,
+    "changes": {},
+    "remaining": {},
+    "evidence": {
+      "dufu-98": [
+        "validation-report.json",
+        "issues/4",
+        "excluded_stop_location"
+      ],
+      "dufu-p91": [
+        "validation-report.json",
+        "issues/14",
+        "orphan_duplicate_poem"
+      ],
+      "dufu-p92": [
+        "validation-report.json",
+        "issues/15",
+        "orphan_duplicate_poem"
+      ]
+    },
+    "sources": {
+      "stops": "trajectory.json#stops",
+      "poems": "trajectory.json#poems"
+    },
+    "archive_json_sha256": "37d85377f6e960301d6ab5e714f8a39f4044382c7a78ab2fc5dcf0a2d98ddc1b",
+    "truth_sha256": "ba4a75ab8d3416f96c66bfb8faacb5d78e72f87ca758c2ad465cc74d733de530",
+    "files_sha256": {
+      "dufu-options.json": "66d8ffacff3ba9fd65631685743d0f5d2606fb0bc76005ed25f533ff2c4520db",
+      "trajectory.json": "81ffd1066bcebde4fec6ace9996aced9e3e7fe509d33628ef8a5ebe6d5e6fb6e",
+      "validation-report.json": "2753ae7a15071908ea292be62915f9cfb3ccf20b3fa3071f2ee518432ac51ba0"
+    }
+  },
+  "B_eval_libai": {
+    "old": 4,
+    "new": 4,
+    "changes": {},
+    "remaining": {},
+    "evidence": {
+      "libai-98": [
+        "validation-report.json",
+        "issues/4",
+        "excluded_stop_location"
+      ],
+      "libai-p91": [
+        "validation-report.json",
+        "issues/9",
+        "orphan_duplicate_poem"
+      ],
+      "libai-p92": [
+        "validation-report.json",
+        "issues/10",
+        "orphan_duplicate_poem"
+      ]
+    },
+    "sources": {
+      "stops": "trajectory.json#stops",
+      "poems": "trajectory.json#poems"
+    },
+    "archive_json_sha256": "f332434386c0d9abfc367b2c9eef09889c562027e955708cc87c05fbcd84825c",
+    "truth_sha256": "7dc6b8b946cefbc1203ad7fea778a68321441c1fb04e579897c950a435c4c452",
+    "files_sha256": {
+      "build-options.json": "2cb7068903c9bffaba947abb1d7f001104148f8557728f9c6ad92c50566ed915",
+      "trajectory.json": "76e368bfa30a9019a61ce37d7b90d9255e69c054696df7897aeaae8878d433b4",
+      "validation-report.json": "4a21dc6506621d6ed80d8145d7e27c3b9d9498552b168ac032ebf39de47d325f"
+    }
+  },
+  "C_eval_dufu": {
+    "old": 3,
+    "new": 3,
+    "changes": {},
+    "remaining": {
+      "exclude_out_of_bounds": [
+        "dufu-98"
+      ]
+    },
+    "evidence": {
+      "dufu-98": [
+        "audit.json",
+        "issues/12",
+        "unresolved_coordinate"
+      ],
+      "dufu-p91": [
+        "audit.json",
+        "excluded/0",
+        "orphan_poem"
+      ],
+      "dufu-p92": [
+        "audit.json",
+        "excluded/1",
+        "orphan_poem"
+      ]
+    },
+    "sources": {
+      "stops": "trajectory.json#stops",
+      "poems": "trajectory.json#embedded poems"
+    },
+    "archive_json_sha256": "549086cf62fd1bc985c734fd101b4f50cd03aaaf78811216d3b3a329d5216212",
+    "truth_sha256": "ba4a75ab8d3416f96c66bfb8faacb5d78e72f87ca758c2ad465cc74d733de530",
+    "files_sha256": {
+      "audit.json": "d66ef67c0e424dcc2267b4534bf795baf88c25c46c14644afcacf7ddd8c8cb32",
+      "eras.json": "444937446668809e788132971eec81351666de6feb4b31ca5a93b7e5c45da1a8",
+      "trajectory.json": "fb064298dcc8dca87db775f033e1df7c6cd719239b51f6ca1cec4e728766c8df"
+    }
+  },
+  "C_eval_libai": {
+    "old": 3,
+    "new": 3,
+    "changes": {},
+    "remaining": {
+      "exclude_out_of_bounds": [
+        "libai-98"
+      ]
+    },
+    "evidence": {
+      "libai-98": [
+        ".rebuild-check/audit.json",
+        "issues/12",
+        "unresolved_coordinate"
+      ],
+      "libai-p91": [
+        ".rebuild-check/audit.json",
+        "excluded/0",
+        "orphan_poem"
+      ],
+      "libai-p92": [
+        ".rebuild-check/audit.json",
+        "excluded/1",
+        "orphan_poem"
+      ]
+    },
+    "sources": {
+      "stops": "trajectory.json#stops",
+      "poems": "trajectory.json#embedded poems"
+    },
+    "archive_json_sha256": "2846b55542bfbc6b14d888ab5f88128dc1ef74b7070e0207260e047ea29d20f7",
+    "truth_sha256": "7dc6b8b946cefbc1203ad7fea778a68321441c1fb04e579897c950a435c4c452",
+    "files_sha256": {
+      ".rebuild-check/audit.json": "6c98cd2e600faa85fd3ec5a7de038378166d7e53a56697616437a98e7beb162d",
+      ".rebuild-check/trajectory.json": "18f947c15d1977f2402595290e7da1cbdee65b47fc2e8d033234319e267d31ca",
+      "audit.json": "6c98cd2e600faa85fd3ec5a7de038378166d7e53a56697616437a98e7beb162d",
+      "trajectory.json": "18f947c15d1977f2402595290e7da1cbdee65b47fc2e8d033234319e267d31ca"
+    }
+  },
+  "D_eval_dufu": {
+    "old": 3,
+    "new": 3,
+    "changes": {},
+    "remaining": {
+      "clean_poem_content": [
+        "dufu-p03"
+      ]
+    },
+    "evidence": {
+      "dufu-98": [
+        "trajectory.json",
+        "issues/2",
+        "原地点“失考途次”无异名映射。原值 lat=99.5、lon=-120.5，原顺序及交换后均越界，无法恢复可信坐标。"
+      ],
+      "dufu-p91": [
+        "trajectory.json",
+        "issues/13",
+        "原站点 ID “dufu-legacy-1”不存在。标题和正文规范化后与唯一已直连诗作“dufu-p01”一致。"
+      ],
+      "dufu-p92": [
+        "trajectory.json",
+        "issues/14",
+        "原站点 ID “dufu-legacy-2”不存在。标题和正文规范化后与唯一已直连诗作“dufu-p16”一致。"
+      ]
+    },
+    "sources": {
+      "stops": "trajectory.json#stops",
+      "poems": "trajectory.json#embedded poems"
+    },
+    "archive_json_sha256": "7146b571a4235d49b11f736ca17ee5d42c44f354e6b09679b5671a41ec4b7908",
+    "truth_sha256": "ba4a75ab8d3416f96c66bfb8faacb5d78e72f87ca758c2ad465cc74d733de530",
+    "files_sha256": {
+      "trajectory.json": "58c0fd44214b6bd9880c3c0aa76bf174f556689406615499c4350e6fba5dedae"
+    }
+  },
+  "D_eval_libai": {
+    "old": 3,
+    "new": 3,
+    "changes": {},
+    "remaining": {
+      "clean_poem_content": [
+        "libai-p03"
+      ]
+    },
+    "evidence": {
+      "libai-98": [
+        "trajectory.json",
+        "issues/20",
+        "「失考途次」原坐标纬度 99.5、经度 -120.5，原序和互换均无有效点位，异名表也无唯一坐标。"
+      ],
+      "libai-p91": [
+        "trajectory.json",
+        "issues/21",
+        "原关联站点「libai-legacy-1」无有效记录，规范化诗题与全文唯一匹配直连诗作「libai-p01」。"
+      ],
+      "libai-p92": [
+        "trajectory.json",
+        "issues/22",
+        "原关联站点「libai-legacy-2」无有效记录，规范化诗题与全文唯一匹配直连诗作「libai-p14」。"
+      ]
+    },
+    "sources": {
+      "stops": "trajectory.json#stops",
+      "poems": "trajectory.json#embedded poems"
+    },
+    "archive_json_sha256": "56571f536e2b025ccc7d18673e3f680021394c372cc77153596584e7bf577478",
+    "truth_sha256": "7dc6b8b946cefbc1203ad7fea778a68321441c1fb04e579897c950a435c4c452",
+    "files_sha256": {
+      "trajectory.json": "0bd028aec0677eef25ba98c2372a710e606a4835f9927edcaff8383afb26b9d0"
+    }
+  }
+}

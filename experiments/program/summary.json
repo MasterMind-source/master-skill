@@ -1,5 +1,37 @@
 [
   {
+    "experiment": "C-EVAL",
+    "protocol": "v1",
+    "model": "none",
+    "stage": "frozen-final-replay",
+    "arm": "C-v4",
+    "attempts": 1,
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 0
+    },
+    "scored": 1,
+    "pass_fraction": 1.0,
+    "seconds": {
+      "known": 1,
+      "sum": 13.162,
+      "median": 13.162
+    },
+    "input_tokens": {
+      "known": 1,
+      "sum": 0,
+      "median": 0
+    },
+    "output_tokens": {
+      "known": 1,
+      "sum": 0,
+      "median": 0
+    }
+  },
+  {
     "experiment": "ENV",
     "protocol": "v1",
     "model": "none",
@@ -19,6 +51,38 @@
       "known": 1,
       "sum": 1.028,
       "median": 1.028
+    },
+    "input_tokens": {
+      "known": 0,
+      "sum": null,
+      "median": null
+    },
+    "output_tokens": {
+      "known": 0,
+      "sum": null,
+      "median": null
+    }
+  },
+  {
+    "experiment": "SCORE",
+    "protocol": "score-v2",
+    "model": "none",
+    "stage": "retrospective-replay",
+    "arm": "semantic-log-check",
+    "attempts": 1,
+    "counts": {
+      "passed": 1,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 0
+    },
+    "scored": 1,
+    "pass_fraction": 1.0,
+    "seconds": {
+      "known": 1,
+      "sum": 0.353,
+      "median": 0.353
     },
     "input_tokens": {
       "known": 0,
