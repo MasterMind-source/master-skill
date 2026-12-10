@@ -32,6 +32,134 @@
     }
   },
   {
+    "experiment": "D3",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "processor-regression",
+    "arm": "A",
+    "attempts": 3,
+    "counts": {
+      "passed": 3,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 0
+    },
+    "scored": 3,
+    "pass_fraction": 1.0,
+    "seconds": {
+      "known": 3,
+      "sum": 556.267,
+      "median": 183.362
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 2071157,
+      "median": 685425
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 13368,
+      "median": 4157
+    }
+  },
+  {
+    "experiment": "D3",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "processor-regression",
+    "arm": "B",
+    "attempts": 3,
+    "counts": {
+      "passed": 3,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 0
+    },
+    "scored": 3,
+    "pass_fraction": 1.0,
+    "seconds": {
+      "known": 3,
+      "sum": 472.87300000000005,
+      "median": 158.233
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 1751439,
+      "median": 586330
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 12243,
+      "median": 4029
+    }
+  },
+  {
+    "experiment": "D3",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "processor-regression",
+    "arm": "V",
+    "attempts": 3,
+    "counts": {
+      "passed": 3,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 0
+    },
+    "scored": 3,
+    "pass_fraction": 1.0,
+    "seconds": {
+      "known": 3,
+      "sum": 513.562,
+      "median": 169.59
+    },
+    "input_tokens": {
+      "known": 3,
+      "sum": 2029426,
+      "median": 750878
+    },
+    "output_tokens": {
+      "known": 3,
+      "sum": 13852,
+      "median": 4787
+    }
+  },
+  {
+    "experiment": "D3",
+    "protocol": "v1",
+    "model": "gpt-6.2-sol",
+    "stage": "revision",
+    "arm": "V",
+    "attempts": 1,
+    "counts": {
+      "passed": 0,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 1
+    },
+    "scored": 0,
+    "pass_fraction": null,
+    "seconds": {
+      "known": 1,
+      "sum": 46.094,
+      "median": 46.094
+    },
+    "input_tokens": {
+      "known": 1,
+      "sum": 95591,
+      "median": 95591
+    },
+    "output_tokens": {
+      "known": 1,
+      "sum": 1301,
+      "median": 1301
+    }
+  },
+  {
     "experiment": "ENV",
     "protocol": "v1",
     "model": "none",

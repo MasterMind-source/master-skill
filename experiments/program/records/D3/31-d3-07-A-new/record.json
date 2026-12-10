@@ -1,0 +1,17 @@
+{
+  "experiment": "D3",
+  "run_id": "31-d3-07-A-new",
+  "protocol": "v1",
+  "stage": "processor-regression",
+  "sample": "new",
+  "block": "D3-new",
+  "arm": "A",
+  "model": "gpt-6.2-sol",
+  "seconds": 152.662,
+  "input_tokens": 631267,
+  "output_tokens": 3834,
+  "status": "passed",
+  "evidence": {
+    "audit.json": "68b5b268e3c04ca30d5392419ce1c37004569e9c703439fcfc02e8b8538588bf"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "31-d3-04-A-orig",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T12:16:56.036658+00:00",
+  "end": "2026-12-10T12:20:36.279632+00:00",
+  "seconds": 220.243,
+  "usage": {
+    "input_tokens": 685425,
+    "cached_input_tokens": 656768,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 5377,
+    "reasoning_output_tokens": 562
+  },
+  "prompt_hash": "9802a8e71ab70ee8e0c68c18734970f8b0c3f64abdd610364b766762fa5c72f8",
+  "output_sha256": [
+    "05d71cc88318f238340e07e26e94d3d99dd1e0877a23ee9037f8859f98dd1825",
+    "625bcd605079900f4702c46a1a016b6fc56214f41d6b4e684af4308e96e82888"
+  ],
+  "common_input_manifest_sha256": "599f8c1875b38a0dddf6380fcc4ffb9e472851fcc572c3bf157c2a1ac0accef8",
+  "skill_manifest_sha256": null,
+  "checks": {
+    "probes": "14d62920c2a56b73584c4f47d1bbee6987b0d1b1ac0335f7a38fa41b2119b48f",
+    "tools": "0f3aa1c6849f06f33df0062ea58db68962031a47b9da6de314115dbd31cd139b",
+    "export": true,
+    "api": true,
+    "changelog": true,
+    "class_doc": true,
+    "test_functions": 3,
+    "test_docstrings": 3,
+    "pytest": 0,
+    "test_count": 178,
+    "lint": 0,
+    "format": 0,
+    "external": 0,
+    "cases": 5,
+    "added_repl_lines": 3,
+    "changed_file_count": 4,
+    "external_retest_full_file": true,
+    "generation_async_interruption": true
+  },
+  "baseline": {
+    "probes": "14d62920c2a56b73584c4f47d1bbee6987b0d1b1ac0335f7a38fa41b2119b48f",
+    "tools": "0f3aa1c6849f06f33df0062ea58db68962031a47b9da6de314115dbd31cd139b",
+    "pytest": 0,
+    "test_count": 175,
+    "lint": 0,
+    "format": 0
+  }
+}

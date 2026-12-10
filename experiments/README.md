@@ -15,5 +15,6 @@
 | [O3 会议纪要](program/records/O3/README.md) | 12 份纪要的 152 个链接条次均可回指原文。关键行动人与期限做了定点核对。 |
 | [W1 演说解读](program/records/W1/README.md) | 12 份均有四项交付，正文 704–976 个汉字。提取的 33 个英文片段均能回指原文。 |
 | [W2 技术文档解读](program/records/W2/README.md) | 16 个 Python 示例代码块均可解析。8 份使用了可识别的行号引用，183 个起始行号均未越界。 |
+| [D3 处理器复验](program/records/D3/README.md) | 9 份补丁均通过独立功能、全文件回归与 Ruff 检查。历史留出 A 组两个新增测试缺少行为说明。 |
 
 [机器汇总](program/summary.json)按实验、阶段、组别和模型分开统计。运行 `python3 experiments/program/summarize.py --check` 可在仓库根目录核对汇总及公开证据文件的摘要。原六站数据见[六站实测报告](../docs/zh-CN/04-evaluation-results.md)。

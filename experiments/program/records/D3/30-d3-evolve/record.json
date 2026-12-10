@@ -1,0 +1,18 @@
+{
+  "experiment": "D3",
+  "run_id": "30-d3-evolve",
+  "protocol": "v1",
+  "stage": "revision",
+  "sample": "historical",
+  "block": "D3-revision",
+  "arm": "V",
+  "model": "gpt-6.2-sol",
+  "seconds": 46.094,
+  "input_tokens": 95591,
+  "output_tokens": 1301,
+  "status": "unrated",
+  "reason": "定向修订成本与材料核验，未作质量评分。",
+  "evidence": {
+    "audit.json": "b1043e176b3a5a461d50abb130ccc3eb8848cd06ccb419aff6d18f8300c550d6"
+  }
+}

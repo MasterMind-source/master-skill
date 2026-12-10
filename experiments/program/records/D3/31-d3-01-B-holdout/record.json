@@ -1,0 +1,17 @@
+{
+  "experiment": "D3",
+  "run_id": "31-d3-01-B-holdout",
+  "protocol": "v1",
+  "stage": "processor-regression",
+  "sample": "holdout",
+  "block": "D3-holdout",
+  "arm": "B",
+  "model": "gpt-6.2-sol",
+  "seconds": 158.233,
+  "input_tokens": 531923,
+  "output_tokens": 3831,
+  "status": "passed",
+  "evidence": {
+    "audit.json": "8270cf75bf9ce892e5c4d4446c4557c58b0dc73bdaac77b96382a788d7bbdc2c"
+  }
+}
