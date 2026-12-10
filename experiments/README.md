@@ -23,5 +23,6 @@
 | [地图 Skill 制作](program/records/VIS-MAP-MAKER/README.md) | 12 份技能包中有 9 份附带地图。1 份在两个视口均因标记重叠误选相邻地点，键盘可读。未评视觉质量。 |
 | [数据卡首轮演进](program/records/VIS-CARD-R1/README.md) | 三批中，加入构图与自检要求的 6 份均无窄屏横向溢出，其余 6 份均溢出 690 像素。允许附图的 6 份中仅 1 份实际附图。未评视觉质量。 |
 | [地图首轮演进](program/records/VIS-MAP-R1/README.md) | 12 份地图在两个视口均能打开指定诗作，2 份窄屏详情底边超出视口。未评视觉质量。 |
+| [数据卡第二轮演进](program/records/VIS-CARD-R2/README.md) | 12 份可切换月份并恢复，5 份窄屏横向溢出，1 份漏列平均订单金额。未评视觉质量。 |
 
 [机器汇总](program/summary.json)按实验、阶段、组别和模型分开统计。运行 `python3 experiments/program/summarize.py --check` 可在仓库根目录核对汇总及公开证据文件的摘要。原六站数据见[六站实测报告](../docs/zh-CN/04-evaluation-results.md)。

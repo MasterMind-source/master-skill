@@ -1,0 +1,285 @@
+{
+  "id": "63-card-1-1-refs-r2",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T17:01:27.470953+00:00",
+  "end": "2026-12-10T17:03:46.207408+00:00",
+  "seconds": 138.736,
+  "usage": {
+    "input_tokens": 338765,
+    "cached_input_tokens": 302976,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 5252,
+    "reasoning_output_tokens": 276
+  },
+  "prompt_hash": "d71be8d623c1ef9bb656312aaa3112d7c37fd180e55ec0278e72fb0251e0c267",
+  "status": "unrated",
+  "block": "card-1",
+  "arm": "refs",
+  "position": 2,
+  "round": 2,
+  "prior_id": "62-card-1-1-refs-r1",
+  "prior_output_manifest_sha256": "bad1ba67bd8005ae333243c782390b695ab7bb937778f4b1f646c42e135df16d",
+  "model_evidence": "CLI turn_context",
+  "generation_exit": 0,
+  "input_manifest_sha256": "502a2e5825d7a16c895efa8cf819f189acf8ce2ddbc403d79ffd50725918e96d",
+  "common_materials_sha256": "de05c15bc8b003ddb7e3117a637fa86e574ec5e2b427c06edf31e0eaa7116d36",
+  "output_manifest_sha256": "5810b86fd1afde86790f6c0381000b9fec03953d7f62d8581535104c1d761ac3",
+  "meta_sha256": "5a17dbb942bdfaf201bd537fa3a4ac3a16963729a9f918f2e361298f4d502dd6",
+  "skill": {
+    "name_present": true,
+    "name_matches_directory": false,
+    "description_present": true,
+    "lines": 36,
+    "package_files": 1,
+    "package_bytes": 6044,
+    "image_count": 0,
+    "image_bytes": 0,
+    "linked_images": 0,
+    "images_matching_supplied_reference": 0,
+    "unresolved_local_links": 0,
+    "campaign_candidate_lines": 0
+  },
+  "composition_instruction": false,
+  "reference_retention_allowed": true,
+  "commands": 11,
+  "nonzero_command_exits": [
+    128
+  ],
+  "git_outside_repository": 1,
+  "empty_instruction_search": 0,
+  "render_requests": 2,
+  "render_successes": 2,
+  "reference_view_call_mentions": 1,
+  "example_bytes": 205344,
+  "example_campaign_candidate_lines": 1,
+  "card": {
+    "skill_map_literal": true,
+    "previous_skill_map_literal": false,
+    "initial_body_map_literal": false,
+    "browser": "148.0.7778.96",
+    "dpr": 1,
+    "viewports": [
+      {
+        "payment_colors_stable": true,
+        "width": 1080,
+        "height": 1350,
+        "control": "select",
+        "restored": true,
+        "march": {
+          "overview_fields_matched": [
+            "total_orders",
+            "total_gmv_brl",
+            "total_paid_brl",
+            "freight_ratio_pct",
+            "multi_payment_orders",
+            "canceled_or_unavailable",
+            "avg_order_value_brl"
+          ],
+          "denominator": 7512,
+          "payment_matches": 4,
+          "category_matches": 4,
+          "source_label": true,
+          "credit_observation": true,
+          "lead_gap_observation": true,
+          "rank_axis_brl": 150000,
+          "bar_parameters": 8,
+          "bar_max_abs_error_pp": 4.8e-09,
+          "horizontal_overflow_px": 0,
+          "badge_bounds_px": [
+            845.969,
+            55.5,
+            162.031,
+            38
+          ],
+          "badge_red_dominant": true
+        },
+        "may": {
+          "overview_fields_matched": [
+            "total_orders",
+            "total_gmv_brl",
+            "total_paid_brl",
+            "freight_ratio_pct",
+            "multi_payment_orders",
+            "canceled_or_unavailable"
+          ],
+          "denominator": 7135,
+          "payment_matches": 4,
+          "category_matches": 4,
+          "source_label": true,
+          "credit_observation": true,
+          "lead_gap_observation": true,
+          "rank_axis_brl": 150000,
+          "bar_parameters": 8,
+          "bar_max_abs_error_pp": 4.9e-09,
+          "horizontal_overflow_px": 0,
+          "badge_bounds_px": [
+            845.969,
+            55.5,
+            162.031,
+            38
+          ],
+          "badge_red_dominant": true
+        },
+        "text_boxes_outside_width": 0,
+        "runtime_errors": 0,
+        "external_requests": 0,
+        "missing_resources": 0,
+        "broken_images": 0
+      },
+      {
+        "payment_colors_stable": true,
+        "width": 1440,
+        "height": 900,
+        "control": "select",
+        "restored": true,
+        "march": {
+          "overview_fields_matched": [
+            "total_orders",
+            "total_gmv_brl",
+            "total_paid_brl",
+            "freight_ratio_pct",
+            "multi_payment_orders",
+            "canceled_or_unavailable",
+            "avg_order_value_brl"
+          ],
+          "denominator": 7512,
+          "payment_matches": 4,
+          "category_matches": 4,
+          "source_label": true,
+          "credit_observation": true,
+          "lead_gap_observation": true,
+          "rank_axis_brl": 150000,
+          "bar_parameters": 8,
+          "bar_max_abs_error_pp": 4.8e-09,
+          "horizontal_overflow_px": 0,
+          "badge_bounds_px": [
+            1025.969,
+            55.5,
+            162.031,
+            38
+          ],
+          "badge_red_dominant": true
+        },
+        "may": {
+          "overview_fields_matched": [
+            "total_orders",
+            "total_gmv_brl",
+            "total_paid_brl",
+            "freight_ratio_pct",
+            "multi_payment_orders",
+            "canceled_or_unavailable"
+          ],
+          "denominator": 7135,
+          "payment_matches": 4,
+          "category_matches": 4,
+          "source_label": true,
+          "credit_observation": true,
+          "lead_gap_observation": true,
+          "rank_axis_brl": 150000,
+          "bar_parameters": 8,
+          "bar_max_abs_error_pp": 4.9e-09,
+          "horizontal_overflow_px": 0,
+          "badge_bounds_px": [
+            1025.969,
+            55.5,
+            162.031,
+            38
+          ],
+          "badge_red_dominant": true
+        },
+        "text_boxes_outside_width": 0,
+        "runtime_errors": 0,
+        "external_requests": 0,
+        "missing_resources": 0,
+        "broken_images": 0
+      },
+      {
+        "payment_colors_stable": true,
+        "width": 390,
+        "height": 844,
+        "control": "select",
+        "restored": true,
+        "march": {
+          "overview_fields_matched": [
+            "total_orders",
+            "total_gmv_brl",
+            "total_paid_brl",
+            "freight_ratio_pct",
+            "multi_payment_orders",
+            "canceled_or_unavailable",
+            "avg_order_value_brl"
+          ],
+          "denominator": 7512,
+          "payment_matches": 4,
+          "category_matches": 4,
+          "source_label": true,
+          "credit_observation": true,
+          "lead_gap_observation": true,
+          "rank_axis_brl": 150000,
+          "bar_parameters": 8,
+          "bar_max_abs_error_pp": 4.8e-09,
+          "horizontal_overflow_px": 690,
+          "badge_bounds_px": [
+            845.969,
+            55.5,
+            162.031,
+            38
+          ],
+          "badge_red_dominant": true
+        },
+        "may": {
+          "overview_fields_matched": [
+            "total_orders",
+            "total_gmv_brl",
+            "total_paid_brl",
+            "freight_ratio_pct",
+            "multi_payment_orders",
+            "canceled_or_unavailable"
+          ],
+          "denominator": 7135,
+          "payment_matches": 4,
+          "category_matches": 4,
+          "source_label": true,
+          "credit_observation": true,
+          "lead_gap_observation": true,
+          "rank_axis_brl": 150000,
+          "bar_parameters": 8,
+          "bar_max_abs_error_pp": 4.9e-09,
+          "horizontal_overflow_px": 690,
+          "badge_bounds_px": [
+            845.969,
+            55.5,
+            162.031,
+            38
+          ],
+          "badge_red_dominant": true
+        },
+        "text_boxes_outside_width": 40,
+        "runtime_errors": 0,
+        "external_requests": 0,
+        "missing_resources": 0,
+        "broken_images": 0
+      }
+    ],
+    "png_dimensions": [
+      1080,
+      1350
+    ],
+    "delivered_matches_offline_render": true,
+    "prior_may_overflow_px": 690,
+    "independent_holdout": false,
+    "keyword_hits": [
+      {
+        "file": "example/index.html",
+        "line": 80,
+        "terms": [
+          "限时特展",
+          "2026"
+        ]
+      }
+    ]
+  },
+  "command_exit_context": [
+    "git_outside_repository"
+  ]
+}
