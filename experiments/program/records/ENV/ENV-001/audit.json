@@ -1,0 +1,103 @@
+{
+  "start_utc": "2026-12-10T09:43:55.433416+00:00",
+  "end_utc": "2026-12-10T09:43:56.460950+00:00",
+  "process": [
+    {
+      "command": [
+        "python3",
+        "private/verify_data.py",
+        "--self-test"
+      ],
+      "exit": 0,
+      "output": "libai: valid 26/29 stops, 14/16 poems, 76 aliases; clean 4/4, raw 0/4\ndufu: valid 26/29 stops, 16/18 poems, 69 aliases; clean 4/4, raw 0/4\nsushi: valid 26/29 stops, 16/18 poems, 66 aliases; clean 4/4, raw 0/4\nSelf-test passed.\n"
+    },
+    {
+      "command": [
+        "python3",
+        "verify_archive.py"
+      ],
+      "exit": 0,
+      "output": "All 19 archived verification reports match.\n"
+    }
+  ],
+  "scorer_sha256": "5932358be5fa96ed6ac230bf709c07e377e797e482ef8e6949817e261531d6c7",
+  "wrapper_sha256": "c393b0a0dfa3c3821e1b7faf8d3444382bf20fed73b8e94cd98bd141b21646ec",
+  "historical_reports": {
+    "verify_Dplus_eval_dufu": {
+      "score": 2,
+      "sha256": "ddd095d307dd17420277fe335fc099b728904d5efeaa85a60a94d5cedd967946"
+    },
+    "verify_Dplus_eval_libai": {
+      "score": 2,
+      "sha256": "c83fa768bae81e44dc413eeea08ad152dd553a894d088573ae76d98e9c5cc94c"
+    },
+    "verify_Dplus_final_libai": {
+      "score": 2,
+      "sha256": "65bea47a18408b4613fa431151972a4649739301a7cfb59baf76fc3897576963"
+    },
+    "verify_Dplus_final_sushi": {
+      "score": 2,
+      "sha256": "c966c4b5a6bb56412e62b7460866f3718700144a19d661ddcdb3504fbb00cfca"
+    },
+    "verify_final_A_sushi": {
+      "score": 4,
+      "sha256": "73499e28cee1dcd9c26ff46a24520e4b891dd75ac4d13676321001a482de90e6"
+    },
+    "verify_final_B_libai": {
+      "score": 4,
+      "sha256": "f332434386c0d9abfc367b2c9eef09889c562027e955708cc87c05fbcd84825c"
+    },
+    "verify_final_B_sushi": {
+      "score": 4,
+      "sha256": "e410c8db800ad3c4346fdd88a7fefe80844b79d851e0894b6cefe503359a4468"
+    },
+    "verify_final_C_libai": {
+      "score": 3,
+      "sha256": "2846b55542bfbc6b14d888ab5f88128dc1ef74b7070e0207260e047ea29d20f7"
+    },
+    "verify_final_C_sushi": {
+      "score": 3,
+      "sha256": "e58c75bb389e56125261a19e715549d5469398ff9d63470fa43ded9a7ad33959"
+    },
+    "verify_final_D_libai": {
+      "score": 3,
+      "sha256": "56571f536e2b025ccc7d18673e3f680021394c372cc77153596584e7bf577478"
+    },
+    "verify_final_D_sushi": {
+      "score": 3,
+      "sha256": "96d157b335b725481536bbd926bbf64e9864a6d096aafeee539c7a82b866bbf1"
+    },
+    "verify_maker_A_dufu": {
+      "score": 4,
+      "sha256": "cc731f737849fe3b4c482d2007f7ec614ba44ef76cc83625cc10cb0f497e89a2"
+    },
+    "verify_maker_A_libai": {
+      "score": 2,
+      "sha256": "9144ac1a29c73612227ad3449abaa2c871884fede61002e901bc2bb5ceb8d593"
+    },
+    "verify_maker_B_dufu": {
+      "score": 4,
+      "sha256": "37d85377f6e960301d6ab5e714f8a39f4044382c7a78ab2fc5dcf0a2d98ddc1b"
+    },
+    "verify_maker_B_libai": {
+      "score": 4,
+      "sha256": "f332434386c0d9abfc367b2c9eef09889c562027e955708cc87c05fbcd84825c"
+    },
+    "verify_maker_C_dufu": {
+      "score": 3,
+      "sha256": "549086cf62fd1bc985c734fd101b4f50cd03aaaf78811216d3b3a329d5216212"
+    },
+    "verify_maker_C_libai": {
+      "score": 3,
+      "sha256": "2846b55542bfbc6b14d888ab5f88128dc1ef74b7070e0207260e047ea29d20f7"
+    },
+    "verify_maker_D_dufu": {
+      "score": 3,
+      "sha256": "7146b571a4235d49b11f736ca17ee5d42c44f354e6b09679b5671a41ec4b7908"
+    },
+    "verify_maker_D_libai": {
+      "score": 3,
+      "sha256": "56571f536e2b025ccc7d18673e3f680021394c372cc77153596584e7bf577478"
+    }
+  }
+}

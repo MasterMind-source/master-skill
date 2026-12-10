@@ -1,0 +1,17 @@
+{
+  "experiment": "ENV",
+  "run_id": "ENV-001",
+  "stage": "archive-replay",
+  "sample": "19 historical outputs",
+  "arm": "original-verifier",
+  "model": "none",
+  "protocol": "v1",
+  "block": "archive-20261210",
+  "status": "passed",
+  "seconds": 1.028,
+  "input_tokens": null,
+  "output_tokens": null,
+  "evidence": {
+    "audit.json": "b9f1a32d80b96974287d8886b18388ef9bbf2034920bd5d507965bbb3211f9b3"
+  }
+}
