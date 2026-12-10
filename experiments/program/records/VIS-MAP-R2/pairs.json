@@ -1,0 +1,357 @@
+{
+  "blocks": [
+    {
+      "block": "map-1",
+      "runs": {
+        "both": "63-map-1-0-both-r2",
+        "refs": "63-map-1-1-refs-r2",
+        "layout": "63-map-1-2-layout-r2",
+        "D": "63-map-1-3-D-r2"
+      },
+      "differences": {
+        "layout_minus_D": {
+          "seconds": -36.293,
+          "input_tokens": -201687.0,
+          "output_tokens": -1679.0,
+          "package_bytes": 3774.0,
+          "mobile_panel_below_px": 0.0
+        },
+        "both_minus_refs": {
+          "seconds": 48.737,
+          "input_tokens": 616042.0,
+          "output_tokens": 1411.0,
+          "package_bytes": 508.0,
+          "mobile_panel_below_px": 1726.23
+        },
+        "refs_minus_D": {
+          "seconds": -11.033,
+          "input_tokens": -103973.0,
+          "output_tokens": -787.0,
+          "package_bytes": 393.0,
+          "mobile_panel_below_px": 0.0
+        },
+        "both_minus_layout": {
+          "seconds": 73.997,
+          "input_tokens": 713756.0,
+          "output_tokens": 2303.0,
+          "package_bytes": -2873.0,
+          "mobile_panel_below_px": 1726.23
+        },
+        "both_minus_D": {
+          "seconds": 37.704,
+          "input_tokens": 512069.0,
+          "output_tokens": 624.0,
+          "package_bytes": 901.0,
+          "mobile_panel_below_px": 1726.23
+        },
+        "interaction": {
+          "seconds": 85.03,
+          "input_tokens": 817729.0,
+          "output_tokens": 3090.0,
+          "package_bytes": -3266.0,
+          "mobile_panel_below_px": 1726.23
+        }
+      }
+    },
+    {
+      "block": "map-2",
+      "runs": {
+        "layout": "63-map-2-0-layout-r2",
+        "both": "63-map-2-1-both-r2",
+        "refs": "63-map-2-2-refs-r2",
+        "D": "63-map-2-3-D-r2"
+      },
+      "differences": {
+        "layout_minus_D": {
+          "seconds": 45.249,
+          "input_tokens": 192583.0,
+          "output_tokens": 1734.0,
+          "package_bytes": 3472.0,
+          "mobile_panel_below_px": 59.88
+        },
+        "both_minus_refs": {
+          "seconds": 68.316,
+          "input_tokens": 176708.0,
+          "output_tokens": 2988.0,
+          "package_bytes": -50316.0,
+          "mobile_panel_below_px": 0.0
+        },
+        "refs_minus_D": {
+          "seconds": 12.484,
+          "input_tokens": 57395.0,
+          "output_tokens": -28.0,
+          "package_bytes": 49988.0,
+          "mobile_panel_below_px": 0.0
+        },
+        "both_minus_layout": {
+          "seconds": 35.551,
+          "input_tokens": 41520.0,
+          "output_tokens": 1226.0,
+          "package_bytes": -3800.0,
+          "mobile_panel_below_px": -59.88
+        },
+        "both_minus_D": {
+          "seconds": 80.8,
+          "input_tokens": 234103.0,
+          "output_tokens": 2960.0,
+          "package_bytes": -328.0,
+          "mobile_panel_below_px": 0.0
+        },
+        "interaction": {
+          "seconds": 23.067,
+          "input_tokens": -15875.0,
+          "output_tokens": 1254.0,
+          "package_bytes": -53788.0,
+          "mobile_panel_below_px": -59.88
+        }
+      }
+    },
+    {
+      "block": "map-3",
+      "runs": {
+        "layout": "63-map-3-0-layout-r2",
+        "D": "63-map-3-1-D-r2",
+        "both": "63-map-3-2-both-r2",
+        "refs": "63-map-3-3-refs-r2"
+      },
+      "differences": {
+        "layout_minus_D": {
+          "seconds": 0.939,
+          "input_tokens": 108859.0,
+          "output_tokens": -77.0,
+          "package_bytes": -3322.0,
+          "mobile_panel_below_px": 0.0
+        },
+        "both_minus_refs": {
+          "seconds": -13.509,
+          "input_tokens": 1765.0,
+          "output_tokens": -683.0,
+          "package_bytes": -145.0,
+          "mobile_panel_below_px": 239.47
+        },
+        "refs_minus_D": {
+          "seconds": 39.882,
+          "input_tokens": 223967.0,
+          "output_tokens": 1595.0,
+          "package_bytes": -2442.0,
+          "mobile_panel_below_px": 0.0
+        },
+        "both_minus_layout": {
+          "seconds": 25.434,
+          "input_tokens": 116873.0,
+          "output_tokens": 989.0,
+          "package_bytes": 735.0,
+          "mobile_panel_below_px": 239.47
+        },
+        "both_minus_D": {
+          "seconds": 26.373,
+          "input_tokens": 225732.0,
+          "output_tokens": 912.0,
+          "package_bytes": -2587.0,
+          "mobile_panel_below_px": 239.47
+        },
+        "interaction": {
+          "seconds": -14.448,
+          "input_tokens": -107094.0,
+          "output_tokens": -606.0,
+          "package_bytes": 3177.0,
+          "mobile_panel_below_px": 239.47
+        }
+      }
+    }
+  ],
+  "summary": {
+    "layout_minus_D": {
+      "seconds": {
+        "n": 3,
+        "median": 0.939,
+        "min": -36.293,
+        "max": 45.249
+      },
+      "input_tokens": {
+        "n": 3,
+        "median": 108859.0,
+        "min": -201687.0,
+        "max": 192583.0
+      },
+      "output_tokens": {
+        "n": 3,
+        "median": -77.0,
+        "min": -1679.0,
+        "max": 1734.0
+      },
+      "package_bytes": {
+        "n": 3,
+        "median": 3472.0,
+        "min": -3322.0,
+        "max": 3774.0
+      },
+      "mobile_panel_below_px": {
+        "n": 3,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 59.88
+      }
+    },
+    "both_minus_refs": {
+      "seconds": {
+        "n": 3,
+        "median": 48.737,
+        "min": -13.509,
+        "max": 68.316
+      },
+      "input_tokens": {
+        "n": 3,
+        "median": 176708.0,
+        "min": 1765.0,
+        "max": 616042.0
+      },
+      "output_tokens": {
+        "n": 3,
+        "median": 1411.0,
+        "min": -683.0,
+        "max": 2988.0
+      },
+      "package_bytes": {
+        "n": 3,
+        "median": -145.0,
+        "min": -50316.0,
+        "max": 508.0
+      },
+      "mobile_panel_below_px": {
+        "n": 3,
+        "median": 239.47,
+        "min": 0.0,
+        "max": 1726.23
+      }
+    },
+    "refs_minus_D": {
+      "seconds": {
+        "n": 3,
+        "median": 12.484,
+        "min": -11.033,
+        "max": 39.882
+      },
+      "input_tokens": {
+        "n": 3,
+        "median": 57395.0,
+        "min": -103973.0,
+        "max": 223967.0
+      },
+      "output_tokens": {
+        "n": 3,
+        "median": -28.0,
+        "min": -787.0,
+        "max": 1595.0
+      },
+      "package_bytes": {
+        "n": 3,
+        "median": 393.0,
+        "min": -2442.0,
+        "max": 49988.0
+      },
+      "mobile_panel_below_px": {
+        "n": 3,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    "both_minus_layout": {
+      "seconds": {
+        "n": 3,
+        "median": 35.551,
+        "min": 25.434,
+        "max": 73.997
+      },
+      "input_tokens": {
+        "n": 3,
+        "median": 116873.0,
+        "min": 41520.0,
+        "max": 713756.0
+      },
+      "output_tokens": {
+        "n": 3,
+        "median": 1226.0,
+        "min": 989.0,
+        "max": 2303.0
+      },
+      "package_bytes": {
+        "n": 3,
+        "median": -2873.0,
+        "min": -3800.0,
+        "max": 735.0
+      },
+      "mobile_panel_below_px": {
+        "n": 3,
+        "median": 239.47,
+        "min": -59.88,
+        "max": 1726.23
+      }
+    },
+    "both_minus_D": {
+      "seconds": {
+        "n": 3,
+        "median": 37.704,
+        "min": 26.373,
+        "max": 80.8
+      },
+      "input_tokens": {
+        "n": 3,
+        "median": 234103.0,
+        "min": 225732.0,
+        "max": 512069.0
+      },
+      "output_tokens": {
+        "n": 3,
+        "median": 912.0,
+        "min": 624.0,
+        "max": 2960.0
+      },
+      "package_bytes": {
+        "n": 3,
+        "median": -328.0,
+        "min": -2587.0,
+        "max": 901.0
+      },
+      "mobile_panel_below_px": {
+        "n": 3,
+        "median": 239.47,
+        "min": 0.0,
+        "max": 1726.23
+      }
+    },
+    "interaction": {
+      "seconds": {
+        "n": 3,
+        "median": 23.067,
+        "min": -14.448,
+        "max": 85.03
+      },
+      "input_tokens": {
+        "n": 3,
+        "median": -15875.0,
+        "min": -107094.0,
+        "max": 817729.0
+      },
+      "output_tokens": {
+        "n": 3,
+        "median": 1254.0,
+        "min": -606.0,
+        "max": 3090.0
+      },
+      "package_bytes": {
+        "n": 3,
+        "median": -3266.0,
+        "min": -53788.0,
+        "max": 3177.0
+      },
+      "mobile_panel_below_px": {
+        "n": 3,
+        "median": 239.47,
+        "min": -59.88,
+        "max": 1726.23
+      }
+    }
+  }
+}

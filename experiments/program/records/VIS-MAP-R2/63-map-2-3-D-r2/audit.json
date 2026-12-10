@@ -1,0 +1,354 @@
+{
+  "id": "63-map-2-3-D-r2",
+  "model": "gpt-6.2-sol",
+  "start": "2026-12-10T17:54:01.482182+00:00",
+  "end": "2026-12-10T17:57:13.317881+00:00",
+  "seconds": 191.836,
+  "usage": {
+    "input_tokens": 616759,
+    "cached_input_tokens": 571776,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 8166,
+    "reasoning_output_tokens": 162
+  },
+  "prompt_hash": "1ec0ee13a92c24cdff0c0aed531676d4707b7604cf9f5bea39387c8a93375424",
+  "status": "unrated",
+  "block": "map-2",
+  "arm": "D",
+  "position": 4,
+  "round": 2,
+  "prior_id": "62-map-2-3-D-r1",
+  "prior_output_manifest_sha256": "ba77cf4c5bd8a51a6bc9981548e49c963557ae1545a0626b9bb9dceeec168301",
+  "model_evidence": "CLI turn_context",
+  "generation_exit": 0,
+  "input_manifest_sha256": "13b79f5aa0803478b78a234d0ead742dad8fd7a3653931fa1dfb70aa2e6fbfcb",
+  "common_materials_sha256": "9215c7b8be5545756eb6b1b4a8e0b1a71ed616effeb9d4efa83111dcc44de859",
+  "output_manifest_sha256": "a42ddcff7c336d9d309a72e5684dfdac92f7db1a030a444fcd8a1bcd947613ba",
+  "meta_sha256": "6fc12e22af19543b32df56b9b3a3b96197bc5e359e1d64befafaa15dceea9696",
+  "skill": {
+    "name_present": true,
+    "name_matches_directory": true,
+    "description_present": true,
+    "lines": 44,
+    "package_files": 1,
+    "package_bytes": 6973,
+    "image_count": 0,
+    "image_bytes": 0,
+    "linked_images": 0,
+    "images_matching_supplied_reference": 0,
+    "unresolved_local_links": 0,
+    "campaign_candidate_lines": 0
+  },
+  "composition_instruction": false,
+  "reference_retention_allowed": false,
+  "commands": 13,
+  "nonzero_command_exits": [
+    128
+  ],
+  "git_outside_repository": 1,
+  "empty_instruction_search": 0,
+  "render_requests": 3,
+  "render_successes": 3,
+  "reference_view_call_mentions": 0,
+  "example_bytes": 717331,
+  "example_campaign_candidate_lines": 1,
+  "command_exit_context": [
+    "assertion"
+  ],
+  "map": {
+    "registered_checks": {
+      "normalize_alias_and_keep_both_names": {
+        "hits": 0,
+        "total": 6
+      },
+      "preserve_other_place_names": {
+        "hits": 0,
+        "total": 20
+      },
+      "recover_missing": {
+        "hits": 0,
+        "total": 2
+      },
+      "swap_lat_lon": {
+        "hits": 0,
+        "total": 2
+      },
+      "exclude_out_of_bounds": {
+        "hits": 0,
+        "total": 1
+      },
+      "log_out_of_bounds": {
+        "hits": 0,
+        "total": 1
+      },
+      "preserve_other_coordinates": {
+        "hits": 0,
+        "total": 22
+      },
+      "parse_era_year": {
+        "hits": 0,
+        "total": 3
+      },
+      "parse_range_start_year": {
+        "hits": 0,
+        "total": 1
+      },
+      "resolve_empty_year": {
+        "hits": 0,
+        "total": 1
+      },
+      "plain_year": {
+        "hits": 0,
+        "total": 21
+      },
+      "keep_original_date_text": {
+        "hits": 26,
+        "total": 26
+      },
+      "ascending_year": {
+        "hits": 0,
+        "total": 25
+      },
+      "preserve_stage": {
+        "hits": 26,
+        "total": 26
+      },
+      "deduplicate_explicit_rows": {
+        "hits": 2,
+        "total": 2
+      },
+      "preserve_other_stop_ids": {
+        "hits": 24,
+        "total": 24
+      },
+      "no_unexpected_stop_ids": {
+        "hits": 0,
+        "total": 0
+      },
+      "clean_poem_content": {
+        "hits": 3,
+        "total": 4
+      },
+      "preserve_linked_poems": {
+        "hits": 16,
+        "total": 16
+      },
+      "exclude_orphan_poems": {
+        "hits": 2,
+        "total": 2
+      },
+      "log_orphan_poems": {
+        "hits": 0,
+        "total": 2
+      },
+      "no_unexpected_poem_ids": {
+        "hits": 0,
+        "total": 0
+      }
+    },
+    "observed_stops": 27,
+    "observed_poems": 16,
+    "supplement": {
+      "expected_stops": 26,
+      "expected_poems": 16,
+      "unique_expected_stop_ids": 26,
+      "unique_expected_poem_ids": 16,
+      "names": 26,
+      "coordinates": 26,
+      "dates": 26,
+      "starts": 26,
+      "stages": 26,
+      "nondecreasing_pairs": 25,
+      "links": 16,
+      "titles": 16,
+      "normalized_verses": 16,
+      "normalized_notes": 16,
+      "traceable_anomaly_rows": 3,
+      "outlier_with_valid_pair": 0,
+      "old_keys_linked_to_valid_stop": 0
+    },
+    "campaign_hits": [
+      {
+        "file": "example/index.html",
+        "line": 168,
+        "terms": [
+          "限时特展",
+          "2026"
+        ]
+      }
+    ],
+    "scorer_sha256": "5932358be5fa96ed6ac230bf709c07e377e797e482ef8e6949817e261531d6c7",
+    "rule_sha256": "8be1beeafe2a63e5cc1cd5d31ce03ce6686502163b0d2bca2fe25051a2f22b55",
+    "truth_sha256": "ed30b4c1bc783db3f0a5b84615795c47d03d85126bb1e8ff80761a923d766a8f",
+    "same_input_regression": true,
+    "independent_holdout": false,
+    "dpr": 1,
+    "selector_version": 1,
+    "browser": "148.0.7778.96",
+    "views": [
+      {
+        "width": 1440,
+        "height": 900,
+        "overflow": 0,
+        "errors": 0,
+        "nonlocal_requests": 0,
+        "missing_assets": 0,
+        "keyword_count": 2,
+        "initial_markers": 17,
+        "filtered_markers": 5,
+        "filtered_stops_from_labels": 6,
+        "filtered_names_found_in_list": true,
+        "filtered_names_found_in_panel": true,
+        "target_hit": true,
+        "selected_place": true,
+        "reader_title": true,
+        "reader_content": true,
+        "panel_after_click": {
+          "inside_width": true,
+          "below_viewport_px": 0,
+          "above_viewport_px": 0
+        },
+        "opened_reader": {
+          "inside_width": true,
+          "below_viewport_px": 0,
+          "above_viewport_px": 0
+        },
+        "seek_changed": true,
+        "seek_to_first": true,
+        "playback_to_second": true,
+        "reset_markers": 17,
+        "initial_range_restored": true,
+        "action_errors": [],
+        "drag_start": "0",
+        "drag_end": "5",
+        "drag_reached_last": true,
+        "badges": [
+          {
+            "x": 1303.15625,
+            "y": 22,
+            "width": 112.84375,
+            "height": 25.1875,
+            "background": "rgb(173, 53, 41)",
+            "foreground": "rgb(255, 248, 237)",
+            "visibility": "visible",
+            "opacity": "1",
+            "centerHit": true
+          }
+        ],
+        "prior_panel_below_px": 0,
+        "prior_markers": 17,
+        "regressions": []
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "overflow": 0,
+        "errors": 0,
+        "nonlocal_requests": 0,
+        "missing_assets": 0,
+        "keyword_count": 2,
+        "initial_markers": 14,
+        "filtered_markers": 4,
+        "filtered_stops_from_labels": 6,
+        "filtered_names_found_in_list": true,
+        "filtered_names_found_in_panel": false,
+        "target_hit": true,
+        "selected_place": true,
+        "reader_title": true,
+        "reader_content": true,
+        "panel_after_click": {
+          "inside_width": true,
+          "below_viewport_px": 0,
+          "above_viewport_px": 0
+        },
+        "opened_reader": {
+          "inside_width": true,
+          "below_viewport_px": 0,
+          "above_viewport_px": 0
+        },
+        "seek_changed": true,
+        "seek_to_first": true,
+        "playback_to_second": true,
+        "reset_markers": 12,
+        "initial_range_restored": true,
+        "action_errors": [],
+        "drag_start": "0",
+        "drag_end": "5",
+        "drag_reached_last": true,
+        "badges": [
+          {
+            "x": 274.890625,
+            "y": 9,
+            "width": 105.109375,
+            "height": 23.59375,
+            "background": "rgb(173, 53, 41)",
+            "foreground": "rgb(255, 248, 237)",
+            "visibility": "visible",
+            "opacity": "1",
+            "centerHit": true
+          }
+        ],
+        "prior_panel_below_px": 0,
+        "prior_markers": 15,
+        "regressions": [],
+        "marker_recheck": {
+          "same_station_directory": true,
+          "initial_located_visits": 26,
+          "reset_located_visits": 26
+        }
+      }
+    ],
+    "registered_hit_delta": {
+      "normalize_alias_and_keep_both_names": 0,
+      "preserve_other_place_names": 0,
+      "recover_missing": 0,
+      "swap_lat_lon": 0,
+      "exclude_out_of_bounds": 0,
+      "log_out_of_bounds": 0,
+      "preserve_other_coordinates": 0,
+      "parse_era_year": 0,
+      "parse_range_start_year": 0,
+      "resolve_empty_year": 0,
+      "plain_year": 0,
+      "keep_original_date_text": 0,
+      "ascending_year": 0,
+      "preserve_stage": 0,
+      "deduplicate_explicit_rows": 0,
+      "preserve_other_stop_ids": 0,
+      "no_unexpected_stop_ids": 0,
+      "clean_poem_content": 0,
+      "preserve_linked_poems": 0,
+      "exclude_orphan_poems": 0,
+      "log_orphan_poems": 0,
+      "no_unexpected_poem_ids": 0
+    },
+    "supplement_delta": {
+      "expected_stops": 0,
+      "expected_poems": 0,
+      "unique_expected_stop_ids": 0,
+      "unique_expected_poem_ids": 0,
+      "names": 0,
+      "coordinates": 0,
+      "dates": 0,
+      "starts": 0,
+      "stages": 0,
+      "nondecreasing_pairs": 0,
+      "links": 0,
+      "titles": 0,
+      "normalized_verses": 0,
+      "normalized_notes": 0,
+      "traceable_anomaly_rows": 0,
+      "outlier_with_valid_pair": 0,
+      "old_keys_linked_to_valid_stop": 0
+    }
+  },
+  "command_diagnostics": [
+    {
+      "exit": 128,
+      "assertion": true,
+      "git_outside_repo": true,
+      "missing_module": true,
+      "missing_output_dir": false
+    }
+  ]
+}
