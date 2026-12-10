@@ -1,0 +1,18 @@
+{
+  "experiment": "O2",
+  "protocol": "matched-v1",
+  "stage": "five-period-data-audit",
+  "arm": "B",
+  "model": "gpt-6.2-sol",
+  "run_id": "01-o2-1-B-orig",
+  "sample": "orig",
+  "block": "orig-1",
+  "seconds": 62.485,
+  "input_tokens": null,
+  "output_tokens": null,
+  "status": "excluded",
+  "reason": "环境预检遗漏冻结 Skill 的 openpyxl 依赖；在查看成品前终止以修复隔离工作区 Python 环境，保留生成日志",
+  "evidence": {
+    "observations.json": "61e5065bf9e0af3d691a76c721bb53a064c64e7f6d8bc5a68fadb44c42e03eaa"
+  }
+}

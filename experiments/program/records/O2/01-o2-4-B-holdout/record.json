@@ -1,0 +1,17 @@
+{
+  "experiment": "O2",
+  "protocol": "matched-v1",
+  "stage": "five-period-data-audit",
+  "arm": "B",
+  "model": "gpt-6.2-sol",
+  "run_id": "01-o2-4-B-holdout",
+  "sample": "holdout",
+  "block": "holdout-1",
+  "seconds": 176.242,
+  "input_tokens": 231051,
+  "output_tokens": 7715,
+  "status": "passed",
+  "evidence": {
+    "observations.json": "30f8f4b81f43cb0c26a6dd1871b85ea2a1a8c19923f68269e79f4d0847a6d41f"
+  }
+}

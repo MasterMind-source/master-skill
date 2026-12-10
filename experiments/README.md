@@ -7,5 +7,6 @@
 | [环境与旧评分复现](program/records/ENV/ENV-001/audit.json) | 19 份冻结成品逐字段复现旧评分 JSON。见[原运行环境](program/history/v13-environment.txt)。 |
 | [异常留痕复算](program/records/SCORE/SCORE-001/report.md) | 同一套修订判据重算全部 19 份。4 份 D+ 改分，另 15 份总分不变；这次没有重新生成成品。 |
 | [内部断言与独立真值](program/records/C-EVAL/C-EVAL-001/report.md) | C v4 苏轼通过 15/15 条适用内部断言，李白通过 7/7 条。独立数据核验均为 3/4，各保留一条应剔除的越界记录。 |
+| [O2 工作簿复验](program/records/O2/README.md) | 两组每份月表匹配 435/435 个位置，每份年表匹配 860/860 个位置。年度 Skill 组的公式需另行重算，两个样本的耗时差方向不同。 |
 
 [机器汇总](program/summary.json)按实验、阶段、组别和模型分开统计。运行 `python3 experiments/program/summarize.py --check` 可在仓库根目录核对汇总及公开证据文件的摘要。原六站数据见[六站实测报告](../docs/zh-CN/04-evaluation-results.md)。

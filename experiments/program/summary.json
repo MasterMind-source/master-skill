@@ -64,6 +64,70 @@
     }
   },
   {
+    "experiment": "O2",
+    "protocol": "matched-v1",
+    "model": "gpt-6.2-sol",
+    "stage": "five-period-data-audit",
+    "arm": "A",
+    "attempts": 2,
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "error": 0,
+      "excluded": 0,
+      "unrated": 0
+    },
+    "scored": 2,
+    "pass_fraction": 1.0,
+    "seconds": {
+      "known": 2,
+      "sum": 440.926,
+      "median": 220.463
+    },
+    "input_tokens": {
+      "known": 2,
+      "sum": 750504,
+      "median": 375252.0
+    },
+    "output_tokens": {
+      "known": 2,
+      "sum": 18449,
+      "median": 9224.5
+    }
+  },
+  {
+    "experiment": "O2",
+    "protocol": "matched-v1",
+    "model": "gpt-6.2-sol",
+    "stage": "five-period-data-audit",
+    "arm": "B",
+    "attempts": 3,
+    "counts": {
+      "passed": 2,
+      "failed": 0,
+      "error": 0,
+      "excluded": 1,
+      "unrated": 0
+    },
+    "scored": 2,
+    "pass_fraction": 1.0,
+    "seconds": {
+      "known": 3,
+      "sum": 485.88,
+      "median": 176.242
+    },
+    "input_tokens": {
+      "known": 2,
+      "sum": 582082,
+      "median": 291041.0
+    },
+    "output_tokens": {
+      "known": 2,
+      "sum": 18602,
+      "median": 9301.0
+    }
+  },
+  {
     "experiment": "SCORE",
     "protocol": "score-v2",
     "model": "none",

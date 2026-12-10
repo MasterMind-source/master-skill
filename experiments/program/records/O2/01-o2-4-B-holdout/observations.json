@@ -1,0 +1,46 @@
+{
+  "models_from_turn_context": [
+    "gpt-6.2-sol"
+  ],
+  "input_hashes": {
+    "input/CMO-Historical-Data-Annual.xlsx": "5798244121c5dac2bb6254cab7a3b3f7fce13c26c96ad0f9b3f8b835c98e46bc",
+    "skill/SKILL.md": "25a8c8c29217c2c41f9ec71b2c7f5f9812063cc0e6eeda1aa9cd716c9d00fdae",
+    "skill/scripts/extract_series.py": "f0e2d29866db27e9cb4662c8eb765658050eaa7fe45f7733f7fbf56e6f18555c"
+  },
+  "prompt_hash": "57903bcb9aab28ec1cedbaabbfd2ca9bcec6ba8b3b0d35fb13e02b9b46a62a2d",
+  "start_utc": "2026-12-10T10:05:49.020316+00:00",
+  "end_utc": "2026-12-10T10:08:45.262479+00:00",
+  "usage": {
+    "input_tokens": 231051,
+    "cached_input_tokens": 205824,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 7715,
+    "reasoning_output_tokens": 206
+  },
+  "recheck": {
+    "source_sha256": "5798244121c5dac2bb6254cab7a3b3f7fce13c26c96ad0f9b3f8b835c98e46bc",
+    "workbook_sha256": "cee89da8fe65fd2ff9af8d1eeb1e5b663238e7bea35fe26a0c80b8904938feb9",
+    "summary_sha256": "7d3f5f450902cb4680d220c25e0a43825446b734aa2a93a63ad664405be2aa82",
+    "periods": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "source_missing": 2,
+    "checks": {
+      "source_period": 860,
+      "value": 858,
+      "unit_present": 860,
+      "interval": 172,
+      "last_change": 172,
+      "missing_count": 172,
+      "blank": 2,
+      "summary_window": 1
+    },
+    "failures": [],
+    "used_calc_copy": true,
+    "saved_error_cells": 0
+  }
+}

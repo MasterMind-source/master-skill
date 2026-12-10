@@ -1,0 +1,18 @@
+{
+  "experiment": "O2",
+  "protocol": "matched-v1",
+  "stage": "five-period-data-audit",
+  "arm": "B",
+  "model": "gpt-6.2-sol",
+  "run_id": "01-o2-1-B-orig-attempt2",
+  "sample": "orig",
+  "block": "orig-1",
+  "seconds": 247.153,
+  "input_tokens": 351031,
+  "output_tokens": 10887,
+  "status": "passed",
+  "retry_of": "01-o2-1-B-orig",
+  "evidence": {
+    "observations.json": "04b00edbca8729d85a0b36180b99012dd253512c0b383f4224af8d379a57419a"
+  }
+}

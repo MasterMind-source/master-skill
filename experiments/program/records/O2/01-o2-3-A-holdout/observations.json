@@ -1,0 +1,44 @@
+{
+  "models_from_turn_context": [
+    "gpt-6.2-sol"
+  ],
+  "input_hashes": {
+    "input/CMO-Historical-Data-Annual.xlsx": "5798244121c5dac2bb6254cab7a3b3f7fce13c26c96ad0f9b3f8b835c98e46bc"
+  },
+  "prompt_hash": "3e554bab98f4e8c9cb943d39ce0608561837a989e2c31db06c64c92b7205f237",
+  "start_utc": "2026-12-10T10:01:47.258532+00:00",
+  "end_utc": "2026-12-10T10:05:49.007182+00:00",
+  "usage": {
+    "input_tokens": 388624,
+    "cached_input_tokens": 338176,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 10484,
+    "reasoning_output_tokens": 234
+  },
+  "recheck": {
+    "source_sha256": "5798244121c5dac2bb6254cab7a3b3f7fce13c26c96ad0f9b3f8b835c98e46bc",
+    "workbook_sha256": "457fce6e168525fc64812962bd14b92d64a340e4babb20d3a56ba8e0bf56dab4",
+    "summary_sha256": "258d02b08605d1045f917d845a3dd005619fba9f7472ff7abb083e64365d64ff",
+    "periods": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "source_missing": 2,
+    "checks": {
+      "sheet_and_range": 860,
+      "value": 858,
+      "unit_present": 860,
+      "interval": 172,
+      "last_change": 172,
+      "missing_count": 172,
+      "blank": 2,
+      "summary_window": 1
+    },
+    "failures": [],
+    "used_calc_copy": false,
+    "saved_error_cells": 0
+  }
+}

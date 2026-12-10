@@ -1,0 +1,43 @@
+{
+  "models_from_turn_context": [
+    "gpt-6.2-sol"
+  ],
+  "input_hashes": {
+    "input/CMO-Historical-Data-Monthly.xlsx": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14"
+  },
+  "prompt_hash": "3e554bab98f4e8c9cb943d39ce0608561837a989e2c31db06c64c92b7205f237",
+  "start_utc": "2026-12-10T09:58:28.066729+00:00",
+  "end_utc": "2026-12-10T10:01:47.243610+00:00",
+  "usage": {
+    "input_tokens": 361880,
+    "cached_input_tokens": 324864,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 7965,
+    "reasoning_output_tokens": 109
+  },
+  "recheck": {
+    "source_sha256": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14",
+    "workbook_sha256": "7178e0889062a27462b9f92a3126e395d8579bd2b45623c52ceacd7d612bdd34",
+    "summary_sha256": "d5acf2acbf73fb111cfb25f85da8f827634758cd7da2623ffe36357a9c641d55",
+    "periods": [
+      "2026M07",
+      "2026M08",
+      "2026M09",
+      "2026M10",
+      "2026M11"
+    ],
+    "source_missing": 17,
+    "checks": {
+      "value": 418,
+      "unit_present": 435,
+      "interval": 87,
+      "last_change": 87,
+      "missing_count": 87,
+      "blank": 17,
+      "summary_window": 1
+    },
+    "failures": [],
+    "used_calc_copy": false,
+    "saved_error_cells": 0
+  }
+}
