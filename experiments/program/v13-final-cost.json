@@ -1,0 +1,141 @@
+{
+  "source_dispatch_sha256": "c45ee84989ea60d5b011a1a4bd413887d52c1e71e701d4d6d616109848847685",
+  "model_as_recorded": "gpt-6.2-sol",
+  "cached_input_tokens": null,
+  "final_by_poet": {
+    "sushi": {
+      "C": {
+        "elapsed_sec": 206.4,
+        "input_tokens": 557191,
+        "output_tokens": 6070,
+        "total_tokens": 563261
+      },
+      "A": {
+        "elapsed_sec": 1126.5,
+        "input_tokens": 2304759,
+        "output_tokens": 39712,
+        "total_tokens": 2344471
+      },
+      "B": {
+        "elapsed_sec": 233.5,
+        "input_tokens": 1031618,
+        "output_tokens": 9702,
+        "total_tokens": 1041320
+      },
+      "D": {
+        "elapsed_sec": 609.2,
+        "input_tokens": 839588,
+        "output_tokens": 28891,
+        "total_tokens": 868479
+      },
+      "D+": {
+        "elapsed_sec": 604.6,
+        "input_tokens": 1152275,
+        "output_tokens": 23073,
+        "total_tokens": 1175348
+      }
+    },
+    "libai": {
+      "B": {
+        "elapsed_sec": 152.4,
+        "input_tokens": 408316,
+        "output_tokens": 7125,
+        "total_tokens": 415441
+      },
+      "C": {
+        "elapsed_sec": 125.4,
+        "input_tokens": 523525,
+        "output_tokens": 5093,
+        "total_tokens": 528618
+      },
+      "D": {
+        "elapsed_sec": 635.7,
+        "input_tokens": 1357944,
+        "output_tokens": 37629,
+        "total_tokens": 1395573
+      },
+      "D+": {
+        "elapsed_sec": 629.4,
+        "input_tokens": 1364745,
+        "output_tokens": 27766,
+        "total_tokens": 1392511
+      }
+    }
+  },
+  "matched_poets": [
+    "sushi",
+    "libai"
+  ],
+  "matched_final_totals": {
+    "B": {
+      "elapsed_sec": 385.9,
+      "input_tokens": 1439934,
+      "output_tokens": 16827,
+      "total_tokens": 1456761
+    },
+    "C": {
+      "elapsed_sec": 331.8,
+      "input_tokens": 1080716,
+      "output_tokens": 11163,
+      "total_tokens": 1091879
+    },
+    "D": {
+      "elapsed_sec": 1244.9,
+      "input_tokens": 2197532,
+      "output_tokens": 66520,
+      "total_tokens": 2264052
+    },
+    "D+": {
+      "elapsed_sec": 1234.0,
+      "input_tokens": 2517020,
+      "output_tokens": 50839,
+      "total_tokens": 2567859
+    }
+  },
+  "dplus_vs_d_percent": {
+    "sushi": {
+      "elapsed_sec": -0.7551,
+      "input_tokens": 37.2429,
+      "output_tokens": -20.1378,
+      "total_tokens": 35.3341
+    },
+    "libai": {
+      "elapsed_sec": -0.991,
+      "input_tokens": 0.5008,
+      "output_tokens": -26.2112,
+      "total_tokens": -0.2194
+    },
+    "matched": {
+      "elapsed_sec": -0.8756,
+      "input_tokens": 14.5385,
+      "output_tokens": -23.5734,
+      "total_tokens": 13.4187
+    }
+  },
+  "three_round_evolution_totals": {
+    "B": {
+      "elapsed_sec": 2155.9,
+      "input_tokens": 8298734,
+      "output_tokens": 79977,
+      "total_tokens": 8378711
+    },
+    "C": {
+      "elapsed_sec": 2756.9,
+      "input_tokens": 12730163,
+      "output_tokens": 93458,
+      "total_tokens": 12823621
+    },
+    "D": {
+      "elapsed_sec": 2409.6,
+      "input_tokens": 7867111,
+      "output_tokens": 79770,
+      "total_tokens": 7946881
+    },
+    "D+": {
+      "elapsed_sec": 2490.9,
+      "input_tokens": 6071720,
+      "output_tokens": 99542,
+      "total_tokens": 6171262
+    }
+  }
+}
