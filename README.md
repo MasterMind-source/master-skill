@@ -25,7 +25,7 @@
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="#core-principles">Principles</a> ·
   <a href="#lifecycle--skills">Lifecycle</a> ·
-  <a href="#empirical-evaluation">Benchmarks</a> ·
+  <a href="#results--showcase">Results &amp; Showcase</a> ·
   <a href="#quick-start">Quick Start</a> ·
   <a href="#documentation">Docs</a>
 </p>
@@ -83,31 +83,65 @@ All three Skills follow the open `agentskills` format (`skills/<name>/SKILL.md`)
 
 </details>
 
-## Empirical Evaluation
+## Results & Showcase
 
-Evaluated end-to-end at baseline commit `76af7b8` across **6 real-world stations** covering **5 domains** (Office, Writing, Development, Communication, Design) and all **3 Skill types**. Each station ran 1 `skill-maker` cycle (`v0 → v1`) and 3 consecutive `skill-evolver` rounds (`v1 → v4`), totaling **24 Skill versions** and **66 isolated sessions**.
+Evaluated end-to-end at baseline commit `76af7b8` across **6 real-world stations** covering **5 domains** (Office, Writing, Development, Communication, Design) and all **3 Skill types**—**24 Skill versions** and **66 isolated sessions** from `v0` baseline to `v4`.
 
 | Mean `SKILL.md` Length | One-Off Noise Filtered | Original-Sample Regressions | `agentskills` Compliance | Pure-Markdown Ratio |
 | :---: | :---: | :---: | :---: | :---: |
 | **59.0 → 50.3 lines**<br /><sub>−14.7% · all `v4` in 41–56 lines</sub> | **6 / 6 (100%)**<br /><sub>Zero promo/meeting noise leaked</sub> | **0 / 6 (Zero)**<br /><sub>Full quality retained at `v4`</sub> | **24 / 24 (100%)**<br /><sub>Valid frontmatter · 0 empty dirs</sub> | **4 / 6 Stations**<br /><sub>Only `O1`, `D1` needed 1 script</sub> |
 
-<p align="center">
-  <img src="assets/eval-results/en/chart_04_v1_to_v4_lines.png" alt="SKILL.md line counts across four generations (v1 to v4)" width="660" /><br />
-  <sub><em>Figure 1: SKILL.md line-count trajectory from v1 to v4 across six stations (mean 59.0 → 50.3 lines).</em></sub>
-</p>
+### Visual Deliverable Screenshots (`v0 → v4`)
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="38%">
+      <a href="assets/eval-results/en/showcase_m3_v1_to_v4.png"><img src="assets/eval-results/en/showcase_m3_v1_to_v4.png" alt="M3 data card evolution from v0 baseline to v4" width="330" /></a><br />
+      <sub><strong>M3 · Editorial Data Card</strong> (<code>56 → 54 lines</code>)<br />Unified visual series, Top 3–5 generalization &amp; zero promo noise</sub>
+    </td>
+    <td align="center" valign="top" width="62%">
+      <a href="assets/eval-results/en/showcase_g2_v1_to_v4.png"><img src="assets/eval-results/en/showcase_g2_v1_to_v4.png" alt="G2 frontend editorial page evolution from v0 baseline to v4" width="540" /></a><br />
+      <sub><strong>G2 · Tufte Editorial Page</strong> (<code>39 → 48 lines</code>)<br />Cross-topic style transfer, three-line tables &amp; 390px mobile scroll</sub>
+    </td>
+  </tr>
+</table>
+
+### 6-Station Benchmark Results
+
+| Station | Domain · Type | `SKILL.md` (`v1 → v4`) | Key Observed Results |
+| :--- | :--- | :---: | :--- |
+| **O1** | Office · Fixed workflow | `39 → 41` (+5%) | Standardized reconciliation; **258s → 56s**, **−82% output tokens**, 20/20 checks pass |
+| **W3** | Writing · Style guideline | `54 → 48` (−11%) | Removed source traces &amp; AI clichés; **−52% output tokens** on original sample |
+| **D2** | Dev · Capability enhancement | `84 → 55` (−35%) | Fixed `msgspec` `Decimal`/TZ blind spots; first-try pass, **−49% latency** |
+| **M3** | Comm · Style guideline | `56 → 54` (−4%) | Consistent editorial data-card series; **−49% held-out latency**, promo noise filtered |
+| **G2** | Design · Capability enhancement | `39 → 48` (+23%) | Cross-topic style transfer + 390px layout; **−16%–27% latency**, **−47%–50% tokens** |
+| **D1** | Dev · Fixed workflow | `82 → 56` (−32%) | Stable 6-section delivery + test-scope gate; **−14% held-out latency**, 100% check pass |
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="44%">
+      <a href="assets/eval-results/en/chart_01_maker_latency_tokens.png"><img src="assets/eval-results/en/chart_01_maker_latency_tokens.png" alt="Paired elapsed time and output token comparison across six skill-maker stations" width="370" /></a><br />
+      <sub><em>Paired latency &amp; output tokens (v0 baseline vs. v1)</em></sub>
+    </td>
+    <td align="center" valign="top" width="56%">
+      <a href="assets/eval-results/en/chart_04_v1_to_v4_lines.png"><img src="assets/eval-results/en/chart_04_v1_to_v4_lines.png" alt="SKILL.md line counts across four generations (v1 to v4)" width="490" /></a><br />
+      <sub><em>SKILL.md line convergence across v1 → v4 (mean 59.0 → 50.3)</em></sub>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary><strong>Preview: Visual deliverable evolution (M3 editorial data card, v0 → v4)</strong></summary>
+<summary><strong>More: Full v1 → v4 net line change &amp; verification pass-rate matrix</strong></summary>
 
 <p align="center">
-  <img src="assets/eval-results/en/showcase_m3_v1_to_v4.png" alt="M3 data card evolution from v0 baseline to v4" width="760" />
+  <img src="assets/eval-results/en/chart_05_v4_full_matrix.png" alt="Net line changes and multi-round verification pass rates across six stations" width="660" />
 </p>
 
 </details>
 
-See the full [**Evaluation Results**](docs/en/04-evaluation-results.md) for latency/token deltas, verification matrices, and `G2` frontend showcase comparisons.
+See the full [**Evaluation Results**](docs/en/04-evaluation-results.md) for per-round logs, regression details, and environment notes.
 
-[Completed experiment audits and evidence](experiments/README.md) include independent checks of the historical poet-map outputs.
+See also the [five-group poet map experiment archive](experiments/v13-poet-map/README.md) and [remaining experiments](experiments/BACKLOG.zh-CN.md) (in Chinese).
 
 ## Quick Start
 

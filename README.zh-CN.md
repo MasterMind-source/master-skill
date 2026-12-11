@@ -25,7 +25,7 @@
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="#核心原则">核心原则</a> ·
   <a href="#生命周期与元-skill">生命周期</a> ·
-  <a href="#实测表现">实测表现</a> ·
+  <a href="#实测结果与成品展示">实测展示</a> ·
   <a href="#快速开始">快速开始</a> ·
   <a href="#文档导航">文档导航</a>
 </p>
@@ -83,31 +83,65 @@ flowchart LR
 
 </details>
 
-## 实测表现
+## 实测结果与成品展示
 
-基于仓库提交 `76af7b8`，在覆盖 **办公、写作、开发、传播、设计五大领域** 与 **三种 Skill 类型** 的 **6 个真实站点** 上完成全周期对照实测：每站运行 1 轮 `skill-maker`（`v0 → v1`）与 3 轮连续 `skill-evolver`（`v1 → v4`），共产出 **24 个 Skill 版本**、执行 **66 次独立隔离会话**。
+基于仓库提交 `76af7b8`，在覆盖 **办公、写作、开发、传播、设计五大领域** 与 **三种 Skill 类型** 的 **6 个真实站点** 上完成全周期实测：从 `v0` 基线演进至 `v4`，共产出 **24 个 Skill 版本**、执行 **66 次独立隔离会话**。
 
 | `SKILL.md` 平均篇幅 | 一次性噪声过滤 | 最初原样本回归 | `agentskills` 规范检查 | 纯文档 Skill 占比 |
 | :---: | :---: | :---: | :---: | :---: |
 | **59.0 → 50.3 行**<br /><sub>−14.7% · `v4` 全部 41–56 行</sub> | **6 / 6（100%）**<br /><sub>活动与例会噪声零混入</sub> | **0 / 6（零退化）**<br /><sub>`v4` 完整保留原样本效果</sub> | **24 / 24（100%）**<br /><sub>元数据合规 · 零空目录</sub> | **4 / 6 站点**<br /><sub>仅 `O1`、`D1` 需 1 个脚本</sub> |
 
-<p align="center">
-  <img src="assets/eval-results/zh-CN/chart_04_v1_to_v4_lines.png" alt="六站 v1 至 v4 SKILL.md 篇幅变化曲线" width="660" /><br />
-  <sub><em>图 1：六个真实站点从 v1 到 v4 的 SKILL.md 篇幅变化轨迹（均值 59.0 → 50.3 行）。</em></sub>
-</p>
+### 视觉类成品实测截图（`v0 → v4`）
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="38%">
+      <a href="assets/eval-results/zh-CN/showcase_m3_v1_to_v4.png"><img src="assets/eval-results/zh-CN/showcase_m3_v1_to_v4.png" alt="M3 数据卡片 v0 至 v4 实测成品对照" width="330" /></a><br />
+      <sub><strong>M3 · 社媒数据卡片</strong>（<code>56 → 54 行</code>）<br />锁定编辑部系列视觉，泛化 Top 3–5 并过滤促销角标</sub>
+    </td>
+    <td align="center" valign="top" width="62%">
+      <a href="assets/eval-results/zh-CN/showcase_g2_v1_to_v4.png"><img src="assets/eval-results/zh-CN/showcase_g2_v1_to_v4.png" alt="G2 前端页面 v0 至 v4 实测成品对照" width="540" /></a><br />
+      <sub><strong>G2 · 前端编辑部页面</strong>（<code>39 → 48 行</code>）<br />跨题材延续参考风格，支持三线表与 390px 窄屏滚动</sub>
+    </td>
+  </tr>
+</table>
+
+### 六站全周期实测结果
+
+| 站点 | 领域 · 类型 | `SKILL.md`（`v1 → v4`） | 核心实测收益 |
+| :--- | :--- | :---: | :--- |
+| **O1** | 办公 · 固定流程 | `39 → 41`（+5%） | 统一跨期差额口径；**258s → 56s**，**输出 Token −82%**，20 项钩稽全过 |
+| **W3** | 写作 · 个性规范 | `54 → 48`（−11%） | 去除来源痕迹与 AI 腔；原样本 **输出 Token −52%**，三轮零回潮 |
+| **D2** | 开发 · 能力强化 | `84 → 55`（−35%） | 补齐 `msgspec` 校验与时区盲区；从报错重试转为一次通过，**耗时 −49%** |
+| **M3** | 传播 · 个性规范 | `56 → 54`（−4%） | 两期卡片视觉统一并适配新字段；**留出任务耗时 −49%**，零促销噪声 |
+| **G2** | 设计 · 能力强化 | `39 → 48`（+23%） | 跨题材稳定复现版式并兼容窄屏；**耗时 −16%–27%**，**Token −47%–50%** |
+| **D1** | 开发 · 固定流程 | `82 → 56`（−32%） | 固定六节交付模板与测试范围门禁；**留出耗时 −14%**，校验脚本全过 |
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="44%">
+      <a href="assets/eval-results/zh-CN/chart_01_maker_latency_tokens.png"><img src="assets/eval-results/zh-CN/chart_01_maker_latency_tokens.png" alt="skill-maker 六站耗时与输出 Token 配对对照" width="370" /></a><br />
+      <sub><em>配对耗时与输出 Token 对照（v0 基线 vs. v1 初版）</em></sub>
+    </td>
+    <td align="center" valign="top" width="56%">
+      <a href="assets/eval-results/zh-CN/chart_04_v1_to_v4_lines.png"><img src="assets/eval-results/zh-CN/chart_04_v1_to_v4_lines.png" alt="六站 v1 至 v4 SKILL.md 篇幅变化曲线" width="490" /></a><br />
+      <sub><em>v1 → v4 篇幅收敛轨迹（均值 59.0 → 50.3 行）</em></sub>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary><strong>展开预览：视觉类成品四代对照（M3 社媒数据卡片，v0 → v4）</strong></summary>
+<summary><strong>展开更多：三轮净行数变化与多轮验证通过率矩阵</strong></summary>
 
 <p align="center">
-  <img src="assets/eval-results/zh-CN/showcase_m3_v1_to_v4.png" alt="M3 数据卡片 v0 至 v4 实测成品对照" width="760" />
+  <img src="assets/eval-results/zh-CN/chart_05_v4_full_matrix.png" alt="六站三轮净行数变化与验证通过率" width="660" />
 </p>
 
 </details>
 
-查看各站耗时与输出 Token 变化、完整验证矩阵及 `G2` 前端页面四代对照，请阅读完整 [**实测结果报告**](docs/zh-CN/04-evaluation-results.md)。
+查看完整逐轮记录、原样本回归明细与环境说明，请阅读 [**实测结果报告**](docs/zh-CN/04-evaluation-results.md)。
 
-诗人地图的独立复核结果、失败项和复现说明见[已完成的实验复核](experiments/README.md)。
+另见[诗人行迹地图五组实验归档](experiments/v13-poet-map/README.md)与[后续实验清单](experiments/BACKLOG.zh-CN.md)。
 
 ## 快速开始
 
