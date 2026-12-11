@@ -20,13 +20,3 @@
 | stage-edge-revisits | 六条均绑定虚构岑远数据，未计入。 | 同左。 |
 
 使用 Node 24.18.0、系统 Chromium 148.0.7778.215。历史 CDP 驱动在 1440×900 与 390×844 下拦截外部请求，启用窄屏触摸模拟。触摸结果仅适用于模拟环境。桌面和窄屏按原顺序操作，检查共用页面状态。视觉项主要检验颜色、几何与控制状态，本次未收集人工观感。内部部分检查引用生成数据作期望，独立核验则读取作者预先编制的真值。
-
-## 重放
-
-以归档根目录（含 frozen-skills.zip、runs、private 和 evidence）为参数运行。需要 Node 及 PATH 中可运行的 chromium-browser，无需安装 JS 包。
-
-```sh
-python3 replay.py /path/to/v13-poet-map /tmp/c-eval-replay.json
-```
-
-replay.mjs 复用原运行工作区 C_r3/workspace_eval/run_evals.mjs 的浏览器驱动和桌面、窄屏检查函数，只对已冻结 HTML 调用。临时截图、用户配置与 HTTP 服务随测试清理。运行耗时包含数据复核和浏览器启动，不能作为历史 C 组生成成本。新旧运行的时间戳和耗时可不同。

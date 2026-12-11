@@ -1,7 +1,6 @@
 {
   "start_utc": "2026-12-10T09:51:08.112067+00:00",
   "end_utc": "2026-12-10T09:51:08.465612+00:00",
-  "command": "python3 -B rescore.py ARCHIVE",
   "exit_code": 0,
   "python": "3.14.5 (main, May 11 2026, 00:00:00) [GCC 15.2.1 20260123 (Red Hat 15.2.1-7)]",
   "coverage": 19,

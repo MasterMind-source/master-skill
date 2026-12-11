@@ -15,11 +15,4 @@
 
 四次有效运行均由独立会话执行，CLI turn_context 记录 gpt-6.2-sol，未取得服务端独立证明。组内输入摘要相同，提示要求生成可复查的中文商品工作簿和摘要，概括最近五个报告期的价格、变化、缺失及异常，保留来源、单位、计算口径。B 额外收到应用 Skill 的提示。历史原始提示词未能完整恢复，不能直接把旧批次并入。顺序为月 B、月 A、年 A、年 B。首个 B 因环境缺少 openpyxl 中止，62.485 秒记作排除，Token 未知；修复后四次统一使用新环境。表中耗时为派发器起止时间差，输入包含缓存 Token。机器汇总的尝试总开销另含中止耗时。
 
-## 复核依据
-
-各目录中的 observations.json 包含输入、成品及摘要指纹、运行回执和逐类计数。[复核脚本](audit.py)按本次冻结的版式读取数据。持有原始实验材料者可用 Python 与 openpyxl 运行下列命令。运行目录须含原始 work/input、work/output，并保留组别 ID；年度 B 需额外提供在独立目录另存的重算副本。公开记录未附原始工作簿。
-
-```sh
-python3 audit.py /path/to/01-o2-2-A-orig
-python3 audit.py /path/to/01-o2-4-B-holdout /path/to/recalculated.xlsx
-```
+各目录的 observations.json 保留输入和成品摘要、运行回执及分项计数。
